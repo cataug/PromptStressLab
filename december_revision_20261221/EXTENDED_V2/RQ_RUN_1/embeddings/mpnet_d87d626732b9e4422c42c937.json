@@ -1,0 +1,7 @@
+{
+  "items": 2,
+  "encoder": "mpnet",
+  "max_tokens": 384,
+  "truncated": 0,
+  "model_sha256": "c741c0086ed909dc0fcbc02ccfb41990b09ede6db2af8e1386581c4ec0d44454"
+}

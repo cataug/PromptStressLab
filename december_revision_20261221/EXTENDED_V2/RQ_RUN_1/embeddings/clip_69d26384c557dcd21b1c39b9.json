@@ -1,0 +1,7 @@
+{
+  "items": 2,
+  "encoder": "clip",
+  "max_tokens": 77,
+  "truncated": 0,
+  "model_sha256": "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+}

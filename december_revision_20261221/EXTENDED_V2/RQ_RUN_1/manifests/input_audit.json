@@ -1,0 +1,45 @@
+{
+  "previous_jobs": 25506,
+  "CrossNER-ai": {
+    "train": 100,
+    "dev": 350,
+    "test": 431,
+    "hash_tokens": 3
+  },
+  "unseen_types": {
+    "CrossNER-ai": [],
+    "CrossNER-literature": [],
+    "CrossNER-music": [],
+    "CrossNER-politics": [],
+    "CrossNER-science": [],
+    "FiNER-139": []
+  },
+  "CrossNER-literature": {
+    "train": 100,
+    "dev": 400,
+    "test": 416,
+    "hash_tokens": 1
+  },
+  "CrossNER-music": {
+    "train": 100,
+    "dev": 380,
+    "test": 465,
+    "hash_tokens": 4
+  },
+  "CrossNER-politics": {
+    "train": 200,
+    "dev": 541,
+    "test": 651,
+    "hash_tokens": 1
+  },
+  "CrossNER-science": {
+    "train": 200,
+    "dev": 450,
+    "test": 543,
+    "hash_tokens": 0
+  },
+  "finer_cluster": "source row grouped by identical text; filing ID unavailable",
+  "cuad_train_qas_regrouped": true,
+  "cuad_calibration_replacements": 3,
+  "duplicates_across_settings": []
+}

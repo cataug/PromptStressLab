@@ -1,0 +1,101 @@
+====================================================================================================
+GOLD LABELS VS PROMPT LABELS
+====================================================================================================
+
+DATASET: SciERC
+Prompt labels: ['Compare', 'Conjunction', 'Evaluate-for', 'Used-for', 'Feature-of', 'Part-of', 'Hyponym-of']
+Gold labels: {'USED-FOR': 533, 'HYPONYM-OF': 67, 'CONJUNCTION': 123, 'PART-OF': 63, 'EVALUATE-FOR': 91, 'COMPARE': 38, 'FEATURE-OF': 59}
+Gold relations: 974
+Literal label agreement: 0 / 974
+Case-insensitive agreement: 974 / 974
+Labels outside normalized schema: []
+
+DATASET: SciER
+Prompt labels: ['Benchmark-For', 'Compare-With', 'Evaluated-With', 'Part-Of', 'SubClass-Of', 'SubTask-Of', 'Synonym-Of', 'Trained-With', 'Used-For']
+Gold labels: {'SubClass-Of': 249, 'Used-For': 713, 'Synonym-Of': 259, 'Part-Of': 415, 'Compare-With': 168, 'SubTask-Of': 74, 'Evaluated-With': 180, 'Benchmark-For': 113, 'Trained-With': 37}
+Gold relations: 2208
+Literal label agreement: 2208 / 2208
+Case-insensitive agreement: 2208 / 2208
+Labels outside normalized schema: []
+
+====================================================================================================
+REEVALUATING SAVED SCIENTIFIC EXTRACTIONS
+====================================================================================================
+[CPU] 200 outputs evaluated
+[CPU] 400 outputs evaluated
+[CPU] 600 outputs evaluated
+[CPU] 800 outputs evaluated
+[CPU] 1000 outputs evaluated
+[CPU] 1200 outputs evaluated
+[CPU] 1400 outputs evaluated
+[CPU] 1600 outputs evaluated
+[CPU] 1800 outputs evaluated
+[CPU] 2000 outputs evaluated
+
+====================================================================================================
+CORRECTED SCIENTIFIC QUALITY
+====================================================================================================
+setting                   model  schema_valid  complete_json  strict_entity_f1  strict_partial_f1  relation_f1_old  relation_f1_casefix  independent_entity_f1  independent_relation_f1
+  SciER          gemma_3_12b_it        0.1979         0.8854            0.0264             0.0292           0.0090               0.0090                 0.1137                   0.0433
+  SciER mistral_7b_instruct_v03        0.1250         0.7812            0.0045             0.0072           0.0025               0.0025                 0.0466                   0.0175
+  SciER                qwen3_8b        0.0938         0.2708            0.0086             0.0120           0.0026               0.0026                 0.0341                   0.0126
+ SciERC          gemma_3_12b_it        0.2067         0.8233            0.0632             0.0752           0.0000               0.0167                 0.2972                   0.0795
+ SciERC mistral_7b_instruct_v03        0.0083         0.7183            0.0014             0.0016           0.0000               0.0000                 0.1944                   0.0213
+ SciERC                qwen3_8b        0.1417         0.8533            0.0411             0.0499           0.0000               0.0110                 0.2958                   0.0681
+
+====================================================================================================
+MICRO PRECISION / RECALL / F1
+====================================================================================================
+setting                   model   n  entity_precision  entity_recall  entity_micro_f1  relation_precision  relation_recall  relation_micro_f1
+  SciER          gemma_3_12b_it  96            0.6466         0.0574           0.1055              0.1916           0.0186             0.0340
+  SciER mistral_7b_instruct_v03  96            0.5353         0.0196           0.0379              0.0802           0.0063             0.0116
+  SciER                qwen3_8b  96            0.6362         0.0148           0.0289              0.0944           0.0054             0.0101
+ SciERC          gemma_3_12b_it 600            0.3828         0.2719           0.3180              0.1157           0.0708             0.0879
+ SciERC mistral_7b_instruct_v03 600            0.3570         0.1479           0.2091              0.0326           0.0166             0.0220
+ SciERC                qwen3_8b 600            0.3981         0.2509           0.3079              0.0853           0.0621             0.0719
+
+====================================================================================================
+QUALITY BY PROMPT CONDITION
+====================================================================================================
+setting                   model condition  schema_valid  complete_json  strict_entity_f1  strict_partial_f1  relation_f1_old  relation_f1_casefix  independent_entity_f1  independent_relation_f1
+  SciER          gemma_3_12b_it        P1        0.0000         0.8750            0.0000             0.0000           0.0000               0.0000                 0.1241                   0.0482
+  SciER          gemma_3_12b_it        P2        0.0625         0.9375            0.0097             0.0097           0.0025               0.0025                 0.1093                   0.0637
+  SciER          gemma_3_12b_it        P3        0.1250         0.8750            0.0192             0.0211           0.0024               0.0024                 0.0724                   0.0369
+  SciER          gemma_3_12b_it        P4        0.2500         0.8125            0.0276             0.0307           0.0047               0.0047                 0.1057                   0.0288
+  SciER          gemma_3_12b_it        P5        0.3750         0.8750            0.0595             0.0652           0.0238               0.0238                 0.1396                   0.0396
+  SciER          gemma_3_12b_it        P6        0.3750         0.9375            0.0424             0.0485           0.0206               0.0206                 0.1314                   0.0424
+  SciER mistral_7b_instruct_v03        P1        0.0625         0.8750            0.0019             0.0056           0.0000               0.0000                 0.0447                   0.0149
+  SciER mistral_7b_instruct_v03        P2        0.1250         0.8125            0.0029             0.0070           0.0009               0.0009                 0.0452                   0.0170
+  SciER mistral_7b_instruct_v03        P3        0.1250         0.8750            0.0095             0.0116           0.0024               0.0024                 0.0627                   0.0179
+  SciER mistral_7b_instruct_v03        P4        0.0625         0.7500            0.0014             0.0014           0.0018               0.0018                 0.0464                   0.0139
+  SciER mistral_7b_instruct_v03        P5        0.1250         0.6250            0.0048             0.0069           0.0032               0.0032                 0.0400                   0.0211
+  SciER mistral_7b_instruct_v03        P6        0.2500         0.7500            0.0068             0.0106           0.0064               0.0064                 0.0404                   0.0204
+  SciER                qwen3_8b        P1        0.0625         0.1875            0.0014             0.0062           0.0000               0.0000                 0.0212                   0.0054
+  SciER                qwen3_8b        P2        0.1250         0.3750            0.0155             0.0159           0.0052               0.0052                 0.0424                   0.0203
+  SciER                qwen3_8b        P3        0.1250         0.5000            0.0095             0.0159           0.0073               0.0073                 0.0647                   0.0362
+  SciER                qwen3_8b        P4        0.0625         0.2500            0.0079             0.0079           0.0007               0.0007                 0.0532                   0.0113
+  SciER                qwen3_8b        P5        0.0625         0.1250            0.0042             0.0079           0.0000               0.0000                 0.0072                   0.0000
+  SciER                qwen3_8b        P6        0.1250         0.1875            0.0131             0.0182           0.0025               0.0025                 0.0160                   0.0025
+ SciERC          gemma_3_12b_it        P1        0.3300         0.5700            0.0992             0.1160           0.0000               0.0318                 0.1949                   0.0491
+ SciERC          gemma_3_12b_it        P2        0.3800         0.6700            0.1122             0.1388           0.0000               0.0359                 0.2123                   0.0559
+ SciERC          gemma_3_12b_it        P3        0.5300         0.7000            0.1681             0.1965           0.0000               0.0324                 0.2191                   0.0470
+ SciERC          gemma_3_12b_it        P4        0.0000         1.0000            0.0000             0.0000           0.0000               0.0000                 0.3637                   0.1157
+ SciERC          gemma_3_12b_it        P5        0.0000         1.0000            0.0000             0.0000           0.0000               0.0000                 0.4037                   0.1045
+ SciERC          gemma_3_12b_it        P6        0.0000         1.0000            0.0000             0.0000           0.0000               0.0000                 0.3897                   0.1046
+ SciERC mistral_7b_instruct_v03        P1        0.0200         0.6200            0.0023             0.0031           0.0000               0.0000                 0.1652                   0.0148
+ SciERC mistral_7b_instruct_v03        P2        0.0000         0.5700            0.0000             0.0000           0.0000               0.0000                 0.1270                   0.0140
+ SciERC mistral_7b_instruct_v03        P3        0.0300         0.5500            0.0058             0.0066           0.0000               0.0000                 0.1231                   0.0155
+ SciERC mistral_7b_instruct_v03        P4        0.0000         0.7800            0.0000             0.0000           0.0000               0.0000                 0.2286                   0.0256
+ SciERC mistral_7b_instruct_v03        P5        0.0000         0.8900            0.0000             0.0000           0.0000               0.0000                 0.2523                   0.0269
+ SciERC mistral_7b_instruct_v03        P6        0.0000         0.9000            0.0000             0.0000           0.0000               0.0000                 0.2701                   0.0310
+ SciERC                qwen3_8b        P1        0.2300         0.7500            0.0655             0.0791           0.0000               0.0213                 0.2504                   0.0631
+ SciERC                qwen3_8b        P2        0.3200         0.8200            0.0995             0.1211           0.0000               0.0234                 0.2591                   0.0571
+ SciERC                qwen3_8b        P3        0.3000         0.7600            0.0815             0.0993           0.0000               0.0215                 0.2459                   0.0459
+ SciERC                qwen3_8b        P4        0.0000         0.9900            0.0000             0.0000           0.0000               0.0000                 0.3788                   0.0829
+ SciERC                qwen3_8b        P5        0.0000         0.9000            0.0000             0.0000           0.0000               0.0000                 0.3239                   0.0828
+ SciERC                qwen3_8b        P6        0.0000         0.9000            0.0000             0.0000           0.0000               0.0000                 0.3168                   0.0769
+
+[NEW EVALUATOR] /home/tahiti/PromptStressLab/EXTENDED_V2/engine_eval_casefix_v1
+[STATISTICS] /home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/STATS_CONTENT_AUDIT
+[NO NEW GENERATIONS]
+[DATABASE READ ONLY]

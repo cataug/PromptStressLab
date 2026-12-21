@@ -1,0 +1,172 @@
+{
+  "datasets": {
+    "crossner": {
+      "files": [
+        {
+          "path": "crossner/SOURCE.txt",
+          "size_bytes": 237
+        },
+        {
+          "path": "crossner/SOURCE_COMMIT.txt",
+          "size_bytes": 41
+        },
+        {
+          "path": "crossner/ner_data/ai/dev.txt",
+          "size_bytes": 114516
+        },
+        {
+          "path": "crossner/ner_data/ai/test.txt",
+          "size_bytes": 134455
+        },
+        {
+          "path": "crossner/ner_data/ai/train.txt",
+          "size_bytes": 40202
+        },
+        {
+          "path": "crossner/ner_data/conll2003/dev.txt",
+          "size_bytes": 456172
+        },
+        {
+          "path": "crossner/ner_data/conll2003/test.txt",
+          "size_bytes": 416873
+        },
+        {
+          "path": "crossner/ner_data/conll2003/train.txt",
+          "size_bytes": 1821749
+        },
+        {
+          "path": "crossner/ner_data/literature/dev.txt",
+          "size_bytes": 142501
+        },
+        {
+          "path": "crossner/ner_data/literature/test.txt",
+          "size_bytes": 155256
+        },
+        {
+          "path": "crossner/ner_data/literature/train.txt",
+          "size_bytes": 36623
+        },
+        {
+          "path": "crossner/ner_data/music/dev.txt",
+          "size_bytes": 164737
+        },
+        {
+          "path": "crossner/ner_data/music/test.txt",
+          "size_bytes": 208331
+        },
+        {
+          "path": "crossner/ner_data/music/train.txt",
+          "size_bytes": 40997
+        },
+        {
+          "path": "crossner/ner_data/politics/dev.txt",
+          "size_bytes": 300968
+        },
+        {
+          "path": "crossner/ner_data/politics/test.txt",
+          "size_bytes": 325917
+        },
+        {
+          "path": "crossner/ner_data/politics/train.txt",
+          "size_bytes": 97283
+        },
+        {
+          "path": "crossner/ner_data/science/dev.txt",
+          "size_bytes": 186031
+        },
+        {
+          "path": "crossner/ner_data/science/test.txt",
+          "size_bytes": 220459
+        },
+        {
+          "path": "crossner/ner_data/science/train.txt",
+          "size_bytes": 78701
+        }
+      ],
+      "total_size_bytes": 4942049
+    },
+    "finer139": {
+      "files": [
+        {
+          "path": "finer139/.extracted",
+          "size_bytes": 0
+        },
+        {
+          "path": "finer139/SOURCE.txt",
+          "size_bytes": 260
+        },
+        {
+          "path": "finer139/__MACOSX/._train.jsonl",
+          "size_bytes": 220
+        },
+        {
+          "path": "finer139/dataset_infos.json",
+          "size_bytes": 15860
+        },
+        {
+          "path": "finer139/test.jsonl",
+          "size_bytes": 75977884
+        },
+        {
+          "path": "finer139/train.jsonl",
+          "size_bytes": 608357605
+        },
+        {
+          "path": "finer139/validation.jsonl",
+          "size_bytes": 77259715
+        }
+      ],
+      "total_size_bytes": 761611544
+    },
+    "cuad": {
+      "files": [
+        {
+          "path": "cuad/.extracted",
+          "size_bytes": 0
+        },
+        {
+          "path": "cuad/CUADv1.json",
+          "size_bytes": 40128638
+        },
+        {
+          "path": "cuad/SOURCE.txt",
+          "size_bytes": 280
+        },
+        {
+          "path": "cuad/test.json",
+          "size_bytes": 7378232
+        },
+        {
+          "path": "cuad/train_separate_questions.json",
+          "size_bytes": 35065844
+        }
+      ],
+      "total_size_bytes": 82572994
+    },
+    "docred": {
+      "files": [
+        {
+          "path": "docred/SOURCE.txt",
+          "size_bytes": 385
+        },
+        {
+          "path": "docred/dev.json",
+          "size_bytes": 4287303
+        },
+        {
+          "path": "docred/rel_info.json",
+          "size_bytes": 2452
+        },
+        {
+          "path": "docred/test.json",
+          "size_bytes": 3674242
+        },
+        {
+          "path": "docred/train_annotated.json",
+          "size_bytes": 13029595
+        }
+      ],
+      "total_size_bytes": 20993977
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Dataset: CrossNER
+Source: https://github.com/zliucr/CrossNER
+Paper: CrossNER: Evaluating Cross-Domain Named Entity Recognition
+Domains: politics, natural science, music, literature, artificial intelligence
+Task: named entity recognition

@@ -1,0 +1,2902 @@
+{
+  "SciERC": {
+    "spec": {
+      "entity_types": [
+        "Task",
+        "Method",
+        "Metric",
+        "Material",
+        "OtherScientificTerm",
+        "Generic"
+      ],
+      "relation_types": [
+        "Compare",
+        "Conjunction",
+        "Evaluate-for",
+        "Used-for",
+        "Feature-of",
+        "Part-of",
+        "Hyponym-of"
+      ]
+    },
+    "demos": [
+      {
+        "record_id": "C90-2032",
+        "input_text": "This paper proposes document oriented preference sets -LRB- DoPS -RRB- for the disambiguation of the dependency structure of sentences . The DoPS system extracts preference knowledge from a target document or other documents automatically . Sentence ambiguities can be resolved by using domain targeted preference knowledge without using complicated large knowledgebases . Implementation and empirical results are described for the the analysis of dependency structures of Japanese patent claim sentences .",
+        "output": {
+          "entities": [
+            {
+              "text": "document oriented preference sets -LRB- DoPS -RRB-",
+              "type": "Method"
+            },
+            {
+              "text": "disambiguation of the dependency structure",
+              "type": "Task"
+            },
+            {
+              "text": "DoPS system",
+              "type": "Method"
+            },
+            {
+              "text": "Sentence ambiguities",
+              "type": "OtherScientificTerm"
+            },
+            {
+              "text": "domain targeted preference knowledge",
+              "type": "OtherScientificTerm"
+            },
+            {
+              "text": "knowledgebases",
+              "type": "Material"
+            },
+            {
+              "text": "dependency structures",
+              "type": "OtherScientificTerm"
+            },
+            {
+              "text": "Japanese patent claim sentences",
+              "type": "Material"
+            }
+          ],
+          "relations": [
+            {
+              "head": "document oriented preference sets -LRB- DoPS -RRB-",
+              "type": "USED-FOR",
+              "tail": "disambiguation of the dependency structure"
+            },
+            {
+              "head": "domain targeted preference knowledge",
+              "type": "USED-FOR",
+              "tail": "Sentence ambiguities"
+            },
+            {
+              "head": "domain targeted preference knowledge",
+              "type": "COMPARE",
+              "tail": "knowledgebases"
+            },
+            {
+              "head": "dependency structures",
+              "type": "FEATURE-OF",
+              "tail": "Japanese patent claim sentences"
+            }
+          ]
+        },
+        "setting": "SciERC",
+        "group_id": "C90-2032",
+        "source_split": "train"
+      },
+      {
+        "record_id": "C08-1118",
+        "input_text": "This paper shows that it is very often possible to identify the source language of medium-length speeches in the EUROPARL corpus on the basis of frequency counts of word n-grams -LRB- 87.2 % -96.7 % accuracy depending on classification method -RRB- . The paper also examines in detail which positive markers are most powerful and identifies a number of linguistic aspects as well as culture - and domain-related ones .",
+        "output": {
+          "entities": [
+            {
+              "text": "medium-length speeches",
+              "type": "Material"
+            },
+            {
+              "text": "EUROPARL corpus",
+              "type": "Material"
+            },
+            {
+              "text": "frequency counts of word n-grams",
+              "type": "Method"
+            },
+            {
+              "text": "word n-grams",
+              "type": "OtherScientificTerm"
+            },
+            {
+              "text": "accuracy",
+              "type": "Metric"
+            },
+            {
+              "text": "classification method",
+              "type": "Method"
+            },
+            {
+              "text": "positive markers",
+              "type": "OtherScientificTerm"
+            }
+          ],
+          "relations": [
+            {
+              "head": "medium-length speeches",
+              "type": "PART-OF",
+              "tail": "EUROPARL corpus"
+            },
+            {
+              "head": "accuracy",
+              "type": "EVALUATE-FOR",
+              "tail": "classification method"
+            }
+          ]
+        },
+        "setting": "SciERC",
+        "group_id": "C08-1118",
+        "source_split": "train"
+      },
+      {
+        "record_id": "E91-1050",
+        "input_text": "Unification is often the appropriate method for expressing relations between representations in the form of feature structures ; however , there are circumstances in which a different approach is desirable . A declarative formalism is presented which permits direct mappings of one feature structure into another , and illustrative examples are given of its application to areas of current interest .",
+        "output": {
+          "entities": [
+            {
+              "text": "Unification",
+              "type": "Method"
+            },
+            {
+              "text": "method",
+              "type": "Generic"
+            },
+            {
+              "text": "relations between representations",
+              "type": "Task"
+            },
+            {
+              "text": "feature structures",
+              "type": "OtherScientificTerm"
+            },
+            {
+              "text": "approach",
+              "type": "Generic"
+            },
+            {
+              "text": "declarative formalism",
+              "type": "Method"
+            },
+            {
+              "text": "direct mappings of one feature structure into another",
+              "type": "OtherScientificTerm"
+            }
+          ],
+          "relations": [
+            {
+              "head": "method",
+              "type": "USED-FOR",
+              "tail": "relations between representations"
+            },
+            {
+              "head": "feature structures",
+              "type": "USED-FOR",
+              "tail": "relations between representations"
+            },
+            {
+              "head": "approach",
+              "type": "COMPARE",
+              "tail": "method"
+            },
+            {
+              "head": "direct mappings of one feature structure into another",
+              "type": "FEATURE-OF",
+              "tail": "declarative formalism"
+            }
+          ]
+        },
+        "setting": "SciERC",
+        "group_id": "E91-1050",
+        "source_split": "train"
+      }
+    ]
+  },
+  "EBM-NLP": {
+    "spec": {
+      "entity_types": [
+        "Participant",
+        "Intervention",
+        "Outcome"
+      ],
+      "relation_types": []
+    },
+    "demos": [
+      {
+        "record_id": "21724047",
+        "input_text": "Nepafenac for epiretinal membrane surgery .",
+        "output": {
+          "entities": [
+            {
+              "text": "epiretinal membrane surgery .",
+              "type": "Participant"
+            },
+            {
+              "text": "Nepafenac",
+              "type": "Intervention"
+            }
+          ],
+          "relations": []
+        },
+        "setting": "EBM-NLP",
+        "group_id": "21724047",
+        "source_split": "train"
+      },
+      {
+        "record_id": "8069156",
+        "input_text": "Bronchodilator treatment in asthma and bronchitis .",
+        "output": {
+          "entities": [
+            {
+              "text": "asthma and bronchitis .",
+              "type": "Participant"
+            },
+            {
+              "text": "Bronchodilator treatment",
+              "type": "Intervention"
+            }
+          ],
+          "relations": []
+        },
+        "setting": "EBM-NLP",
+        "group_id": "8069156",
+        "source_split": "train"
+      },
+      {
+        "record_id": "3885290",
+        "input_text": "Neuroleptic-related dyskinesias in autistic children : a prospective study .",
+        "output": {
+          "entities": [
+            {
+              "text": "autistic children :",
+              "type": "Participant"
+            },
+            {
+              "text": "Neuroleptic-related dyskinesias",
+              "type": "Intervention"
+            }
+          ],
+          "relations": []
+        },
+        "setting": "EBM-NLP",
+        "group_id": "3885290",
+        "source_split": "train"
+      }
+    ]
+  },
+  "SciER": {
+    "spec": {
+      "entity_types": [
+        "Dataset",
+        "Method",
+        "Task"
+      ],
+      "relation_types": [
+        "Benchmark-For",
+        "Compare-With",
+        "Evaluated-With",
+        "Part-Of",
+        "SubClass-Of",
+        "SubTask-Of",
+        "Synonym-Of",
+        "Trained-With",
+        "Used-For"
+      ]
+    },
+    "demos": [
+      {
+        "record_id": "146120936::sent_001883",
+        "input_text": "Feature Pyramid Network ( FPN ) .",
+        "output": {
+          "entities": [
+            {
+              "text": "Feature Pyramid Network",
+              "type": "Method"
+            },
+            {
+              "text": "FPN",
+              "type": "Method"
+            }
+          ],
+          "relations": [
+            {
+              "head": "FPN",
+              "type": "Synonym-Of",
+              "tail": "Feature Pyramid Network"
+            }
+          ]
+        },
+        "setting": "SciER",
+        "group_id": "146120936",
+        "source_split": "train"
+      },
+      {
+        "record_id": "202540251::sent_001298",
+        "input_text": "Domain Adaptation for Semantic Segmentation .",
+        "output": {
+          "entities": [
+            {
+              "text": "Domain Adaptation",
+              "type": "Method"
+            },
+            {
+              "text": "Semantic Segmentation",
+              "type": "Task"
+            }
+          ],
+          "relations": [
+            {
+              "head": "Domain Adaptation",
+              "type": "Used-For",
+              "tail": "Semantic Segmentation"
+            }
+          ]
+        },
+        "setting": "SciER",
+        "group_id": "202540251",
+        "source_split": "train"
+      },
+      {
+        "record_id": "4539700::sent_004445",
+        "input_text": "Thus , I 3 D is 6 4 times larger than ResNeXt - 1 0 1 .",
+        "output": {
+          "entities": [
+            {
+              "text": "I 3 D",
+              "type": "Method"
+            },
+            {
+              "text": "ResNeXt - 1 0 1",
+              "type": "Method"
+            }
+          ],
+          "relations": [
+            {
+              "head": "I 3 D",
+              "type": "Compare-With",
+              "tail": "ResNeXt - 1 0 1"
+            }
+          ]
+        },
+        "setting": "SciER",
+        "group_id": "4539700",
+        "source_split": "train"
+      }
+    ]
+  },
+  "CrossNER-ai": {
+    "spec": {
+      "task": "typed_span_extraction",
+      "entity_types": [
+        "algorithm",
+        "conference",
+        "country",
+        "field",
+        "location",
+        "metrics",
+        "misc",
+        "organisation",
+        "person",
+        "product",
+        "programlang",
+        "researcher",
+        "task",
+        "university"
+      ],
+      "relation_types": []
+    },
+    "demos": [
+      {
+        "setting": "CrossNER-ai",
+        "source_split": "train",
+        "record_id": "ai:train:0000005",
+        "group_id": "ai:train:0000005",
+        "input_text": "or equivalently using DCG notation :",
+        "tokens": [
+          "or",
+          "equivalently",
+          "using",
+          "DCG",
+          "notation",
+          ":"
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 3,
+              "end": 4,
+              "type": "metrics",
+              "text": "DCG"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/ai/train.txt"
+      },
+      {
+        "setting": "CrossNER-ai",
+        "source_split": "train",
+        "record_id": "ai:train:0000079",
+        "group_id": "ai:train:0000079",
+        "input_text": "The parameters β are typically estimated by maximum likelihood .",
+        "tokens": [
+          "The",
+          "parameters",
+          "β",
+          "are",
+          "typically",
+          "estimated",
+          "by",
+          "maximum",
+          "likelihood",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 7,
+              "end": 9,
+              "type": "metrics",
+              "text": "maximum likelihood"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/ai/train.txt"
+      },
+      {
+        "setting": "CrossNER-ai",
+        "source_split": "train",
+        "record_id": "ai:train:0000002",
+        "group_id": "ai:train:0000002",
+        "input_text": "The standard interface and calculator interface are written in Java .",
+        "tokens": [
+          "The",
+          "standard",
+          "interface",
+          "and",
+          "calculator",
+          "interface",
+          "are",
+          "written",
+          "in",
+          "Java",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 9,
+              "end": 10,
+              "type": "programlang",
+              "text": "Java"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/ai/train.txt"
+      }
+    ]
+  },
+  "CrossNER-literature": {
+    "spec": {
+      "task": "typed_span_extraction",
+      "entity_types": [
+        "award",
+        "book",
+        "country",
+        "event",
+        "literarygenre",
+        "location",
+        "magazine",
+        "misc",
+        "organisation",
+        "person",
+        "poem",
+        "writer"
+      ],
+      "relation_types": []
+    },
+    "demos": [
+      {
+        "setting": "CrossNER-literature",
+        "source_split": "train",
+        "record_id": "literature:train:0000091",
+        "group_id": "literature:train:0000091",
+        "input_text": "His most famous poem is The Airs of Palestine .",
+        "tokens": [
+          "His",
+          "most",
+          "famous",
+          "poem",
+          "is",
+          "The",
+          "Airs",
+          "of",
+          "Palestine",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 3,
+              "end": 4,
+              "type": "literarygenre",
+              "text": "poem"
+            },
+            {
+              "start": 5,
+              "end": 9,
+              "type": "poem",
+              "text": "The Airs of Palestine"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/literature/train.txt"
+      },
+      {
+        "setting": "CrossNER-literature",
+        "source_split": "train",
+        "record_id": "literature:train:0000043",
+        "group_id": "literature:train:0000043",
+        "input_text": "Darkness at Noon for the New Statesman in 1941 , saying :",
+        "tokens": [
+          "Darkness",
+          "at",
+          "Noon",
+          "for",
+          "the",
+          "New",
+          "Statesman",
+          "in",
+          "1941",
+          ",",
+          "saying",
+          ":"
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 0,
+              "end": 3,
+              "type": "book",
+              "text": "Darkness at Noon"
+            },
+            {
+              "start": 5,
+              "end": 7,
+              "type": "magazine",
+              "text": "New Statesman"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/literature/train.txt"
+      },
+      {
+        "setting": "CrossNER-literature",
+        "source_split": "train",
+        "record_id": "literature:train:0000036",
+        "group_id": "literature:train:0000036",
+        "input_text": "See Gubbinal and Nuances of a Theme by Williams for comparisons .",
+        "tokens": [
+          "See",
+          "Gubbinal",
+          "and",
+          "Nuances",
+          "of",
+          "a",
+          "Theme",
+          "by",
+          "Williams",
+          "for",
+          "comparisons",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 1,
+              "end": 2,
+              "type": "poem",
+              "text": "Gubbinal"
+            },
+            {
+              "start": 3,
+              "end": 9,
+              "type": "poem",
+              "text": "Nuances of a Theme by Williams"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/literature/train.txt"
+      }
+    ]
+  },
+  "CrossNER-music": {
+    "spec": {
+      "task": "typed_span_extraction",
+      "entity_types": [
+        "album",
+        "award",
+        "band",
+        "country",
+        "event",
+        "location",
+        "misc",
+        "musicalartist",
+        "musicalinstrument",
+        "musicgenre",
+        "organisation",
+        "person",
+        "song"
+      ],
+      "relation_types": []
+    },
+    "demos": [
+      {
+        "setting": "CrossNER-music",
+        "source_split": "train",
+        "record_id": "music:train:0000000",
+        "group_id": "music:train:0000000",
+        "input_text": "In 2003 , the Stade de France was the primary site of the 2003 World Championships in Athletics .",
+        "tokens": [
+          "In",
+          "2003",
+          ",",
+          "the",
+          "Stade",
+          "de",
+          "France",
+          "was",
+          "the",
+          "primary",
+          "site",
+          "of",
+          "the",
+          "2003",
+          "World",
+          "Championships",
+          "in",
+          "Athletics",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 4,
+              "end": 7,
+              "type": "location",
+              "text": "Stade de France"
+            },
+            {
+              "start": 13,
+              "end": 18,
+              "type": "event",
+              "text": "2003 World Championships in Athletics"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/music/train.txt"
+      },
+      {
+        "setting": "CrossNER-music",
+        "source_split": "train",
+        "record_id": "music:train:0000046",
+        "group_id": "music:train:0000046",
+        "input_text": "In June 1985 , the United Way of Canada invited Lata Mangeshkar to perform at Maple Leaf Gardens .",
+        "tokens": [
+          "In",
+          "June",
+          "1985",
+          ",",
+          "the",
+          "United",
+          "Way",
+          "of",
+          "Canada",
+          "invited",
+          "Lata",
+          "Mangeshkar",
+          "to",
+          "perform",
+          "at",
+          "Maple",
+          "Leaf",
+          "Gardens",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 5,
+              "end": 9,
+              "type": "organisation",
+              "text": "United Way of Canada"
+            },
+            {
+              "start": 10,
+              "end": 12,
+              "type": "musicalartist",
+              "text": "Lata Mangeshkar"
+            },
+            {
+              "start": 15,
+              "end": 18,
+              "type": "location",
+              "text": "Maple Leaf Gardens"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/music/train.txt"
+      },
+      {
+        "setting": "CrossNER-music",
+        "source_split": "train",
+        "record_id": "music:train:0000071",
+        "group_id": "music:train:0000071",
+        "input_text": "Dream On , I Feel Loved , Freelove and Goodnight Lovers were released as singles in 2001 and 2002 .",
+        "tokens": [
+          "Dream",
+          "On",
+          ",",
+          "I",
+          "Feel",
+          "Loved",
+          ",",
+          "Freelove",
+          "and",
+          "Goodnight",
+          "Lovers",
+          "were",
+          "released",
+          "as",
+          "singles",
+          "in",
+          "2001",
+          "and",
+          "2002",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 0,
+              "end": 2,
+              "type": "song",
+              "text": "Dream On"
+            },
+            {
+              "start": 3,
+              "end": 6,
+              "type": "song",
+              "text": "I Feel Loved"
+            },
+            {
+              "start": 7,
+              "end": 8,
+              "type": "song",
+              "text": "Freelove"
+            },
+            {
+              "start": 9,
+              "end": 11,
+              "type": "song",
+              "text": "Goodnight Lovers"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/music/train.txt"
+      }
+    ]
+  },
+  "CrossNER-politics": {
+    "spec": {
+      "task": "typed_span_extraction",
+      "entity_types": [
+        "country",
+        "election",
+        "event",
+        "location",
+        "misc",
+        "organisation",
+        "person",
+        "politicalparty",
+        "politician"
+      ],
+      "relation_types": []
+    },
+    "demos": [
+      {
+        "setting": "CrossNER-politics",
+        "source_split": "train",
+        "record_id": "politics:train:0000142",
+        "group_id": "politics:train:0000142",
+        "input_text": "Maharani Laxmi Bai Medical College in Jhansi are named after her .",
+        "tokens": [
+          "Maharani",
+          "Laxmi",
+          "Bai",
+          "Medical",
+          "College",
+          "in",
+          "Jhansi",
+          "are",
+          "named",
+          "after",
+          "her",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 0,
+              "end": 5,
+              "type": "organisation",
+              "text": "Maharani Laxmi Bai Medical College"
+            },
+            {
+              "start": 6,
+              "end": 7,
+              "type": "location",
+              "text": "Jhansi"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/politics/train.txt"
+      },
+      {
+        "setting": "CrossNER-politics",
+        "source_split": "train",
+        "record_id": "politics:train:0000058",
+        "group_id": "politics:train:0000058",
+        "input_text": "( 1961 Turkish general election , 1965 Turkish general election , 1969 Turkish general election )",
+        "tokens": [
+          "(",
+          "1961",
+          "Turkish",
+          "general",
+          "election",
+          ",",
+          "1965",
+          "Turkish",
+          "general",
+          "election",
+          ",",
+          "1969",
+          "Turkish",
+          "general",
+          "election",
+          ")"
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 1,
+              "end": 5,
+              "type": "election",
+              "text": "1961 Turkish general election"
+            },
+            {
+              "start": 6,
+              "end": 10,
+              "type": "election",
+              "text": "1965 Turkish general election"
+            },
+            {
+              "start": 11,
+              "end": 15,
+              "type": "election",
+              "text": "1969 Turkish general election"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/politics/train.txt"
+      },
+      {
+        "setting": "CrossNER-politics",
+        "source_split": "train",
+        "record_id": "politics:train:0000141",
+        "group_id": "politics:train:0000141",
+        "input_text": "The carrier traces its roots back to , initially serving Athens , Cairo , London , Malta , Paris , Rome and Tunis .",
+        "tokens": [
+          "The",
+          "carrier",
+          "traces",
+          "its",
+          "roots",
+          "back",
+          "to",
+          ",",
+          "initially",
+          "serving",
+          "Athens",
+          ",",
+          "Cairo",
+          ",",
+          "London",
+          ",",
+          "Malta",
+          ",",
+          "Paris",
+          ",",
+          "Rome",
+          "and",
+          "Tunis",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 10,
+              "end": 11,
+              "type": "location",
+              "text": "Athens"
+            },
+            {
+              "start": 12,
+              "end": 13,
+              "type": "location",
+              "text": "Cairo"
+            },
+            {
+              "start": 14,
+              "end": 15,
+              "type": "location",
+              "text": "London"
+            },
+            {
+              "start": 16,
+              "end": 17,
+              "type": "country",
+              "text": "Malta"
+            },
+            {
+              "start": 18,
+              "end": 19,
+              "type": "location",
+              "text": "Paris"
+            },
+            {
+              "start": 20,
+              "end": 21,
+              "type": "location",
+              "text": "Rome"
+            },
+            {
+              "start": 22,
+              "end": 23,
+              "type": "location",
+              "text": "Tunis"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/politics/train.txt"
+      }
+    ]
+  },
+  "CrossNER-science": {
+    "spec": {
+      "task": "typed_span_extraction",
+      "entity_types": [
+        "academicjournal",
+        "astronomicalobject",
+        "award",
+        "chemicalcompound",
+        "chemicalelement",
+        "country",
+        "discipline",
+        "enzyme",
+        "event",
+        "location",
+        "misc",
+        "organisation",
+        "person",
+        "protein",
+        "scientist",
+        "theory",
+        "university"
+      ],
+      "relation_types": []
+    },
+    "demos": [
+      {
+        "setting": "CrossNER-science",
+        "source_split": "train",
+        "record_id": "science:train:0000054",
+        "group_id": "science:train:0000054",
+        "input_text": "The exceptions are Venus and Uranus .",
+        "tokens": [
+          "The",
+          "exceptions",
+          "are",
+          "Venus",
+          "and",
+          "Uranus",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 3,
+              "end": 4,
+              "type": "astronomicalobject",
+              "text": "Venus"
+            },
+            {
+              "start": 5,
+              "end": 6,
+              "type": "astronomicalobject",
+              "text": "Uranus"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/science/train.txt"
+      },
+      {
+        "setting": "CrossNER-science",
+        "source_split": "train",
+        "record_id": "science:train:0000041",
+        "group_id": "science:train:0000041",
+        "input_text": "The planets have been designated Pr0201 b and Pr0211 b .",
+        "tokens": [
+          "The",
+          "planets",
+          "have",
+          "been",
+          "designated",
+          "Pr0201",
+          "b",
+          "and",
+          "Pr0211",
+          "b",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 5,
+              "end": 7,
+              "type": "astronomicalobject",
+              "text": "Pr0201 b"
+            },
+            {
+              "start": 8,
+              "end": 10,
+              "type": "astronomicalobject",
+              "text": "Pr0211 b"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/science/train.txt"
+      },
+      {
+        "setting": "CrossNER-science",
+        "source_split": "train",
+        "record_id": "science:train:0000114",
+        "group_id": "science:train:0000114",
+        "input_text": "CoRoT-7b and CoRoT-9b have already been observed by Spitzer .",
+        "tokens": [
+          "CoRoT-7b",
+          "and",
+          "CoRoT-9b",
+          "have",
+          "already",
+          "been",
+          "observed",
+          "by",
+          "Spitzer",
+          "."
+        ],
+        "gold": {
+          "entities": [
+            {
+              "start": 0,
+              "end": 1,
+              "type": "astronomicalobject",
+              "text": "CoRoT-7b"
+            },
+            {
+              "start": 2,
+              "end": 3,
+              "type": "astronomicalobject",
+              "text": "CoRoT-9b"
+            },
+            {
+              "start": 8,
+              "end": 9,
+              "type": "misc",
+              "text": "Spitzer"
+            }
+          ],
+          "relations": []
+        },
+        "bio_repairs": 0,
+        "source_file": "datasets_ext/crossner/ner_data/science/train.txt"
+      }
+    ]
+  },
+  "FiNER-139": {
+    "spec": {
+      "task": "typed_span_extraction",
+      "entity_types": [
+        "AccrualForEnvironmentalLossContingencies",
+        "AcquiredFiniteLivedIntangibleAssetsWeightedAverageUsefulLife",
+        "AllocatedShareBasedCompensationExpense",
+        "AmortizationOfFinancingCosts",
+        "AmortizationOfIntangibleAssets",
+        "AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount",
+        "AreaOfRealEstateProperty",
+        "AssetImpairmentCharges",
+        "BusinessAcquisitionEquityInterestsIssuedOrIssuableNumberOfSharesIssued",
+        "BusinessAcquisitionPercentageOfVotingInterestsAcquired",
+        "BusinessCombinationAcquisitionRelatedCosts",
+        "BusinessCombinationConsiderationTransferred1",
+        "BusinessCombinationContingentConsiderationLiability",
+        "BusinessCombinationRecognizedIdentifiableAssetsAcquiredAndLiabilitiesAssumedIntangibleAssetsOtherThanGoodwill",
+        "BusinessCombinationRecognizedIdentifiableAssetsAcquiredAndLiabilitiesAssumedIntangibles",
+        "CapitalizedContractCostAmortization",
+        "CashAndCashEquivalentsFairValueDisclosure",
+        "ClassOfWarrantOrRightExercisePriceOfWarrantsOrRights1",
+        "CommonStockCapitalSharesReservedForFutureIssuance",
+        "CommonStockDividendsPerShareDeclared",
+        "CommonStockParOrStatedValuePerShare",
+        "CommonStockSharesAuthorized",
+        "CommonStockSharesOutstanding",
+        "ConcentrationRiskPercentage1",
+        "ContractWithCustomerLiability",
+        "ContractWithCustomerLiabilityRevenueRecognized",
+        "CumulativeEffectOfNewAccountingPrincipleInPeriodOfAdoption",
+        "DebtInstrumentBasisSpreadOnVariableRate1",
+        "DebtInstrumentCarryingAmount",
+        "DebtInstrumentConvertibleConversionPrice1",
+        "DebtInstrumentFaceAmount",
+        "DebtInstrumentFairValue",
+        "DebtInstrumentInterestRateEffectivePercentage",
+        "DebtInstrumentInterestRateStatedPercentage",
+        "DebtInstrumentMaturityDate",
+        "DebtInstrumentRedemptionPricePercentage",
+        "DebtInstrumentTerm",
+        "DebtInstrumentUnamortizedDiscount",
+        "DebtWeightedAverageInterestRate",
+        "DeferredFinanceCostsGross",
+        "DeferredFinanceCostsNet",
+        "DefinedBenefitPlanContributionsByEmployer",
+        "DefinedContributionPlanCostRecognized",
+        "Depreciation",
+        "DerivativeFixedInterestRate",
+        "DerivativeNotionalAmount",
+        "DisposalGroupIncludingDiscontinuedOperationConsideration",
+        "EffectiveIncomeTaxRateContinuingOperations",
+        "EffectiveIncomeTaxRateReconciliationAtFederalStatutoryIncomeTaxRate",
+        "EmployeeServiceShareBasedCompensationNonvestedAwardsTotalCompensationCostNotYetRecognized",
+        "EmployeeServiceShareBasedCompensationNonvestedAwardsTotalCompensationCostNotYetRecognizedPeriodForRecognition1",
+        "EmployeeServiceShareBasedCompensationNonvestedAwardsTotalCompensationCostNotYetRecognizedShareBasedAwardsOtherThanOptions",
+        "EmployeeServiceShareBasedCompensationTaxBenefitFromCompensationExpense",
+        "EquityMethodInvestmentOwnershipPercentage",
+        "EquityMethodInvestments",
+        "FiniteLivedIntangibleAssetUsefulLife",
+        "GainsLossesOnExtinguishmentOfDebt",
+        "Goodwill",
+        "GoodwillImpairmentLoss",
+        "GuaranteeObligationsMaximumExposure",
+        "IncomeLossFromEquityMethodInvestments",
+        "IncomeTaxExpenseBenefit",
+        "InterestExpense",
+        "InterestExpenseDebt",
+        "LeaseAndRentalExpense",
+        "LesseeOperatingLeaseRenewalTerm",
+        "LesseeOperatingLeaseTermOfContract",
+        "LettersOfCreditOutstandingAmount",
+        "LineOfCredit",
+        "LineOfCreditFacilityCommitmentFeePercentage",
+        "LineOfCreditFacilityCurrentBorrowingCapacity",
+        "LineOfCreditFacilityInterestRateAtPeriodEnd",
+        "LineOfCreditFacilityMaximumBorrowingCapacity",
+        "LineOfCreditFacilityRemainingBorrowingCapacity",
+        "LineOfCreditFacilityUnusedCapacityCommitmentFeePercentage",
+        "LongTermDebt",
+        "LongTermDebtFairValue",
+        "LossContingencyAccrualAtCarryingValue",
+        "LossContingencyDamagesSoughtValue",
+        "LossContingencyEstimateOfPossibleLoss",
+        "LossContingencyPendingClaimsNumber",
+        "MinorityInterestOwnershipPercentageByNoncontrollingOwners",
+        "MinorityInterestOwnershipPercentageByParent",
+        "NumberOfOperatingSegments",
+        "NumberOfRealEstateProperties",
+        "NumberOfReportableSegments",
+        "OperatingLeaseCost",
+        "OperatingLeaseExpense",
+        "OperatingLeaseLiability",
+        "OperatingLeasePayments",
+        "OperatingLeaseRightOfUseAsset",
+        "OperatingLeaseWeightedAverageDiscountRatePercent",
+        "OperatingLeaseWeightedAverageRemainingLeaseTerm1",
+        "OperatingLeasesRentExpenseNet",
+        "OperatingLossCarryforwards",
+        "PaymentsToAcquireBusinessesGross",
+        "PaymentsToAcquireBusinessesNetOfCashAcquired",
+        "PreferredStockDividendRatePercentage",
+        "PreferredStockSharesAuthorized",
+        "ProceedsFromIssuanceOfCommonStock",
+        "PropertyPlantAndEquipmentUsefulLife",
+        "PublicUtilitiesRequestedRateIncreaseDecreaseAmount",
+        "RelatedPartyTransactionAmountsOfTransaction",
+        "RelatedPartyTransactionExpensesFromTransactionsWithRelatedParty",
+        "RepaymentsOfDebt",
+        "RestructuringAndRelatedCostExpectedCost1",
+        "RestructuringCharges",
+        "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "RevenueFromContractWithCustomerIncludingAssessedTax",
+        "RevenueFromRelatedParties",
+        "RevenueRemainingPerformanceObligation",
+        "Revenues",
+        "SaleOfStockNumberOfSharesIssuedInTransaction",
+        "SaleOfStockPricePerShare",
+        "ShareBasedCompensation",
+        "ShareBasedCompensationArrangementByShareBasedPaymentAwardAwardVestingPeriod1",
+        "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsGrantsInPeriod",
+        "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsGrantsInPeriodWeightedAverageGrantDateFairValue",
+        "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsNonvestedNumber",
+        "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsVestedInPeriodTotalFairValue",
+        "ShareBasedCompensationArrangementByShareBasedPaymentAwardNumberOfSharesAuthorized",
+        "ShareBasedCompensationArrangementByShareBasedPaymentAwardNumberOfSharesAvailableForGrant",
+        "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsExercisesInPeriodTotalIntrinsicValue",
+        "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsGrantsInPeriodGross",
+        "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsGrantsInPeriodWeightedAverageGrantDateFairValue",
+        "SharePrice",
+        "SharebasedCompensationArrangementBySharebasedPaymentAwardAwardVestingRightsPercentage",
+        "SharebasedCompensationArrangementBySharebasedPaymentAwardExpirationPeriod",
+        "StockIssuedDuringPeriodSharesNewIssues",
+        "StockRepurchaseProgramAuthorizedAmount1",
+        "StockRepurchaseProgramRemainingAuthorizedRepurchaseAmount1",
+        "StockRepurchasedAndRetiredDuringPeriodShares",
+        "StockRepurchasedDuringPeriodShares",
+        "SupplementalInformationForPropertyCasualtyInsuranceUnderwritersPriorYearClaimsAndClaimsAdjustmentExpense",
+        "TreasuryStockAcquiredAverageCostPerShare",
+        "TreasuryStockSharesAcquired",
+        "TreasuryStockValueAcquiredCostMethod",
+        "UnrecognizedTaxBenefits",
+        "UnrecognizedTaxBenefitsThatWouldImpactEffectiveTaxRate"
+      ],
+      "relation_types": []
+    },
+    "demos": [
+      {
+        "setting": "FiNER-139",
+        "record_id": "finer:train:8348",
+        "group_id": "finer:train:8348",
+        "input_text": "or LIBOR plus 2.0 percent .",
+        "text_sha256": "257f7847d98bdc285f42af24c4a9dcccb937b59fc0c9ac4d4837702cda8e00fa",
+        "gold": {
+          "entities": [
+            {
+              "start": 3,
+              "end": 4,
+              "type": "DebtInstrumentBasisSpreadOnVariableRate1",
+              "text": "2.0"
+            }
+          ],
+          "relations": []
+        },
+        "task_schema": {
+          "task": "typed_span_extraction",
+          "entity_types": [
+            "DebtInstrumentBasisSpreadOnVariableRate1"
+          ],
+          "relation_types": []
+        },
+        "source_file": "datasets_ext/finer139/train.jsonl",
+        "source_split": "train",
+        "input_unit": "sentence_or_source_record",
+        "bio_repairs": 0,
+        "tokens": [
+          "or",
+          "LIBOR",
+          "plus",
+          "2.0",
+          "percent",
+          "."
+        ]
+      },
+      {
+        "setting": "FiNER-139",
+        "record_id": "finer:train:15064",
+        "group_id": "finer:train:15064",
+        "input_text": "Alleged damages totaled $ 500,996 .",
+        "text_sha256": "d7c0d7f19ee1fe97eb9f5eabbff7e18f27abaff0b860821ba0e2902d46db8a13",
+        "gold": {
+          "entities": [
+            {
+              "start": 4,
+              "end": 5,
+              "type": "LossContingencyDamagesSoughtValue",
+              "text": "500,996"
+            }
+          ],
+          "relations": []
+        },
+        "task_schema": {
+          "task": "typed_span_extraction",
+          "entity_types": [
+            "LossContingencyDamagesSoughtValue"
+          ],
+          "relation_types": []
+        },
+        "source_file": "datasets_ext/finer139/train.jsonl",
+        "source_split": "train",
+        "input_unit": "sentence_or_source_record",
+        "bio_repairs": 0,
+        "tokens": [
+          "Alleged",
+          "damages",
+          "totaled",
+          "$",
+          "500,996",
+          "."
+        ]
+      },
+      {
+        "setting": "FiNER-139",
+        "record_id": "finer:train:13798",
+        "group_id": "finer:train:13798",
+        "input_text": "This note matures on January 9 , 2018 .",
+        "text_sha256": "22e951857c5b23b4a7932d1956a523fa5bdd7205d1edc94c91d95cb3aa6ca34c",
+        "gold": {
+          "entities": [
+            {
+              "start": 4,
+              "end": 8,
+              "type": "DebtInstrumentMaturityDate",
+              "text": "January 9 , 2018"
+            }
+          ],
+          "relations": []
+        },
+        "task_schema": {
+          "task": "typed_span_extraction",
+          "entity_types": [
+            "DebtInstrumentMaturityDate"
+          ],
+          "relation_types": []
+        },
+        "source_file": "datasets_ext/finer139/train.jsonl",
+        "source_split": "train",
+        "input_unit": "sentence_or_source_record",
+        "bio_repairs": 0,
+        "tokens": [
+          "This",
+          "note",
+          "matures",
+          "on",
+          "January",
+          "9",
+          ",",
+          "2018",
+          "."
+        ]
+      }
+    ]
+  },
+  "CUAD": {
+    "spec": {
+      "task": "question_conditioned_span_extraction",
+      "output_fields": [
+        "answers"
+      ]
+    },
+    "demos": [
+      {
+        "setting": "CUAD",
+        "record_id": "cuad:train:2:0:0",
+        "group_id": "cuad:644b67c819fbca9cf432",
+        "input_text": "Exhibit 1\n\nJOINT FILING AGREEMENT\n\nThe undersigned hereby agree to jointly prepare and file with the applicable regulatory authorities this Schedule 13G or Schedule 13D and any future amendments thereto reporting each of the undersigned's ownership of securities of the issuer named herein, and hereby affirm that such Schedule 13G or Schedule 13D is being filed on behalf of each of the undersigned pursuant to and in accordance with the provisions of Rule 13d-1(k) under the Securities Exchange Act of 1934. The undersigned acknowledge that each shall be responsible for the timely filing of such amendments, and for the completeness and accuracy of the information concerning her or it contained therein, but shall not be responsible for the completeness and accuracy of the information concerning the other, except to the extent that she or it knows or has reason to believe that such information is inaccurate.\n\nDated: March 27, 2020.\n\n/s/ Shelby J. Butterfield Shelby J. Butterfield\n\nBUTTERFIELD FAMILY TRUST\n\nBy: /s/ Shelby J. Butterfield Shelby J. Butterfield Co-Trustee\n\n1",
+        "text_sha256": "c2026111e62647e4b40f3f946105ffbdffeb59a79a51f6515f4ff11fc6a0b481",
+        "gold": {
+          "answers": [
+            {
+              "text": "JOINT FILING AGREEMENT",
+              "start_char": 11,
+              "end_char": 33
+            }
+          ]
+        },
+        "task_schema": {
+          "task": "question_conditioned_span_extraction"
+        },
+        "source_file": "datasets_ext/cuad/train_separate_questions.json",
+        "source_split": "train",
+        "input_unit": "contract_question",
+        "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+        "source_question_id": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT__Document Name_0",
+        "is_impossible": false,
+        "contract_title": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT"
+      },
+      {
+        "setting": "CUAD",
+        "record_id": "cuad:train:2:0:2",
+        "group_id": "cuad:644b67c819fbca9cf432",
+        "input_text": "Exhibit 1\n\nJOINT FILING AGREEMENT\n\nThe undersigned hereby agree to jointly prepare and file with the applicable regulatory authorities this Schedule 13G or Schedule 13D and any future amendments thereto reporting each of the undersigned's ownership of securities of the issuer named herein, and hereby affirm that such Schedule 13G or Schedule 13D is being filed on behalf of each of the undersigned pursuant to and in accordance with the provisions of Rule 13d-1(k) under the Securities Exchange Act of 1934. The undersigned acknowledge that each shall be responsible for the timely filing of such amendments, and for the completeness and accuracy of the information concerning her or it contained therein, but shall not be responsible for the completeness and accuracy of the information concerning the other, except to the extent that she or it knows or has reason to believe that such information is inaccurate.\n\nDated: March 27, 2020.\n\n/s/ Shelby J. Butterfield Shelby J. Butterfield\n\nBUTTERFIELD FAMILY TRUST\n\nBy: /s/ Shelby J. Butterfield Shelby J. Butterfield Co-Trustee\n\n1",
+        "text_sha256": "c2026111e62647e4b40f3f946105ffbdffeb59a79a51f6515f4ff11fc6a0b481",
+        "gold": {
+          "answers": [
+            {
+              "text": "Shelby J. Butterfield",
+              "start_char": 945,
+              "end_char": 966
+            },
+            {
+              "text": "Co-Trustee",
+              "start_char": 1068,
+              "end_char": 1078
+            }
+          ]
+        },
+        "task_schema": {
+          "task": "question_conditioned_span_extraction"
+        },
+        "source_file": "datasets_ext/cuad/train_separate_questions.json",
+        "source_split": "train",
+        "input_unit": "contract_question",
+        "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+        "source_question_id": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT__Parties_1",
+        "is_impossible": false,
+        "contract_title": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT"
+      },
+      {
+        "setting": "CUAD",
+        "record_id": "cuad:train:2:0:3",
+        "group_id": "cuad:644b67c819fbca9cf432",
+        "input_text": "Exhibit 1\n\nJOINT FILING AGREEMENT\n\nThe undersigned hereby agree to jointly prepare and file with the applicable regulatory authorities this Schedule 13G or Schedule 13D and any future amendments thereto reporting each of the undersigned's ownership of securities of the issuer named herein, and hereby affirm that such Schedule 13G or Schedule 13D is being filed on behalf of each of the undersigned pursuant to and in accordance with the provisions of Rule 13d-1(k) under the Securities Exchange Act of 1934. The undersigned acknowledge that each shall be responsible for the timely filing of such amendments, and for the completeness and accuracy of the information concerning her or it contained therein, but shall not be responsible for the completeness and accuracy of the information concerning the other, except to the extent that she or it knows or has reason to believe that such information is inaccurate.\n\nDated: March 27, 2020.\n\n/s/ Shelby J. Butterfield Shelby J. Butterfield\n\nBUTTERFIELD FAMILY TRUST\n\nBy: /s/ Shelby J. Butterfield Shelby J. Butterfield Co-Trustee\n\n1",
+        "text_sha256": "c2026111e62647e4b40f3f946105ffbdffeb59a79a51f6515f4ff11fc6a0b481",
+        "gold": {
+          "answers": [
+            {
+              "text": "March 27, 2020.",
+              "start_char": 924,
+              "end_char": 939
+            }
+          ]
+        },
+        "task_schema": {
+          "task": "question_conditioned_span_extraction"
+        },
+        "source_file": "datasets_ext/cuad/train_separate_questions.json",
+        "source_split": "train",
+        "input_unit": "contract_question",
+        "question": "Highlight the parts (if any) of this contract related to \"Agreement Date\" that should be reviewed by a lawyer. Details: The date of the contract",
+        "source_question_id": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT__Agreement Date_0",
+        "is_impossible": false,
+        "contract_title": "NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT"
+      }
+    ]
+  },
+  "DocRED": {
+    "spec": {
+      "task": "document_relation_extraction",
+      "relation_types": [
+        "P1001",
+        "P102",
+        "P1056",
+        "P108",
+        "P112",
+        "P118",
+        "P1198",
+        "P123",
+        "P127",
+        "P131",
+        "P1336",
+        "P1344",
+        "P136",
+        "P1365",
+        "P1366",
+        "P137",
+        "P1376",
+        "P140",
+        "P1412",
+        "P1441",
+        "P150",
+        "P155",
+        "P156",
+        "P159",
+        "P161",
+        "P162",
+        "P166",
+        "P17",
+        "P170",
+        "P171",
+        "P172",
+        "P175",
+        "P176",
+        "P178",
+        "P179",
+        "P19",
+        "P190",
+        "P194",
+        "P20",
+        "P205",
+        "P206",
+        "P22",
+        "P241",
+        "P25",
+        "P26",
+        "P264",
+        "P27",
+        "P272",
+        "P276",
+        "P279",
+        "P30",
+        "P31",
+        "P3373",
+        "P35",
+        "P355",
+        "P36",
+        "P361",
+        "P364",
+        "P37",
+        "P39",
+        "P40",
+        "P400",
+        "P403",
+        "P449",
+        "P463",
+        "P488",
+        "P495",
+        "P50",
+        "P527",
+        "P54",
+        "P551",
+        "P569",
+        "P57",
+        "P570",
+        "P571",
+        "P576",
+        "P577",
+        "P58",
+        "P580",
+        "P582",
+        "P585",
+        "P6",
+        "P607",
+        "P674",
+        "P676",
+        "P69",
+        "P706",
+        "P710",
+        "P737",
+        "P740",
+        "P749",
+        "P800",
+        "P807",
+        "P840",
+        "P86",
+        "P937"
+      ],
+      "rel_info": {
+        "P6": "head of government",
+        "P17": "country",
+        "P19": "place of birth",
+        "P20": "place of death",
+        "P22": "father",
+        "P25": "mother",
+        "P26": "spouse",
+        "P27": "country of citizenship",
+        "P30": "continent",
+        "P31": "instance of",
+        "P35": "head of state",
+        "P36": "capital",
+        "P37": "official language",
+        "P39": "position held",
+        "P40": "child",
+        "P50": "author",
+        "P54": "member of sports team",
+        "P57": "director",
+        "P58": "screenwriter",
+        "P69": "educated at",
+        "P86": "composer",
+        "P102": "member of political party",
+        "P108": "employer",
+        "P112": "founded by",
+        "P118": "league",
+        "P123": "publisher",
+        "P127": "owned by",
+        "P131": "located in the administrative territorial entity",
+        "P136": "genre",
+        "P137": "operator",
+        "P140": "religion",
+        "P150": "contains administrative territorial entity",
+        "P155": "follows",
+        "P156": "followed by",
+        "P159": "headquarters location",
+        "P161": "cast member",
+        "P162": "producer",
+        "P166": "award received",
+        "P170": "creator",
+        "P171": "parent taxon",
+        "P172": "ethnic group",
+        "P175": "performer",
+        "P176": "manufacturer",
+        "P178": "developer",
+        "P179": "series",
+        "P190": "sister city",
+        "P194": "legislative body",
+        "P205": "basin country",
+        "P206": "located in or next to body of water",
+        "P241": "military branch",
+        "P264": "record label",
+        "P272": "production company",
+        "P276": "location",
+        "P279": "subclass of",
+        "P355": "subsidiary",
+        "P361": "part of",
+        "P364": "original language of work",
+        "P400": "platform",
+        "P403": "mouth of the watercourse",
+        "P449": "original network",
+        "P463": "member of",
+        "P488": "chairperson",
+        "P495": "country of origin",
+        "P527": "has part",
+        "P551": "residence",
+        "P569": "date of birth",
+        "P570": "date of death",
+        "P571": "inception",
+        "P576": "dissolved, abolished or demolished",
+        "P577": "publication date",
+        "P580": "start time",
+        "P582": "end time",
+        "P585": "point in time",
+        "P607": "conflict",
+        "P674": "characters",
+        "P676": "lyrics by",
+        "P706": "located on terrain feature",
+        "P710": "participant",
+        "P737": "influenced by",
+        "P740": "location of formation",
+        "P749": "parent organization",
+        "P800": "notable work",
+        "P807": "separated from",
+        "P840": "narrative location",
+        "P937": "work location",
+        "P1001": "applies to jurisdiction",
+        "P1056": "product or material produced",
+        "P1198": "unemployment rate",
+        "P1336": "territory claimed by",
+        "P1344": "participant of",
+        "P1365": "replaces",
+        "P1366": "replaced by",
+        "P1376": "capital of",
+        "P1412": "languages spoken, written or signed",
+        "P1441": "present in work",
+        "P3373": "sibling"
+      }
+    },
+    "demos": [
+      {
+        "setting": "DocRED",
+        "record_id": "docred:train_annotated:02644",
+        "group_id": "docred:a2fc792d68c82ef4f73d",
+        "input_text": "\" Pass It On \" is a song by The Coral , which was taken as the second single from their 2003 album , Magic and Medicine .\n\" Pass It On \" is The Coral 's highest charting single to date , reaching number five in the UK Singles Chart .\n\" Pass It On \" was not only released on CD and vinyl but also on DVD which contains 2 b - sides and a 3-minute documentary about the band .\nThe song is similar in structure to The Beatles song \" You Like Me Too Much \" .\nIt appeared in an episode of Scrubs , \" My Turf War \" and is featured in the theatrical trailer for Ken Loach 's film Looking for Eric .",
+        "text_sha256": "ab3dc75254a129884eea9ad81f69bf7baa0d132099d99aeac9a06b9e5d0327e1",
+        "gold": {
+          "relations": [
+            {
+              "head": "E0012",
+              "tail": "E0011",
+              "type": "P361"
+            },
+            {
+              "head": "E0012",
+              "tail": "E0011",
+              "type": "P179"
+            },
+            {
+              "head": "E0014",
+              "tail": "E0013",
+              "type": "P57"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0002",
+              "type": "P577"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0003",
+              "type": "P361"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0001",
+              "type": "P175"
+            },
+            {
+              "head": "E0010",
+              "tail": "E0009",
+              "type": "P175"
+            },
+            {
+              "head": "E0003",
+              "tail": "E0002",
+              "type": "P577"
+            },
+            {
+              "head": "E0003",
+              "tail": "E0001",
+              "type": "P175"
+            }
+          ]
+        },
+        "task_schema": {
+          "task": "document_relation_extraction",
+          "relation_types": [
+            "P1001",
+            "P102",
+            "P1056",
+            "P108",
+            "P112",
+            "P118",
+            "P1198",
+            "P123",
+            "P127",
+            "P131",
+            "P1336",
+            "P1344",
+            "P136",
+            "P1365",
+            "P1366",
+            "P137",
+            "P1376",
+            "P140",
+            "P1412",
+            "P1441",
+            "P150",
+            "P155",
+            "P156",
+            "P159",
+            "P161",
+            "P162",
+            "P166",
+            "P17",
+            "P170",
+            "P171",
+            "P172",
+            "P175",
+            "P176",
+            "P178",
+            "P179",
+            "P19",
+            "P190",
+            "P194",
+            "P20",
+            "P205",
+            "P206",
+            "P22",
+            "P241",
+            "P25",
+            "P26",
+            "P264",
+            "P27",
+            "P272",
+            "P276",
+            "P279",
+            "P30",
+            "P31",
+            "P3373",
+            "P35",
+            "P355",
+            "P36",
+            "P361",
+            "P364",
+            "P37",
+            "P39",
+            "P40",
+            "P400",
+            "P403",
+            "P449",
+            "P463",
+            "P488",
+            "P495",
+            "P50",
+            "P527",
+            "P54",
+            "P551",
+            "P569",
+            "P57",
+            "P570",
+            "P571",
+            "P576",
+            "P577",
+            "P58",
+            "P580",
+            "P582",
+            "P585",
+            "P6",
+            "P607",
+            "P674",
+            "P676",
+            "P69",
+            "P706",
+            "P710",
+            "P737",
+            "P740",
+            "P749",
+            "P800",
+            "P807",
+            "P840",
+            "P86",
+            "P937"
+          ]
+        },
+        "source_file": "datasets_ext/docred/train_annotated.json",
+        "source_split": "train_annotated",
+        "input_unit": "document",
+        "title": "Pass It On (song)",
+        "clusters": [
+          {
+            "id": "E0000",
+            "mentions": [
+              {
+                "text": "Pass It On",
+                "type": "MISC",
+                "start_char": 2,
+                "end_char": 12,
+                "sentence_index": 0
+              },
+              {
+                "text": "Pass It On",
+                "type": "MISC",
+                "start_char": 124,
+                "end_char": 134,
+                "sentence_index": 1
+              },
+              {
+                "text": "Pass It On",
+                "type": "MISC",
+                "start_char": 236,
+                "end_char": 246,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0001",
+            "mentions": [
+              {
+                "text": "The Coral",
+                "type": "ORG",
+                "start_char": 28,
+                "end_char": 37,
+                "sentence_index": 0
+              },
+              {
+                "text": "The Coral",
+                "type": "ORG",
+                "start_char": 140,
+                "end_char": 149,
+                "sentence_index": 1
+              }
+            ]
+          },
+          {
+            "id": "E0002",
+            "mentions": [
+              {
+                "text": "2003",
+                "type": "TIME",
+                "start_char": 88,
+                "end_char": 92,
+                "sentence_index": 0
+              }
+            ]
+          },
+          {
+            "id": "E0003",
+            "mentions": [
+              {
+                "text": "Magic and Medicine",
+                "type": "MISC",
+                "start_char": 101,
+                "end_char": 119,
+                "sentence_index": 0
+              }
+            ]
+          },
+          {
+            "id": "E0004",
+            "mentions": [
+              {
+                "text": "UK Singles Chart",
+                "type": "MISC",
+                "start_char": 215,
+                "end_char": 231,
+                "sentence_index": 1
+              }
+            ]
+          },
+          {
+            "id": "E0005",
+            "mentions": [
+              {
+                "text": "CD",
+                "type": "MISC",
+                "start_char": 274,
+                "end_char": 276,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0006",
+            "mentions": [
+              {
+                "text": "DVD",
+                "type": "MISC",
+                "start_char": 299,
+                "end_char": 302,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0007",
+            "mentions": [
+              {
+                "text": "2",
+                "type": "NUM",
+                "start_char": 318,
+                "end_char": 319,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0008",
+            "mentions": [
+              {
+                "text": "3-minute",
+                "type": "TIME",
+                "start_char": 336,
+                "end_char": 344,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0009",
+            "mentions": [
+              {
+                "text": "Beatles",
+                "type": "ORG",
+                "start_char": 414,
+                "end_char": 421,
+                "sentence_index": 3
+              }
+            ]
+          },
+          {
+            "id": "E0010",
+            "mentions": [
+              {
+                "text": "You Like Me Too Much",
+                "type": "MISC",
+                "start_char": 429,
+                "end_char": 449,
+                "sentence_index": 3
+              }
+            ]
+          },
+          {
+            "id": "E0011",
+            "mentions": [
+              {
+                "text": "Scrubs",
+                "type": "MISC",
+                "start_char": 483,
+                "end_char": 489,
+                "sentence_index": 4
+              }
+            ]
+          },
+          {
+            "id": "E0012",
+            "mentions": [
+              {
+                "text": "My Turf War",
+                "type": "MISC",
+                "start_char": 494,
+                "end_char": 505,
+                "sentence_index": 4
+              }
+            ]
+          },
+          {
+            "id": "E0013",
+            "mentions": [
+              {
+                "text": "Ken Loach",
+                "type": "PER",
+                "start_char": 554,
+                "end_char": 563,
+                "sentence_index": 4
+              }
+            ]
+          },
+          {
+            "id": "E0014",
+            "mentions": [
+              {
+                "text": "Looking for Eric",
+                "type": "MISC",
+                "start_char": 572,
+                "end_char": 588,
+                "sentence_index": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "setting": "DocRED",
+        "record_id": "docred:train_annotated:02788",
+        "group_id": "docred:751a76bc3b6f85f3653d",
+        "input_text": "Oleg Ivanovich Dahl (; 25 May 1941 , Moscow – 3 March 1981 , Kiev ) was a Soviet actor .\nHe acted in films , from classics of drama to fairy tales and adventures .\nHis most popular works included Zhenya , Zhenechka and Katyusha ( 1967 ) , Chronicles of a Dive Bomber ( 1967 ) , An Old , Old Tale ( 1970 ) , King Lear ( 1969 ) , On Thursday and Never Again ( 1977 ) , September Vacation ( 1979 ) .\nOleg Dahl played his last cinema role in Uninvited Friend by Leonid Maryagin in 1981 .\nHe worked in Sovremennik Theatre ( 1963 - 1971 , 1973 - 1975 ) and in Malaia Bronnaia Theatre ( 1975 - 1978 ) .",
+        "text_sha256": "b78a1fae39d08868998825cefffced8ce8c110816431ea8b6efce9b4fbc4432d",
+        "gold": {
+          "relations": [
+            {
+              "head": "E0000",
+              "tail": "E0002",
+              "type": "P19"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0004",
+              "type": "P20"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0001",
+              "type": "P569"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0003",
+              "type": "P570"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0005",
+              "type": "P27"
+            },
+            {
+              "head": "E0008",
+              "tail": "E0007",
+              "type": "P577"
+            },
+            {
+              "head": "E0009",
+              "tail": "E0010",
+              "type": "P577"
+            },
+            {
+              "head": "E0011",
+              "tail": "E0012",
+              "type": "P577"
+            },
+            {
+              "head": "E0013",
+              "tail": "E0014",
+              "type": "P577"
+            },
+            {
+              "head": "E0015",
+              "tail": "E0016",
+              "type": "P577"
+            },
+            {
+              "head": "E0017",
+              "tail": "E0018",
+              "type": "P57"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0019",
+              "type": "P570"
+            }
+          ]
+        },
+        "task_schema": {
+          "task": "document_relation_extraction",
+          "relation_types": [
+            "P1001",
+            "P102",
+            "P1056",
+            "P108",
+            "P112",
+            "P118",
+            "P1198",
+            "P123",
+            "P127",
+            "P131",
+            "P1336",
+            "P1344",
+            "P136",
+            "P1365",
+            "P1366",
+            "P137",
+            "P1376",
+            "P140",
+            "P1412",
+            "P1441",
+            "P150",
+            "P155",
+            "P156",
+            "P159",
+            "P161",
+            "P162",
+            "P166",
+            "P17",
+            "P170",
+            "P171",
+            "P172",
+            "P175",
+            "P176",
+            "P178",
+            "P179",
+            "P19",
+            "P190",
+            "P194",
+            "P20",
+            "P205",
+            "P206",
+            "P22",
+            "P241",
+            "P25",
+            "P26",
+            "P264",
+            "P27",
+            "P272",
+            "P276",
+            "P279",
+            "P30",
+            "P31",
+            "P3373",
+            "P35",
+            "P355",
+            "P36",
+            "P361",
+            "P364",
+            "P37",
+            "P39",
+            "P40",
+            "P400",
+            "P403",
+            "P449",
+            "P463",
+            "P488",
+            "P495",
+            "P50",
+            "P527",
+            "P54",
+            "P551",
+            "P569",
+            "P57",
+            "P570",
+            "P571",
+            "P576",
+            "P577",
+            "P58",
+            "P580",
+            "P582",
+            "P585",
+            "P6",
+            "P607",
+            "P674",
+            "P676",
+            "P69",
+            "P706",
+            "P710",
+            "P737",
+            "P740",
+            "P749",
+            "P800",
+            "P807",
+            "P840",
+            "P86",
+            "P937"
+          ]
+        },
+        "source_file": "datasets_ext/docred/train_annotated.json",
+        "source_split": "train_annotated",
+        "input_unit": "document",
+        "title": "Oleg Dahl",
+        "clusters": [
+          {
+            "id": "E0000",
+            "mentions": [
+              {
+                "text": "Oleg Ivanovich Dahl",
+                "type": "PER",
+                "start_char": 0,
+                "end_char": 19,
+                "sentence_index": 0
+              },
+              {
+                "text": "Oleg Dahl",
+                "type": "PER",
+                "start_char": 397,
+                "end_char": 406,
+                "sentence_index": 3
+              }
+            ]
+          },
+          {
+            "id": "E0001",
+            "mentions": [
+              {
+                "text": "25 May 1941",
+                "type": "TIME",
+                "start_char": 23,
+                "end_char": 34,
+                "sentence_index": 0
+              }
+            ]
+          },
+          {
+            "id": "E0002",
+            "mentions": [
+              {
+                "text": "Moscow",
+                "type": "LOC",
+                "start_char": 37,
+                "end_char": 43,
+                "sentence_index": 0
+              }
+            ]
+          },
+          {
+            "id": "E0003",
+            "mentions": [
+              {
+                "text": "3 March 1981",
+                "type": "TIME",
+                "start_char": 46,
+                "end_char": 58,
+                "sentence_index": 0
+              }
+            ]
+          },
+          {
+            "id": "E0004",
+            "mentions": [
+              {
+                "text": "Kiev",
+                "type": "LOC",
+                "start_char": 61,
+                "end_char": 65,
+                "sentence_index": 0
+              }
+            ]
+          },
+          {
+            "id": "E0005",
+            "mentions": [
+              {
+                "text": "Soviet",
+                "type": "LOC",
+                "start_char": 74,
+                "end_char": 80,
+                "sentence_index": 0
+              }
+            ]
+          },
+          {
+            "id": "E0006",
+            "mentions": [
+              {
+                "text": "Zhenya , Zhenechka and Katyusha",
+                "type": "MISC",
+                "start_char": 196,
+                "end_char": 227,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0007",
+            "mentions": [
+              {
+                "text": "1967",
+                "type": "TIME",
+                "start_char": 230,
+                "end_char": 234,
+                "sentence_index": 2
+              },
+              {
+                "text": "1967",
+                "type": "TIME",
+                "start_char": 269,
+                "end_char": 273,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0008",
+            "mentions": [
+              {
+                "text": "Chronicles of a Dive Bomber",
+                "type": "MISC",
+                "start_char": 239,
+                "end_char": 266,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0009",
+            "mentions": [
+              {
+                "text": "An Old , Old Tale",
+                "type": "MISC",
+                "start_char": 278,
+                "end_char": 295,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0010",
+            "mentions": [
+              {
+                "text": "1970",
+                "type": "TIME",
+                "start_char": 298,
+                "end_char": 302,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0011",
+            "mentions": [
+              {
+                "text": "King Lear",
+                "type": "MISC",
+                "start_char": 307,
+                "end_char": 316,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0012",
+            "mentions": [
+              {
+                "text": "1969",
+                "type": "TIME",
+                "start_char": 319,
+                "end_char": 323,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0013",
+            "mentions": [
+              {
+                "text": "On Thursday and Never Again",
+                "type": "MISC",
+                "start_char": 328,
+                "end_char": 355,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0014",
+            "mentions": [
+              {
+                "text": "1977",
+                "type": "TIME",
+                "start_char": 358,
+                "end_char": 362,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0015",
+            "mentions": [
+              {
+                "text": "September Vacation",
+                "type": "MISC",
+                "start_char": 367,
+                "end_char": 385,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0016",
+            "mentions": [
+              {
+                "text": "1979",
+                "type": "TIME",
+                "start_char": 388,
+                "end_char": 392,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0017",
+            "mentions": [
+              {
+                "text": "Uninvited Friend",
+                "type": "MISC",
+                "start_char": 438,
+                "end_char": 454,
+                "sentence_index": 3
+              }
+            ]
+          },
+          {
+            "id": "E0018",
+            "mentions": [
+              {
+                "text": "Leonid Maryagin",
+                "type": "PER",
+                "start_char": 458,
+                "end_char": 473,
+                "sentence_index": 3
+              }
+            ]
+          },
+          {
+            "id": "E0019",
+            "mentions": [
+              {
+                "text": "1981",
+                "type": "TIME",
+                "start_char": 477,
+                "end_char": 481,
+                "sentence_index": 3
+              }
+            ]
+          },
+          {
+            "id": "E0020",
+            "mentions": [
+              {
+                "text": "Sovremennik Theatre",
+                "type": "LOC",
+                "start_char": 497,
+                "end_char": 516,
+                "sentence_index": 4
+              }
+            ]
+          },
+          {
+            "id": "E0021",
+            "mentions": [
+              {
+                "text": "1963",
+                "type": "TIME",
+                "start_char": 519,
+                "end_char": 523,
+                "sentence_index": 4
+              }
+            ]
+          },
+          {
+            "id": "E0022",
+            "mentions": [
+              {
+                "text": "1971",
+                "type": "TIME",
+                "start_char": 526,
+                "end_char": 530,
+                "sentence_index": 4
+              }
+            ]
+          },
+          {
+            "id": "E0023",
+            "mentions": [
+              {
+                "text": "1973",
+                "type": "TIME",
+                "start_char": 533,
+                "end_char": 537,
+                "sentence_index": 4
+              }
+            ]
+          },
+          {
+            "id": "E0024",
+            "mentions": [
+              {
+                "text": "1975",
+                "type": "TIME",
+                "start_char": 540,
+                "end_char": 544,
+                "sentence_index": 4
+              },
+              {
+                "text": "1975",
+                "type": "TIME",
+                "start_char": 580,
+                "end_char": 584,
+                "sentence_index": 4
+              }
+            ]
+          },
+          {
+            "id": "E0025",
+            "mentions": [
+              {
+                "text": "Malaia Bronnaia Theatre",
+                "type": "LOC",
+                "start_char": 554,
+                "end_char": 577,
+                "sentence_index": 4
+              }
+            ]
+          },
+          {
+            "id": "E0026",
+            "mentions": [
+              {
+                "text": "1978",
+                "type": "TIME",
+                "start_char": 587,
+                "end_char": 591,
+                "sentence_index": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "setting": "DocRED",
+        "record_id": "docred:train_annotated:02439",
+        "group_id": "docred:43195f51782f666c1cfd",
+        "input_text": "Clarence Profit ( June 26 , 1912 – October 22 , 1944 ) was a jazz pianist and composer associated with swing .\nHe came from a musical family and began studying piano at the age of three and he led a ten - piece band in New York City in his teens .\nA visit to his grandparents in Antigua resulted in his staying in the Caribbean for five years .\nHe also led a group in Bermuda .\nHe returned to the US and led a trio .\nHe co - composed \" Lullaby In Rhythm \" with Edgar Sampson .\nHe was respected in his era , but after his early death fell into obscurity .\nHe was born , and died , in New York City .",
+        "text_sha256": "7e45585c3c1e240a170cc09ea6d9542bb4445c91446d2df039bc4f0c4615d93f",
+        "gold": {
+          "relations": [
+            {
+              "head": "E0000",
+              "tail": "E0005",
+              "type": "P19"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0005",
+              "type": "P20"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0001",
+              "type": "P569"
+            },
+            {
+              "head": "E0000",
+              "tail": "E0002",
+              "type": "P570"
+            },
+            {
+              "head": "E0011",
+              "tail": "E0012",
+              "type": "P86"
+            }
+          ]
+        },
+        "task_schema": {
+          "task": "document_relation_extraction",
+          "relation_types": [
+            "P1001",
+            "P102",
+            "P1056",
+            "P108",
+            "P112",
+            "P118",
+            "P1198",
+            "P123",
+            "P127",
+            "P131",
+            "P1336",
+            "P1344",
+            "P136",
+            "P1365",
+            "P1366",
+            "P137",
+            "P1376",
+            "P140",
+            "P1412",
+            "P1441",
+            "P150",
+            "P155",
+            "P156",
+            "P159",
+            "P161",
+            "P162",
+            "P166",
+            "P17",
+            "P170",
+            "P171",
+            "P172",
+            "P175",
+            "P176",
+            "P178",
+            "P179",
+            "P19",
+            "P190",
+            "P194",
+            "P20",
+            "P205",
+            "P206",
+            "P22",
+            "P241",
+            "P25",
+            "P26",
+            "P264",
+            "P27",
+            "P272",
+            "P276",
+            "P279",
+            "P30",
+            "P31",
+            "P3373",
+            "P35",
+            "P355",
+            "P36",
+            "P361",
+            "P364",
+            "P37",
+            "P39",
+            "P40",
+            "P400",
+            "P403",
+            "P449",
+            "P463",
+            "P488",
+            "P495",
+            "P50",
+            "P527",
+            "P54",
+            "P551",
+            "P569",
+            "P57",
+            "P570",
+            "P571",
+            "P576",
+            "P577",
+            "P58",
+            "P580",
+            "P582",
+            "P585",
+            "P6",
+            "P607",
+            "P674",
+            "P676",
+            "P69",
+            "P706",
+            "P710",
+            "P737",
+            "P740",
+            "P749",
+            "P800",
+            "P807",
+            "P840",
+            "P86",
+            "P937"
+          ]
+        },
+        "source_file": "datasets_ext/docred/train_annotated.json",
+        "source_split": "train_annotated",
+        "input_unit": "document",
+        "title": "Clarence Profit",
+        "clusters": [
+          {
+            "id": "E0000",
+            "mentions": [
+              {
+                "text": "Clarence Profit",
+                "type": "PER",
+                "start_char": 0,
+                "end_char": 15,
+                "sentence_index": 0
+              }
+            ]
+          },
+          {
+            "id": "E0001",
+            "mentions": [
+              {
+                "text": "June 26 , 1912",
+                "type": "TIME",
+                "start_char": 18,
+                "end_char": 32,
+                "sentence_index": 0
+              }
+            ]
+          },
+          {
+            "id": "E0002",
+            "mentions": [
+              {
+                "text": "October 22 , 1944",
+                "type": "TIME",
+                "start_char": 35,
+                "end_char": 52,
+                "sentence_index": 0
+              }
+            ]
+          },
+          {
+            "id": "E0003",
+            "mentions": [
+              {
+                "text": "three",
+                "type": "NUM",
+                "start_char": 180,
+                "end_char": 185,
+                "sentence_index": 1
+              }
+            ]
+          },
+          {
+            "id": "E0004",
+            "mentions": [
+              {
+                "text": "ten",
+                "type": "NUM",
+                "start_char": 199,
+                "end_char": 202,
+                "sentence_index": 1
+              }
+            ]
+          },
+          {
+            "id": "E0005",
+            "mentions": [
+              {
+                "text": "New York City",
+                "type": "LOC",
+                "start_char": 219,
+                "end_char": 232,
+                "sentence_index": 1
+              },
+              {
+                "text": "New York City",
+                "type": "LOC",
+                "start_char": 583,
+                "end_char": 596,
+                "sentence_index": 7
+              }
+            ]
+          },
+          {
+            "id": "E0006",
+            "mentions": [
+              {
+                "text": "Antigua",
+                "type": "LOC",
+                "start_char": 279,
+                "end_char": 286,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0007",
+            "mentions": [
+              {
+                "text": "Caribbean",
+                "type": "LOC",
+                "start_char": 318,
+                "end_char": 327,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0008",
+            "mentions": [
+              {
+                "text": "five years",
+                "type": "TIME",
+                "start_char": 332,
+                "end_char": 342,
+                "sentence_index": 2
+              }
+            ]
+          },
+          {
+            "id": "E0009",
+            "mentions": [
+              {
+                "text": "Bermuda",
+                "type": "LOC",
+                "start_char": 368,
+                "end_char": 375,
+                "sentence_index": 3
+              }
+            ]
+          },
+          {
+            "id": "E0010",
+            "mentions": [
+              {
+                "text": "US",
+                "type": "LOC",
+                "start_char": 397,
+                "end_char": 399,
+                "sentence_index": 4
+              }
+            ]
+          },
+          {
+            "id": "E0011",
+            "mentions": [
+              {
+                "text": "Lullaby In Rhythm",
+                "type": "MISC",
+                "start_char": 436,
+                "end_char": 453,
+                "sentence_index": 5
+              }
+            ]
+          },
+          {
+            "id": "E0012",
+            "mentions": [
+              {
+                "text": "Edgar Sampson",
+                "type": "PER",
+                "start_char": 461,
+                "end_char": 474,
+                "sentence_index": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": "2.0",
+  "seed": 42,
+  "phase_1": false,
+  "models": [
+    "Qwen3-8B",
+    "Gemma-3-12B-IT",
+    "Mistral-7B-Instruct-v0.3"
+  ],
+  "conditions": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "evaluation_cap_per_setting": 100,
+  "calibration_cap_per_setting": 30,
+  "evaluation_records": 1107,
+  "calibration_records": 310,
+  "physical_jobs_planned": 25506,
+  "jobs_by_split": {
+    "evaluation": 19926,
+    "calibration": 5580
+  },
+  "prompt_materialization": "pending",
+  "generation_ready": false,
+  "legacy_reuse": "requires exact prompt/model/decoding audit",
+  "decoding": {
+    "do_sample": false
+  },
+  "evaluation_unit": {
+    "CUAD": "contract_question",
+    "DocRED": "document",
+    "SciER": "document"
+  }
+}

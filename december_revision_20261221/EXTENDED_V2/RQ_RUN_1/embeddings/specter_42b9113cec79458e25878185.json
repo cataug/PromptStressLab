@@ -1,0 +1,7 @@
+{
+  "items": 2,
+  "encoder": "specter",
+  "max_tokens": 512,
+  "truncated": 0,
+  "model_sha256": "157dea13a893e7b9ea3eadd19407221cac1c74df5b83c36fb54d6fdca4d7d780"
+}

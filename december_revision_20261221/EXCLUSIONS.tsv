@@ -1,0 +1,30 @@
+path	reason
+PromptStressLab_R1_Round2_COMPLETE_PACKAGE.zip	excluded file type or raw dataset content
+scripts/__pycache__	dataset, cache, model or symlink
+scripts/prepare_extended_v2.py.before_full_legacy	excluded file type or raw dataset content
+scripts/prepare_extended_v2.py.before_scier_demo_fix	excluded file type or raw dataset content
+EXTENDED_V2/normalized	dataset, cache, model or symlink
+EXTENDED_V2/engine_fast_5883c18ac453/__pycache__	dataset, cache, model or symlink
+EXTENDED_V2/RQ_RUN_1/LATEST	dataset, cache, model or symlink
+EXTENDED_V2/RQ_RUN_1/STATS	dataset, cache, model or symlink
+EXTENDED_V2/RQ_RUN_1/FIGURES	dataset, cache, model or symlink
+EXTENDED_V2/RQ_RUN_1/analysis.lock	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/freeze.lock	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/gemma_3_12b_it.lock	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/mistral_7b_instruct_v03.lock	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/qwen3_8b.lock	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/run.sqlite	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/embeddings/clip_513fd2d0575cac8ff412259d.npy	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/embeddings/clip_69d26384c557dcd21b1c39b9.npy	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/embeddings/mpnet_d87d626732b9e4422c42c937.npy	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/embeddings/mpnet_de2ebb58c2587aec73d99b8c.npy	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/embeddings/specter_06eb7649e1bf26d698589ea5.npy	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/embeddings/specter_42b9113cec79458e25878185.npy	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1/manifests/prompts.jsonl.gz	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1_RECOVERED/gemma_3_12b_it.lock	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1_RECOVERED/mistral_7b_instruct_v03.lock	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1_RECOVERED/qwen3_8b.lock	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1_RECOVERED/run.sqlite	excluded file type or raw dataset content
+EXTENDED_V2/RQ_RUN_1_RECOVERED/EVAL_FINAL/LATEST	dataset, cache, model or symlink
+EXTENDED_V2/RQ_RUN_1_RECOVERED/manifests/prompts.jsonl.gz	excluded file type or raw dataset content
+outputs/reviewer_posthoc/embedding_cache	dataset, cache, model or symlink

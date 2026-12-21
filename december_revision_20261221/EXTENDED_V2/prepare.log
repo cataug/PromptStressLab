@@ -1,0 +1,24 @@
+[OK] SciERC               eval= 100/ 100 cal= 30 demos=3
+[OK] EBM-NLP              eval= 191/ 191 cal= 30 demos=3
+[DEMO SOURCE] SciER: 5575 training sentences
+[OK] SciER                eval=  16/  16 cal= 10 demos=3
+[OK] CrossNER-ai          eval= 100/ 433 cal= 30 demos=3
+[OK] CrossNER-literature  eval= 100/ 416 cal= 30 demos=3
+[OK] CrossNER-music       eval= 100/ 468 cal= 30 demos=3
+[OK] CrossNER-politics    eval= 100/ 651 cal= 30 demos=3
+[OK] CrossNER-science     eval= 100/ 543 cal= 30 demos=3
+[OK] FiNER-139            eval= 100/108378 cal= 30 demos=3
+[OK] CUAD                 eval= 100/4182 cal= 30 demos=3
+[OK] DocRED               eval= 100/ 699 cal= 30 demos=3
+
+============================================================================
+EXTENDED V2 PREPARATION COMPLETE
+============================================================================
+Settings             : 11
+Evaluation records   : 1107
+Calibration records  : 310
+Evaluation jobs      : 19926
+Calibration jobs     : 5580
+Total planned jobs   : 25506
+Output               : /home/tahiti/PromptStressLab/EXTENDED_V2
+Generation ready     : NO — prompt materialization pending

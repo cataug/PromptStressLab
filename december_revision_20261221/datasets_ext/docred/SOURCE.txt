@@ -1,0 +1,7 @@
+Dataset: DocRED
+Official repository: https://github.com/thunlp/DocRED
+Mirror used for machine-readable data: https://huggingface.co/datasets/thunlp/docred
+Domain: Wikipedia / Wikidata
+Task: document-level entity and relation extraction
+Evaluation note: human-annotated dev set is suitable for local scored evaluation;
+official test labels are not required for the planned experiments.

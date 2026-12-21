@@ -1,0 +1,465 @@
+[COUNTS] {'jobs': 29076, 'pred': 29076, 'recovery_pred': 29076, 'll': 94678} LL remaining 45518
+[POSIX] qwen3_8b 46732 / 46732
+[POSIX] gemma_3_12b_it 1214 / 46732
+[POSIX] mistral_7b_instruct_v03 46732 / 46732
+[CPU] records 100 logical outputs 1980
+[CPU] records 200 logical outputs 4050
+[CPU] records 300 logical outputs 5925
+[CPU] records 400 logical outputs 7875
+[CPU] records 500 logical outputs 9765
+[CPU] records 600 logical outputs 11715
+[CPU] records 700 logical outputs 13680
+[CPU] records 800 logical outputs 15735
+[CPU] records 900 logical outputs 17805
+[CPU] records 1000 logical outputs 19800
+[CPU] records 1100 logical outputs 21750
+[CPU] records 1200 logical outputs 23655
+[CPU] records 1300 logical outputs 25545
+[CPU] records 1400 logical outputs 27570
+
+=== ALL DATASETS x MODELS (P1-P6) ===
+            setting                   model    n  literal_first_turn_valid  recovered_valid  normalized_valid  recovered_quality  quality  content_quality  independent_micro_f1  independent_f1_nonempty
+               CUAD          gemma_3_12b_it  600                    0.0133           0.9817            0.9817             0.4148   0.4148           0.4148                0.1075                   0.1616
+               CUAD mistral_7b_instruct_v03  600                    0.6533           0.6850            0.6850             0.0961   0.0961           0.0961                0.0581                   0.0479
+               CUAD                qwen3_8b  600                    0.7717           0.8283            0.8283             0.2957   0.2957           0.2957                0.1026                   0.1100
+        CrossNER-ai          gemma_3_12b_it  600                    0.0017           0.6617            0.6617             0.0473   0.0473           0.0514                0.0376                   0.0418
+        CrossNER-ai mistral_7b_instruct_v03  600                    0.5417           0.7117            0.7150             0.0507   0.0507           0.0552                0.0632                   0.0557
+        CrossNER-ai                qwen3_8b  600                    0.9317           0.9683            0.9683             0.1791   0.1791           0.1820                0.1710                   0.1738
+CrossNER-literature          gemma_3_12b_it  600                    0.0000           0.6083            0.6083             0.0545   0.0545           0.0636                0.0600                   0.0636
+CrossNER-literature mistral_7b_instruct_v03  600                    0.4183           0.6683            0.6800             0.0295   0.0298           0.0349                0.0380                   0.0349
+CrossNER-literature                qwen3_8b  600                    0.7967           0.8933            0.8933             0.1254   0.1254           0.1361                0.1343                   0.1361
+     CrossNER-music          gemma_3_12b_it  600                    0.0000           0.5867            0.5867             0.0333   0.0333           0.0388                0.0430                   0.0388
+     CrossNER-music mistral_7b_instruct_v03  600                    0.4400           0.6700            0.6767             0.0500   0.0503           0.0585                0.0664                   0.0585
+     CrossNER-music                qwen3_8b  600                    0.7400           0.8033            0.8033             0.1041   0.1041           0.1125                0.1079                   0.1125
+  CrossNER-politics          gemma_3_12b_it  600                    0.0000           0.6150            0.6150             0.0556   0.0556           0.0614                0.0619                   0.0614
+  CrossNER-politics mistral_7b_instruct_v03  600                    0.5633           0.7750            0.7783             0.0827   0.0828           0.0879                0.1014                   0.0879
+  CrossNER-politics                qwen3_8b  600                    0.7300           0.8317            0.8317             0.1331   0.1331           0.1391                0.1374                   0.1391
+   CrossNER-science          gemma_3_12b_it  600                    0.0000           0.6350            0.6350             0.0731   0.0731           0.0744                0.1188                   0.0744
+   CrossNER-science mistral_7b_instruct_v03  600                    0.3383           0.6350            0.6400             0.0772   0.0783           0.0933                0.1211                   0.0933
+   CrossNER-science                qwen3_8b  600                    0.8383           0.8933            0.8933             0.1622   0.1622           0.1684                0.1960                   0.1684
+             DocRED          gemma_3_12b_it  600                    0.0000           0.7700            0.7700             0.0385   0.0385           0.0388                0.0409                   0.0388
+             DocRED mistral_7b_instruct_v03  600                    0.5717           0.7567            0.7567             0.0207   0.0207           0.0237                0.0240                   0.0237
+             DocRED                qwen3_8b  600                    0.7217           0.7217            0.7217             0.0336   0.0336           0.0344                0.0342                   0.0344
+            EBM-NLP          gemma_3_12b_it 1146                    0.0000           0.9895            0.9895             0.2222   0.2222           0.2222                0.2265                   0.2222
+            EBM-NLP mistral_7b_instruct_v03 1146                    0.9634           0.9660            0.9660             0.1018   0.1018           0.1058                0.1042                   0.1058
+            EBM-NLP                qwen3_8b 1146                    0.9965           0.9965            0.9965             0.1613   0.1613           0.1613                0.1580                   0.1613
+          FiNER-139          gemma_3_12b_it  600                    0.0000           0.7833            0.7850             0.5461   0.5472           0.5472                0.0225                   0.0202
+          FiNER-139 mistral_7b_instruct_v03  600                    0.2917           0.3283            0.3283             0.0189   0.0189           0.0195                0.0019                   0.0059
+          FiNER-139                qwen3_8b  600                    0.7983           0.9017            0.9033             0.6635   0.6652           0.6652                0.0667                   0.0361
+              SciER          gemma_3_12b_it   96                    0.0000           0.1979            0.1979             0.0264   0.0264           0.1137                0.1055                   0.1137
+              SciER mistral_7b_instruct_v03   96                    0.1250           0.1250            0.1250             0.0045   0.0045           0.0466                0.0379                   0.0466
+              SciER                qwen3_8b   96                    0.0938           0.0938            0.0938             0.0086   0.0086           0.0341                0.0289                   0.0341
+             SciERC          gemma_3_12b_it  600                    0.0000           0.2067            0.6217             0.0632   0.2224           0.2972                0.3180                   0.2972
+             SciERC mistral_7b_instruct_v03  600                    0.0083           0.0083            0.0800             0.0014   0.0209           0.1944                0.2091                   0.1944
+             SciERC                qwen3_8b  600                    0.1417           0.1417            0.4750             0.0411   0.1643           0.2958                0.3079                   0.2958
+
+=== ALL SETTINGS x MODELS x PROMPTS ===
+            setting                   model condition  normalized_valid  quality  content_quality
+               CUAD          gemma_3_12b_it        P1            0.9900   0.5456           0.5456
+               CUAD          gemma_3_12b_it        P2            0.9800   0.5289           0.5289
+               CUAD          gemma_3_12b_it        P3            0.9700   0.5082           0.5082
+               CUAD          gemma_3_12b_it        P4            0.9800   0.3713           0.3713
+               CUAD          gemma_3_12b_it        P5            0.9900   0.2835           0.2835
+               CUAD          gemma_3_12b_it        P6            0.9800   0.2513           0.2513
+               CUAD mistral_7b_instruct_v03        P1            0.7400   0.2247           0.2247
+               CUAD mistral_7b_instruct_v03        P2            0.9200   0.1055           0.1055
+               CUAD mistral_7b_instruct_v03        P3            0.8400   0.0962           0.0962
+               CUAD mistral_7b_instruct_v03        P4            0.0000   0.0000           0.0000
+               CUAD mistral_7b_instruct_v03        P5            0.8200   0.0816           0.0816
+               CUAD mistral_7b_instruct_v03        P6            0.7900   0.0685           0.0685
+               CUAD                qwen3_8b        P1            0.9800   0.4556           0.4556
+               CUAD                qwen3_8b        P2            0.7400   0.2400           0.2400
+               CUAD                qwen3_8b        P3            0.6700   0.1717           0.1717
+               CUAD                qwen3_8b        P4            0.8300   0.4367           0.4367
+               CUAD                qwen3_8b        P5            0.8600   0.1978           0.1978
+               CUAD                qwen3_8b        P6            0.8900   0.2724           0.2724
+        CrossNER-ai          gemma_3_12b_it        P1            0.4400   0.0115           0.0177
+        CrossNER-ai          gemma_3_12b_it        P2            0.5700   0.0313           0.0347
+        CrossNER-ai          gemma_3_12b_it        P3            0.5900   0.0447           0.0548
+        CrossNER-ai          gemma_3_12b_it        P4            0.7400   0.0583           0.0616
+        CrossNER-ai          gemma_3_12b_it        P5            0.7800   0.0597           0.0606
+        CrossNER-ai          gemma_3_12b_it        P6            0.8500   0.0779           0.0788
+        CrossNER-ai mistral_7b_instruct_v03        P1            0.6300   0.0319           0.0373
+        CrossNER-ai mistral_7b_instruct_v03        P2            0.7300   0.0400           0.0451
+        CrossNER-ai mistral_7b_instruct_v03        P3            0.7100   0.0454           0.0464
+        CrossNER-ai mistral_7b_instruct_v03        P4            0.6600   0.0418           0.0515
+        CrossNER-ai mistral_7b_instruct_v03        P5            0.7500   0.0562           0.0594
+        CrossNER-ai mistral_7b_instruct_v03        P6            0.8100   0.0890           0.0912
+        CrossNER-ai                qwen3_8b        P1            0.9400   0.1777           0.1859
+        CrossNER-ai                qwen3_8b        P2            0.9700   0.1693           0.1693
+        CrossNER-ai                qwen3_8b        P3            0.9900   0.1244           0.1266
+        CrossNER-ai                qwen3_8b        P4            0.9700   0.1746           0.1798
+        CrossNER-ai                qwen3_8b        P5            0.9700   0.2056           0.2056
+        CrossNER-ai                qwen3_8b        P6            0.9700   0.2227           0.2249
+CrossNER-literature          gemma_3_12b_it        P1            0.1900   0.0155           0.0217
+CrossNER-literature          gemma_3_12b_it        P2            0.4700   0.0307           0.0443
+CrossNER-literature          gemma_3_12b_it        P3            0.5800   0.0435           0.0569
+CrossNER-literature          gemma_3_12b_it        P4            0.7300   0.0663           0.0760
+CrossNER-literature          gemma_3_12b_it        P5            0.8000   0.0890           0.0965
+CrossNER-literature          gemma_3_12b_it        P6            0.8800   0.0819           0.0860
+CrossNER-literature mistral_7b_instruct_v03        P1            0.6800   0.0401           0.0451
+CrossNER-literature mistral_7b_instruct_v03        P2            0.7100   0.0226           0.0266
+CrossNER-literature mistral_7b_instruct_v03        P3            0.6700   0.0240           0.0299
+CrossNER-literature mistral_7b_instruct_v03        P4            0.6700   0.0267           0.0336
+CrossNER-literature mistral_7b_instruct_v03        P5            0.7800   0.0415           0.0462
+CrossNER-literature mistral_7b_instruct_v03        P6            0.5700   0.0240           0.0280
+CrossNER-literature                qwen3_8b        P1            0.7600   0.0990           0.1176
+CrossNER-literature                qwen3_8b        P2            0.9600   0.1151           0.1199
+CrossNER-literature                qwen3_8b        P3            0.9000   0.1098           0.1212
+CrossNER-literature                qwen3_8b        P4            0.8900   0.1175           0.1332
+CrossNER-literature                qwen3_8b        P5            0.9300   0.1598           0.1685
+CrossNER-literature                qwen3_8b        P6            0.9200   0.1513           0.1563
+     CrossNER-music          gemma_3_12b_it        P1            0.0600   0.0000           0.0000
+     CrossNER-music          gemma_3_12b_it        P2            0.6400   0.0322           0.0383
+     CrossNER-music          gemma_3_12b_it        P3            0.6000   0.0445           0.0558
+     CrossNER-music          gemma_3_12b_it        P4            0.6300   0.0234           0.0328
+     CrossNER-music          gemma_3_12b_it        P5            0.7700   0.0472           0.0516
+     CrossNER-music          gemma_3_12b_it        P6            0.8200   0.0526           0.0542
+     CrossNER-music mistral_7b_instruct_v03        P1            0.6600   0.0579           0.0683
+     CrossNER-music mistral_7b_instruct_v03        P2            0.7600   0.0597           0.0651
+     CrossNER-music mistral_7b_instruct_v03        P3            0.7700   0.0693           0.0827
+     CrossNER-music mistral_7b_instruct_v03        P4            0.5900   0.0229           0.0355
+     CrossNER-music mistral_7b_instruct_v03        P5            0.7200   0.0525           0.0565
+     CrossNER-music mistral_7b_instruct_v03        P6            0.5600   0.0396           0.0430
+     CrossNER-music                qwen3_8b        P1            0.8200   0.1139           0.1272
+     CrossNER-music                qwen3_8b        P2            0.8900   0.1361           0.1415
+     CrossNER-music                qwen3_8b        P3            0.9300   0.1358           0.1421
+     CrossNER-music                qwen3_8b        P4            0.6600   0.0643           0.0772
+     CrossNER-music                qwen3_8b        P5            0.7400   0.0813           0.0881
+     CrossNER-music                qwen3_8b        P6            0.7800   0.0931           0.0991
+  CrossNER-politics          gemma_3_12b_it        P1            0.2800   0.0069           0.0069
+  CrossNER-politics          gemma_3_12b_it        P2            0.5800   0.0167           0.0198
+  CrossNER-politics          gemma_3_12b_it        P3            0.6200   0.0352           0.0439
+  CrossNER-politics          gemma_3_12b_it        P4            0.5800   0.0175           0.0270
+  CrossNER-politics          gemma_3_12b_it        P5            0.7900   0.1135           0.1214
+  CrossNER-politics          gemma_3_12b_it        P6            0.8400   0.1438           0.1494
+  CrossNER-politics mistral_7b_instruct_v03        P1            0.5700   0.0492           0.0598
+  CrossNER-politics mistral_7b_instruct_v03        P2            0.8000   0.0564           0.0598
+  CrossNER-politics mistral_7b_instruct_v03        P3            0.7800   0.0793           0.0833
+  CrossNER-politics mistral_7b_instruct_v03        P4            0.8100   0.0457           0.0508
+  CrossNER-politics mistral_7b_instruct_v03        P5            0.8700   0.1250           0.1307
+  CrossNER-politics mistral_7b_instruct_v03        P6            0.8400   0.1415           0.1430
+  CrossNER-politics                qwen3_8b        P1            0.8500   0.1445           0.1445
+  CrossNER-politics                qwen3_8b        P2            0.8600   0.1520           0.1520
+  CrossNER-politics                qwen3_8b        P3            0.9000   0.1554           0.1598
+  CrossNER-politics                qwen3_8b        P4            0.8400   0.1045           0.1103
+  CrossNER-politics                qwen3_8b        P5            0.7300   0.1104           0.1194
+  CrossNER-politics                qwen3_8b        P6            0.8100   0.1316           0.1483
+   CrossNER-science          gemma_3_12b_it        P1            0.1300   0.0000           0.0000
+   CrossNER-science          gemma_3_12b_it        P2            0.5800   0.0144           0.0150
+   CrossNER-science          gemma_3_12b_it        P3            0.5900   0.0245           0.0287
+   CrossNER-science          gemma_3_12b_it        P4            0.7700   0.1270           0.1270
+   CrossNER-science          gemma_3_12b_it        P5            0.8800   0.1284           0.1309
+   CrossNER-science          gemma_3_12b_it        P6            0.8600   0.1447           0.1447
+   CrossNER-science mistral_7b_instruct_v03        P1            0.5500   0.0596           0.0702
+   CrossNER-science mistral_7b_instruct_v03        P2            0.7200   0.0755           0.0864
+   CrossNER-science mistral_7b_instruct_v03        P3            0.6600   0.0611           0.0802
+   CrossNER-science mistral_7b_instruct_v03        P4            0.6900   0.1110           0.1268
+   CrossNER-science mistral_7b_instruct_v03        P5            0.7600   0.0972           0.1287
+   CrossNER-science mistral_7b_instruct_v03        P6            0.4600   0.0652           0.0672
+   CrossNER-science                qwen3_8b        P1            0.8300   0.1273           0.1345
+   CrossNER-science                qwen3_8b        P2            0.7900   0.1093           0.1227
+   CrossNER-science                qwen3_8b        P3            0.8600   0.1174           0.1188
+   CrossNER-science                qwen3_8b        P4            0.9400   0.1948           0.2086
+   CrossNER-science                qwen3_8b        P5            0.9800   0.2181           0.2181
+   CrossNER-science                qwen3_8b        P6            0.9600   0.2062           0.2078
+             DocRED          gemma_3_12b_it        P1            0.0000   0.0000           0.0000
+             DocRED          gemma_3_12b_it        P2            0.9000   0.0052           0.0052
+             DocRED          gemma_3_12b_it        P3            0.9400   0.0034           0.0034
+             DocRED          gemma_3_12b_it        P4            0.9100   0.0161           0.0172
+             DocRED          gemma_3_12b_it        P5            0.9300   0.1021           0.1027
+             DocRED          gemma_3_12b_it        P6            0.9400   0.1044           0.1044
+             DocRED mistral_7b_instruct_v03        P1            0.3200   0.0010           0.0010
+             DocRED mistral_7b_instruct_v03        P2            0.8900   0.0036           0.0036
+             DocRED mistral_7b_instruct_v03        P3            0.8000   0.0009           0.0009
+             DocRED mistral_7b_instruct_v03        P4            0.9000   0.0136           0.0169
+             DocRED mistral_7b_instruct_v03        P5            0.9000   0.0553           0.0660
+             DocRED mistral_7b_instruct_v03        P6            0.7300   0.0498           0.0537
+             DocRED                qwen3_8b        P1            0.5700   0.0012           0.0012
+             DocRED                qwen3_8b        P2            0.4800   0.0000           0.0000
+             DocRED                qwen3_8b        P3            0.5900   0.0003           0.0003
+             DocRED                qwen3_8b        P4            0.9200   0.0140           0.0140
+             DocRED                qwen3_8b        P5            0.8700   0.0947           0.0973
+             DocRED                qwen3_8b        P6            0.9000   0.0914           0.0933
+            EBM-NLP          gemma_3_12b_it        P1            0.9738   0.2366           0.2366
+            EBM-NLP          gemma_3_12b_it        P2            0.9738   0.2263           0.2263
+            EBM-NLP          gemma_3_12b_it        P3            0.9948   0.2336           0.2336
+            EBM-NLP          gemma_3_12b_it        P4            1.0000   0.2191           0.2191
+            EBM-NLP          gemma_3_12b_it        P5            1.0000   0.2099           0.2099
+            EBM-NLP          gemma_3_12b_it        P6            0.9948   0.2076           0.2076
+            EBM-NLP mistral_7b_instruct_v03        P1            0.9843   0.1214           0.1218
+            EBM-NLP mistral_7b_instruct_v03        P2            1.0000   0.1167           0.1167
+            EBM-NLP mistral_7b_instruct_v03        P3            0.9948   0.1093           0.1093
+            EBM-NLP mistral_7b_instruct_v03        P4            0.8901   0.0930           0.1048
+            EBM-NLP mistral_7b_instruct_v03        P5            0.9476   0.0849           0.0948
+            EBM-NLP mistral_7b_instruct_v03        P6            0.9791   0.0856           0.0875
+            EBM-NLP                qwen3_8b        P1            1.0000   0.1787           0.1787
+            EBM-NLP                qwen3_8b        P2            1.0000   0.1765           0.1765
+            EBM-NLP                qwen3_8b        P3            0.9843   0.1614           0.1614
+            EBM-NLP                qwen3_8b        P4            1.0000   0.1556           0.1556
+            EBM-NLP                qwen3_8b        P5            0.9948   0.1425           0.1425
+            EBM-NLP                qwen3_8b        P6            1.0000   0.1533           0.1533
+          FiNER-139          gemma_3_12b_it        P1            0.0000   0.0000           0.0000
+          FiNER-139          gemma_3_12b_it        P2            0.9300   0.6400           0.6400
+          FiNER-139          gemma_3_12b_it        P3            0.9100   0.6100           0.6100
+          FiNER-139          gemma_3_12b_it        P4            0.9600   0.7000           0.7000
+          FiNER-139          gemma_3_12b_it        P5            0.9400   0.6633           0.6633
+          FiNER-139          gemma_3_12b_it        P6            0.9700   0.6697           0.6697
+          FiNER-139 mistral_7b_instruct_v03        P1            0.2200   0.1100           0.1100
+          FiNER-139 mistral_7b_instruct_v03        P2            0.4800   0.0000           0.0033
+          FiNER-139 mistral_7b_instruct_v03        P3            0.3100   0.0000           0.0000
+          FiNER-139 mistral_7b_instruct_v03        P4            0.3500   0.0000           0.0000
+          FiNER-139 mistral_7b_instruct_v03        P5            0.3700   0.0022           0.0022
+          FiNER-139 mistral_7b_instruct_v03        P6            0.2400   0.0012           0.0012
+          FiNER-139                qwen3_8b        P1            0.6200   0.4500           0.4500
+          FiNER-139                qwen3_8b        P2            0.9800   0.7500           0.7500
+          FiNER-139                qwen3_8b        P3            0.8300   0.6300           0.6300
+          FiNER-139                qwen3_8b        P4            1.0000   0.7615           0.7615
+          FiNER-139                qwen3_8b        P5            0.9900   0.6718           0.6718
+          FiNER-139                qwen3_8b        P6            1.0000   0.7279           0.7279
+              SciER          gemma_3_12b_it        P1            0.0000   0.0000           0.1241
+              SciER          gemma_3_12b_it        P2            0.0625   0.0097           0.1093
+              SciER          gemma_3_12b_it        P3            0.1250   0.0192           0.0724
+              SciER          gemma_3_12b_it        P4            0.2500   0.0276           0.1057
+              SciER          gemma_3_12b_it        P5            0.3750   0.0595           0.1396
+              SciER          gemma_3_12b_it        P6            0.3750   0.0424           0.1314
+              SciER mistral_7b_instruct_v03        P1            0.0625   0.0019           0.0447
+              SciER mistral_7b_instruct_v03        P2            0.1250   0.0029           0.0452
+              SciER mistral_7b_instruct_v03        P3            0.1250   0.0095           0.0627
+              SciER mistral_7b_instruct_v03        P4            0.0625   0.0014           0.0464
+              SciER mistral_7b_instruct_v03        P5            0.1250   0.0048           0.0400
+              SciER mistral_7b_instruct_v03        P6            0.2500   0.0068           0.0404
+              SciER                qwen3_8b        P1            0.0625   0.0014           0.0212
+              SciER                qwen3_8b        P2            0.1250   0.0155           0.0424
+              SciER                qwen3_8b        P3            0.1250   0.0095           0.0647
+              SciER                qwen3_8b        P4            0.0625   0.0079           0.0532
+              SciER                qwen3_8b        P5            0.0625   0.0042           0.0072
+              SciER                qwen3_8b        P6            0.1250   0.0131           0.0160
+             SciERC          gemma_3_12b_it        P1            0.3300   0.0992           0.1949
+             SciERC          gemma_3_12b_it        P2            0.3800   0.1122           0.2123
+             SciERC          gemma_3_12b_it        P3            0.5300   0.1681           0.2191
+             SciERC          gemma_3_12b_it        P4            0.7500   0.2685           0.3637
+             SciERC          gemma_3_12b_it        P5            0.8600   0.3455           0.4037
+             SciERC          gemma_3_12b_it        P6            0.8800   0.3410           0.3897
+             SciERC mistral_7b_instruct_v03        P1            0.0200   0.0023           0.1652
+             SciERC mistral_7b_instruct_v03        P2            0.0000   0.0000           0.1270
+             SciERC mistral_7b_instruct_v03        P3            0.0300   0.0058           0.1231
+             SciERC mistral_7b_instruct_v03        P4            0.0400   0.0080           0.2286
+             SciERC mistral_7b_instruct_v03        P5            0.1700   0.0406           0.2523
+             SciERC mistral_7b_instruct_v03        P6            0.2200   0.0685           0.2701
+             SciERC                qwen3_8b        P1            0.2300   0.0655           0.2504
+             SciERC                qwen3_8b        P2            0.3200   0.0995           0.2591
+             SciERC                qwen3_8b        P3            0.3000   0.0815           0.2459
+             SciERC                qwen3_8b        P4            0.6900   0.2570           0.3788
+             SciERC                qwen3_8b        P5            0.6500   0.2392           0.3239
+             SciERC                qwen3_8b        P6            0.6600   0.2429           0.3168
+
+=== PSI PAIRED SUPPORT ===
+            setting                   model  documents  all6_recovered  all6_normalized  adjacent_recovered  adjacent_normalized  adjacent_total
+               CUAD          gemma_3_12b_it        100              92               92                 484                  484             500
+               CUAD mistral_7b_instruct_v03        100               0                0                 218                  218             500
+               CUAD                qwen3_8b        100              60               60                 364                  364             500
+        CrossNER-ai          gemma_3_12b_it        100              30               30                 280                  280             500
+        CrossNER-ai mistral_7b_instruct_v03        100              19               21                 276                  278             500
+        CrossNER-ai                qwen3_8b        100              89               89                 475                  475             500
+CrossNER-literature          gemma_3_12b_it        100               9                9                 241                  241             500
+CrossNER-literature mistral_7b_instruct_v03        100              18               18                 254                  259             500
+CrossNER-literature                qwen3_8b        100              58               58                 415                  415             500
+     CrossNER-music          gemma_3_12b_it        100               2                2                 214                  214             500
+     CrossNER-music mistral_7b_instruct_v03        100              13               14                 238                  243             500
+     CrossNER-music                qwen3_8b        100              40               40                 349                  349             500
+  CrossNER-politics          gemma_3_12b_it        100              12               12                 241                  241             500
+  CrossNER-politics mistral_7b_instruct_v03        100              31               33                 328                  330             500
+  CrossNER-politics                qwen3_8b        100              48               48                 365                  365             500
+   CrossNER-science          gemma_3_12b_it        100               7                7                 262                  262             500
+   CrossNER-science mistral_7b_instruct_v03        100              15               15                 244                  248             500
+   CrossNER-science                qwen3_8b        100              64               64                 415                  415             500
+             DocRED          gemma_3_12b_it        100               0                0                 347                  347             500
+             DocRED mistral_7b_instruct_v03        100              14               14                 320                  320             500
+             DocRED                qwen3_8b        100              24               24                 292                  292             500
+            EBM-NLP          gemma_3_12b_it        191             183              183                 941                  941             955
+            EBM-NLP mistral_7b_instruct_v03        191             157              157                 888                  888             955
+            EBM-NLP                qwen3_8b        191             187              187                 947                  947             955
+          FiNER-139          gemma_3_12b_it        100               0                0                 360                  361             500
+          FiNER-139 mistral_7b_instruct_v03        100               1                1                  78                   78             500
+          FiNER-139                qwen3_8b        100              53               54                 423                  424             500
+              SciER          gemma_3_12b_it         16               0                0                   6                    6              80
+              SciER mistral_7b_instruct_v03         16               0                0                   2                    2              80
+              SciER                qwen3_8b         16               0                0                   3                    3              80
+             SciERC          gemma_3_12b_it        100               0               17                  58                  252             500
+             SciERC mistral_7b_instruct_v03        100               0                0                   0                   12             500
+             SciERC                qwen3_8b        100               0               11                  35                  165             500
+
+=== GOLD LABEL SPELLING AUDIT ===
+setting              field      status   
+CrossNER-ai          entities   exact         432
+CrossNER-literature  entities   exact         544
+CrossNER-music       entities   exact         717
+CrossNER-politics    entities   exact         655
+CrossNER-science     entities   exact         594
+DocRED               relations  exact        1281
+EBM-NLP              entities   exact        4169
+FiNER-139            entities   exact          30
+SciER                entities   exact        4243
+                     relations  exact        2208
+SciERC               entities   exact        1685
+                     relations  case_only     974
+
+=== NONEXACT LABELS: COUNTS ===
+setting              model                    field      status   
+CrossNER-ai          gemma_3_12b_it           entities   unknown        15
+                     mistral_7b_instruct_v03  entities   case_only       9
+                                                         unknown       171
+                     qwen3_8b                 entities   unknown        15
+CrossNER-literature  gemma_3_12b_it           entities   unknown        24
+                     mistral_7b_instruct_v03  entities   case_only      55
+                                                         unknown       289
+                     qwen3_8b                 entities   unknown        34
+CrossNER-music       gemma_3_12b_it           entities   unknown        29
+                     mistral_7b_instruct_v03  entities   case_only      19
+                                                         unknown       139
+                     qwen3_8b                 entities   unknown        20
+CrossNER-politics    gemma_3_12b_it           entities   unknown         1
+                     mistral_7b_instruct_v03  entities   case_only      26
+                                                         unknown        82
+                     qwen3_8b                 entities   unknown         7
+CrossNER-science     gemma_3_12b_it           entities   unknown         8
+                     mistral_7b_instruct_v03  entities   case_only      25
+                                                         unknown       348
+                     qwen3_8b                 entities   unknown        66
+DocRED               gemma_3_12b_it           relations  unknown        31
+                     mistral_7b_instruct_v03  relations  unknown       112
+                     qwen3_8b                 relations  unknown        16
+EBM-NLP              mistral_7b_instruct_v03  entities   unknown         4
+FiNER-139            gemma_3_12b_it           entities   case_only       2
+                                                         unknown        32
+                     mistral_7b_instruct_v03  entities   malformed       2
+                                                         unknown      1010
+                     qwen3_8b                 entities   case_only       2
+                                                         unknown         6
+SciER                gemma_3_12b_it           entities   unknown         8
+                                              relations  unknown        26
+                     mistral_7b_instruct_v03  relations  unknown       104
+                     qwen3_8b                 relations  unknown         4
+SciERC               gemma_3_12b_it           entities   unknown         1
+                                              relations  case_only    2357
+                                                         unknown        38
+                     mistral_7b_instruct_v03  entities   unknown         6
+                                              relations  case_only    1503
+                                                         unknown       283
+                     qwen3_8b                 entities   unknown        21
+                                              relations  case_only    2371
+                                                         unknown        40
+
+=== SciERC: EXAMPLES OF RELATION LABELS IN FROZEN PROMPTS ===
+P1 {}
+P2 {}
+P3 {}
+P4 {'USED-FOR': 2, 'COMPARE': 1, 'FEATURE-OF': 1}
+P5 {'USED-FOR': 4, 'COMPARE': 2, 'FEATURE-OF': 2, 'PART-OF': 1, 'EVALUATE-FOR': 1}
+P6 {'USED-FOR': 4, 'COMPARE': 2, 'FEATURE-OF': 2, 'PART-OF': 1, 'EVALUATE-FOR': 1}
+
+=== REMAINING FULL-SCHEMA FAILURES ===
+setting              model                    failure                        
+CUAD                 gemma_3_12b_it           json_or_object                      11
+                     mistral_7b_instruct_v03  json_or_object                     184
+                                              schema answers                       5
+                     qwen3_8b                 json_or_object                      97
+                                              json_or_object | schema answers      1
+                                              schema answers                       5
+CrossNER-ai          gemma_3_12b_it           json_or_object                      45
+                                              schema entity type                  10
+                                              schema keys or array                 1
+                                              schema token span                  147
+                     mistral_7b_instruct_v03  json_or_object                      31
+                                              schema entity type                  86
+                                              schema token span                   54
+                     qwen3_8b                 json_or_object                       2
+                                              schema entity type                   7
+                                              schema token span                   10
+CrossNER-literature  gemma_3_12b_it           json_or_object                      71
+                                              schema entity type                  14
+                                              schema token span                  150
+                     mistral_7b_instruct_v03  json_or_object                      35
+                                              schema entity type                 120
+                                              schema token span                   37
+                     qwen3_8b                 json_or_object                      14
+                                              schema entity type                  16
+                                              schema token span                   34
+CrossNER-music       gemma_3_12b_it           json_or_object                      93
+                                              schema entity type                  11
+                                              schema token span                  144
+                     mistral_7b_instruct_v03  json_or_object                      64
+                                              schema entity type                  62
+                                              schema token span                   68
+                     qwen3_8b                 json_or_object                      13
+                                              schema entity type                  11
+                                              schema token span                   94
+CrossNER-politics    gemma_3_12b_it           json_or_object                      56
+                                              schema entity type                   1
+                                              schema token span                  174
+                     mistral_7b_instruct_v03  json_or_object                      19
+                                              schema entity type                  38
+                                              schema token span                   76
+                     qwen3_8b                 json_or_object                      24
+                                              schema entity type                   5
+                                              schema token span                   72
+CrossNER-science     gemma_3_12b_it           json_or_object                      85
+                                              schema entity type                   6
+                                              schema token span                  128
+                     mistral_7b_instruct_v03  json_or_object                      56
+                                              schema entity type                 119
+                                              schema token span                   41
+                     qwen3_8b                 json_or_object                      11
+                                              schema entity type                  25
+                                              schema token span                   28
+DocRED               gemma_3_12b_it           json_or_object                     130
+                                              schema relation endpoint             1
+                                              schema relation type                 7
+                     mistral_7b_instruct_v03  json_or_object                     102
+                                              schema relation endpoint            19
+                                              schema relation type                25
+                     qwen3_8b                 json_or_object                     161
+                                              schema relation type                 6
+EBM-NLP              gemma_3_12b_it           json_or_object                      12
+                     mistral_7b_instruct_v03  json_or_object                       6
+                                              schema entity type                   2
+                                              schema relation type                31
+                     qwen3_8b                 json_or_object                       1
+                                              schema entity type                   3
+FiNER-139            gemma_3_12b_it           json_or_object                     106
+                                              schema entity type                   8
+                                              schema keys or array                 6
+                                              schema token span                    9
+                     mistral_7b_instruct_v03  json_or_object                     177
+                                              schema entity type                 194
+                                              schema token span                   32
+                     qwen3_8b                 json_or_object                      51
+                                              schema entity type                   7
+SciER                gemma_3_12b_it           json_or_object                      11
+                                              schema entity keys                   1
+                                              schema entity type                  13
+                                              schema relation endpoint            51
+                                              schema relation type                 1
+                     mistral_7b_instruct_v03  json_or_object                      21
+                                              schema relation endpoint            54
+                                              schema relation type                 9
+                     qwen3_8b                 json_or_object                      70
+                                              schema relation endpoint            15
+                                              schema relation type                 2
+SciERC               gemma_3_12b_it           json_or_object                     106
+                                              schema entity type                   1
+                                              schema relation endpoint           104
+                                              schema relation type                16
+                     mistral_7b_instruct_v03  json_or_object                     169
+                                              schema entity type                   3
+                                              schema relation endpoint           336
+                                              schema relation type                44
+                     qwen3_8b                 json_or_object                      88
+                                              schema entity type                  11
+                                              schema relation endpoint           188
+                                              schema relation type                28
+[DONE] /home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/EVAL_FINAL/20261221_085109_972537 
+[ENGINE] /home/tahiti/PromptStressLab/EXTENDED_V2/engine_eval_final_v3 
+[NEW GENERATIONS] 0
+[DATABASE] READ ONLY

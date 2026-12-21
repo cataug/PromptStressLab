@@ -1,0 +1,7 @@
+Dataset: FiNER-139
+Source: https://huggingface.co/datasets/nlpaueb/finer-139
+Repository: https://github.com/nlpaueb/finer
+Task: financial numeric entity recognition / XBRL tagging
+Domain: financial reports / SEC filings
+Entity types: 139
+License: CC BY-SA 4.0

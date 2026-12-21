@@ -1,0 +1,82 @@
+model,setting,failure,n
+gemma_3_12b_it,SciERC,json,626
+qwen3_8b,SciERC,schema relation type,383
+gemma_3_12b_it,CrossNER-music,json,374
+mistral_7b_instruct_v03,SciERC,schema relation type,346
+gemma_3_12b_it,CrossNER-politics,json,344
+gemma_3_12b_it,CrossNER-literature,json,318
+gemma_3_12b_it,CrossNER-science,json,317
+mistral_7b_instruct_v03,FiNER-139,json,294
+gemma_3_12b_it,CrossNER-ai,json,293
+mistral_7b_instruct_v03,CUAD,json,293
+mistral_7b_instruct_v03,FiNER-139,schema entity type,256
+qwen3_8b,DocRED,json,242
+mistral_7b_instruct_v03,SciERC,json,229
+gemma_3_12b_it,DocRED,json,225
+gemma_3_12b_it,FiNER-139,json,206
+mistral_7b_instruct_v03,SciERC,schema relation endpoint,195
+mistral_7b_instruct_v03,CrossNER-science,json,181
+mistral_7b_instruct_v03,DocRED,json,171
+qwen3_8b,CUAD,json,168
+mistral_7b_instruct_v03,CrossNER-music,json,164
+qwen3_8b,SciERC,schema relation endpoint,159
+qwen3_8b,CrossNER-music,schema token span,140
+mistral_7b_instruct_v03,CrossNER-literature,json,139
+mistral_7b_instruct_v03,CrossNER-literature,schema entity type,129
+gemma_3_12b_it,SciER,json,126
+qwen3_8b,SciERC,json,113
+qwen3_8b,SciER,json,109
+mistral_7b_instruct_v03,CrossNER-ai,json,106
+mistral_7b_instruct_v03,CrossNER-politics,json,103
+mistral_7b_instruct_v03,CrossNER-science,schema entity type,103
+qwen3_8b,CrossNER-politics,schema token span,98
+mistral_7b_instruct_v03,CrossNER-ai,schema entity type,90
+mistral_7b_instruct_v03,SciER,schema relation endpoint,84
+mistral_7b_instruct_v03,CrossNER-music,schema token span,77
+mistral_7b_instruct_v03,CrossNER-politics,schema token span,69
+mistral_7b_instruct_v03,CrossNER-ai,schema token span,67
+mistral_7b_instruct_v03,CrossNER-music,schema entity type,61
+qwen3_8b,FiNER-139,schema object required,53
+qwen3_8b,CrossNER-literature,schema token span,42
+mistral_7b_instruct_v03,SciER,json,38
+mistral_7b_instruct_v03,CrossNER-science,schema token span,37
+mistral_7b_instruct_v03,EBM-NLP,schema relation type,36
+mistral_7b_instruct_v03,FiNER-139,schema token span,36
+mistral_7b_instruct_v03,CrossNER-literature,schema token span,35
+mistral_7b_instruct_v03,CUAD,schema object required,34
+qwen3_8b,CrossNER-science,schema entity type,33
+qwen3_8b,CrossNER-politics,json,31
+qwen3_8b,CrossNER-science,schema token span,30
+qwen3_8b,SciER,schema relation endpoint,30
+qwen3_8b,CrossNER-literature,json,29
+mistral_7b_instruct_v03,DocRED,schema relation type,28
+qwen3_8b,CrossNER-science,json,26
+qwen3_8b,CrossNER-music,json,21
+mistral_7b_instruct_v03,CrossNER-politics,schema entity type,21
+mistral_7b_instruct_v03,FiNER-139,schema object required,21
+qwen3_8b,FiNER-139,json,18
+qwen3_8b,CrossNER-ai,schema token span,17
+gemma_3_12b_it,CUAD,json,16
+mistral_7b_instruct_v03,DocRED,schema relation endpoint,16
+qwen3_8b,SciERC,schema entity type,15
+qwen3_8b,CrossNER-literature,schema entity type,14
+qwen3_8b,CrossNER-music,schema entity type,13
+gemma_3_12b_it,EBM-NLP,json,12
+qwen3_8b,CrossNER-ai,schema entity type,11
+qwen3_8b,CUAD,schema answers,10
+mistral_7b_instruct_v03,SciER,schema relation type,10
+qwen3_8b,DocRED,schema relation type,9
+mistral_7b_instruct_v03,EBM-NLP,json,8
+mistral_7b_instruct_v03,SciERC,schema entity type,5
+qwen3_8b,CrossNER-ai,json,4
+qwen3_8b,CrossNER-politics,schema entity type,4
+qwen3_8b,FiNER-139,schema entity type,4
+mistral_7b_instruct_v03,CUAD,schema answers,4
+mistral_7b_instruct_v03,SciER,schema entity type,4
+qwen3_8b,EBM-NLP,schema entity type,3
+mistral_7b_instruct_v03,FiNER-139,schema keys or array,3
+qwen3_8b,SciER,schema relation type,2
+mistral_7b_instruct_v03,EBM-NLP,schema entity type,2
+qwen3_8b,DocRED,schema relation endpoint,1
+qwen3_8b,EBM-NLP,json,1
+gemma_3_12b_it,CrossNER-science,schema token span,1

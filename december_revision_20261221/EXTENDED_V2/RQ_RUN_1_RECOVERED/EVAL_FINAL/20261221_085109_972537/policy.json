@@ -1,0 +1,23 @@
+{
+  "version": "evaluation-v3-20261221",
+  "policy": {
+    "literal": "original schema validity on the actual first assistant turn, before wrapper extraction",
+    "recovered": "original strict schema on recovered evaluation JSON; reference label case canonicalized",
+    "normalized": "extract one complete JSON object, prompt-declared legacy key mapping, unique case-only ontology mapping; full original schema constraints remain",
+    "independent": "score explicit field arrays independently; malformed/out-of-range/unknown-label items count as unmatched predictions; no inferred items; unavailable fields score zero; missing CUAD windows do not earn empty-empty credit",
+    "labels": "exact spelling wins; casefold only if unique in the frozen schema; no fuzzy matching or synonym substitution; DocRED IDs and relation codes remain exact",
+    "relationships": "independent scientific relation score does not require membership in the predicted entity array; dangling endpoints counted separately; normalized schema still requires membership",
+    "gold": "normalize representational label case against frozen ontology; never use gold to transform predictions",
+    "timing": "historical timing only, including Gemma post-turn overrun; no corrected-latency claim",
+    "primary": "normalized schema-gated F1; independent content F1 is a separate diagnostic estimand",
+    "per_type": "micro counts over well-formed items with permitted labels; malformed items remain penalized in overall independent F1 and are tabulated separately"
+  },
+  "physical_outputs": 29076,
+  "logical_outputs": 27906,
+  "new_generations": 0,
+  "likelihood_cells_at_start": 94678,
+  "schema_sha256": "5d9f91c5f70210a7e916b8dd4ede1d0b9cc6c13ba5f356bed08ff95ed4277521",
+  "evaluator_sha256": "b2f8bb2801e2fa0f2330285ba4a48690b04b708dc76aa1e605d3736b5342324a",
+  "bootstrap": 2000,
+  "engine": "/home/tahiti/PromptStressLab/EXTENDED_V2/engine_eval_final_v3"
+}

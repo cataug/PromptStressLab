@@ -1,0 +1,8 @@
+Dataset: Contract Understanding Atticus Dataset (CUAD)
+Source: https://github.com/TheAtticusProject/cuad
+Dataset page: https://www.atticusprojectai.org/cuad/
+Domain: commercial legal contracts
+Task: clause / span extraction
+Contracts: 510
+Clause categories: 41
+License: CC BY 4.0

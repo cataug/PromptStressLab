@@ -1,0 +1,74 @@
+{
+  "boot": 2000,
+  "fast_sessions": [
+    {
+      "sid": 1,
+      "m": "qwen3_8b",
+      "started_utc": "2026-12-16 14:24:14",
+      "code_hash": "dc53e331c2a952a31cf7ef04a9fc31ac8707c9129a698d28504c83889a466a38",
+      "settings": "{\"gpu\":\"NVIDIA A100-PCIE-40GB\",\"device_map\":\"auto\",\"cap\":{\"gen\":16,\"ll\":1},\"chunk\":32,\"max_tokens\":40960,\"logit_tokens\":640,\"frozen_code\":\"cce4f82a22f16def4a38d31c574dac72ebdf42c8dec29c5999697b60b0424670\",\"timing\":\"batch device wall time divided by effective batch size\"}",
+      "checks": "{\"generation\":{\"max_steps\":24,\"job_ids\":[\"c37ca88bf47fa7df5ecb8ad584a7365c\",\"5c25cf30bbc5bccff2eab93303e2d90f\"],\"same\":true},\"likelihood\":{\"max_mean_error\":0.028275294235047314,\"tolerance\":0.002,\"n\":3}}"
+    },
+    {
+      "sid": 2,
+      "m": "gemma_3_12b_it",
+      "started_utc": "2026-12-17 06:35:39",
+      "code_hash": "dc53e331c2a952a31cf7ef04a9fc31ac8707c9129a698d28504c83889a466a38",
+      "settings": "{\"gpu\":\"NVIDIA A100-PCIE-40GB\",\"device_map\":\"auto\",\"cap\":{\"gen\":8,\"ll\":1},\"chunk\":32,\"max_tokens\":24576,\"logit_tokens\":384,\"frozen_code\":\"cce4f82a22f16def4a38d31c574dac72ebdf42c8dec29c5999697b60b0424670\",\"timing\":\"batch device wall time divided by effective batch size\"}",
+      "checks": "{\"generation\":{\"max_steps\":24,\"job_ids\":[\"a8bdd7452114645fab7f554a0ed9b2cc\",\"18cb7b933fca5b3d2bd61e4adbb8753b\"],\"same\":true},\"likelihood\":{\"max_mean_error\":0.008008572074494255,\"tolerance\":0.002,\"n\":3}}"
+    },
+    {
+      "sid": 3,
+      "m": "mistral_7b_instruct_v03",
+      "started_utc": "2026-12-20 08:49:08",
+      "code_hash": "dc53e331c2a952a31cf7ef04a9fc31ac8707c9129a698d28504c83889a466a38",
+      "settings": "{\"gpu\":\"NVIDIA A100-PCIE-40GB\",\"device_map\":\"auto\",\"cap\":{\"gen\":16,\"ll\":1},\"chunk\":32,\"max_tokens\":40960,\"logit_tokens\":640,\"frozen_code\":\"cce4f82a22f16def4a38d31c574dac72ebdf42c8dec29c5999697b60b0424670\",\"timing\":\"batch device wall time divided by effective batch size\"}",
+      "checks": "{\"generation\":{\"max_steps\":24,\"job_ids\":[\"bf513cbc111a1617736dec32c36afb1d\",\"52096699911110438dd5e33aa502f21d\"],\"same\":true},\"likelihood\":{\"max_mean_error\":0.028914598070665914,\"tolerance\":0.002,\"n\":3}}"
+    }
+  ],
+  "physical_generations": 29076,
+  "likelihood_cells": 140196,
+  "timing": "latency for fully serial fresh requests only. amortized_seconds allocates batch time evenly.",
+  "hash": "b7ac8ab0adabe3340903b3e0574eec7fa13d80e85752558a18cb5cffeb6597fc",
+  "embeddings": {
+    "mpnet": {
+      "items": 40225,
+      "encoder": "mpnet",
+      "max_tokens": 384,
+      "truncated": 16,
+      "batch_requested": 128,
+      "batch_final": 128,
+      "model_sha256": "c741c0086ed909dc0fcbc02ccfb41990b09ede6db2af8e1386581c4ec0d44454"
+    },
+    "specter": {
+      "items": 40225,
+      "encoder": "specter",
+      "max_tokens": 512,
+      "truncated": 6,
+      "batch_requested": 128,
+      "batch_final": 128,
+      "model_sha256": "157dea13a893e7b9ea3eadd19407221cac1c74df5b83c36fb54d6fdca4d7d780"
+    },
+    "clip": {
+      "items": 40225,
+      "encoder": "clip",
+      "max_tokens": 77,
+      "truncated": 267,
+      "batch_requested": 128,
+      "batch_final": 128,
+      "model_sha256": "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+    }
+  },
+  "models": {
+    "torch": "2.6.0+cu124",
+    "transformers": "5.12.0",
+    "python": "3.10.20"
+  },
+  "analysis_version": "15b1e4432c315efcc117b718b2a9936098be8315399c687361c56b1d90a40e49",
+  "records": 27906,
+  "unordered_pairs": 63765,
+  "model_units": 4251,
+  "ablation_pairs": 5760,
+  "valid": 11795,
+  "missing_ll": 0
+}

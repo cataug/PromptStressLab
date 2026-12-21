@@ -1,0 +1,18 @@
+{
+  "run": "RQ_RUN_1_RECOVERED",
+  "predictions": 29076,
+  "likelihood_cells": 125938,
+  "predictions_by_model": {
+    "mistral_7b_instruct_v03": 9692,
+    "gemma_3_12b_it": 9692,
+    "qwen3_8b": 9692
+  },
+  "likelihood_by_model": {
+    "gemma_3_12b_it": 32474,
+    "mistral_7b_instruct_v03": 46732,
+    "qwen3_8b": 46732
+  },
+  "recovered_database": true,
+  "raw_datasets_exported": false,
+  "frozen_full_prompts_exported": false
+}

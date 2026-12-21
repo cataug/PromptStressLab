@@ -1,0 +1,12 @@
+setting,train_available,calibration_available,evaluation_available,evaluation_selected,calibration_selected,demos,provenance
+SciERC,350,50,100,100,30,3,official train/dev/test
+EBM-NLP,4554,240,191,191,30,3,official test; calibration held out from training
+SciER,80,10,16,16,10,3,official document test and test_ood; descriptive stress set
+CrossNER-ai,100,351,433,100,30,3,official domain-specific splits
+CrossNER-literature,100,401,416,100,30,3,official domain-specific splits
+CrossNER-music,100,381,468,100,30,3,official domain-specific splits
+CrossNER-politics,200,542,651,100,30,3,official domain-specific splits
+CrossNER-science,200,450,543,100,30,3,official domain-specific splits
+FiNER-139,3000,112494,108378,100,30,3,official train/validation/test; bounded training demo pool
+CUAD,20179,2271,4182,100,30,3,official test; calibration held out by contract from train
+DocRED,3053,299,699,100,30,3,labelled dev partitioned by document; official test excluded

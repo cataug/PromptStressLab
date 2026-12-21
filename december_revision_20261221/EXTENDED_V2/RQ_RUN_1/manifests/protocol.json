@@ -1,0 +1,612 @@
+{
+  "cuad_context_cap": 16384,
+  "design": {
+    "version": "psl-rq1.2",
+    "seed": 42,
+    "ablation_n": 20,
+    "primary_event": "delta <= -0.10",
+    "budgets": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "empty_empty": 1,
+    "invalid_utility": 0,
+    "max_new_tokens_default": 768,
+    "max_new_tokens": {
+      "SciER": 2048,
+      "DocRED": 1536,
+      "CUAD": 1536
+    },
+    "posix": "eval36_cal16",
+    "aliases": {
+      "A0": "P3",
+      "A1": "P4"
+    },
+    "thresholds": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "greedy": true,
+    "thinking": false,
+    "score_unit": "content_token_no_terminal_eos"
+  },
+  "code": "cce4f82a22f16def4a38d31c574dac72ebdf42c8dec29c5999697b60b0424670",
+  "models": {
+    "qwen3_8b": {
+      "path": "/home/tahiti/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+      "files": {
+        "config.json": {
+          "stat": [
+            728,
+            1783777734864333410,
+            118111930
+          ],
+          "sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30"
+        },
+        "generation_config.json": {
+          "stat": [
+            239,
+            1783777734865333417,
+            118111929
+          ],
+          "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+        },
+        "merges.txt": {
+          "stat": [
+            1671853,
+            1783777735084334803,
+            118111928
+          ],
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        "model-00001-of-00005.safetensors": {
+          "stat": [
+            3996250744,
+            1783778466946219404,
+            118111934
+          ],
+          "sha256": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f"
+        },
+        "model-00002-of-00005.safetensors": {
+          "stat": [
+            3993160032,
+            1783778488185531149,
+            118111924
+          ],
+          "sha256": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282"
+        },
+        "model-00003-of-00005.safetensors": {
+          "stat": [
+            3959604768,
+            1783778479241400665,
+            118111939
+          ],
+          "sha256": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836"
+        },
+        "model-00004-of-00005.safetensors": {
+          "stat": [
+            3187841392,
+            1783778489800554588,
+            118111942
+          ],
+          "sha256": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a"
+        },
+        "model-00005-of-00005.safetensors": {
+          "stat": [
+            1244659840,
+            1783778199807193522,
+            118111944
+          ],
+          "sha256": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff"
+        },
+        "model.safetensors.index.json": {
+          "stat": [
+            32878,
+            1783777735170335348,
+            118111948
+          ],
+          "sha256": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+        },
+        "tokenizer.json": {
+          "stat": [
+            11422654,
+            1783777739037359825,
+            118111946
+          ],
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        "tokenizer_config.json": {
+          "stat": [
+            9732,
+            1783777735346336462,
+            118111950
+          ],
+          "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+        },
+        "vocab.json": {
+          "stat": [
+            2776833,
+            1783777735765339115,
+            118111952
+          ],
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      },
+      "sha256": "4b833c96f4deae8d109b2c9137424d98d4e76dcbf51211cb4de2a9e9841d7eec"
+    },
+    "gemma_3_12b_it": {
+      "path": "/home/tahiti/RIFT/models/Gemma-3-12B-it",
+      "files": {
+        "added_tokens.json": {
+          "stat": [
+            35,
+            1783924433432250540,
+            125960207
+          ],
+          "sha256": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946"
+        },
+        "chat_template.json": {
+          "stat": [
+            1615,
+            1783924433323249571,
+            125960212
+          ],
+          "sha256": "fe16baf728db49457cde32802cd7efc0ac8a7a9877dbe22fe3322b2d9dc6ccd9"
+        },
+        "config.json": {
+          "stat": [
+            916,
+            1783924433372250007,
+            125960217
+          ],
+          "sha256": "39172c4124d3470341bbbb25f2926fd97edf68f0fe3a9fa4cde6acb9b7ed2cc6"
+        },
+        "generation_config.json": {
+          "stat": [
+            215,
+            1783924433331249642,
+            125960214
+          ],
+          "sha256": "fd9324becc53c4be610db39e13a613006f09fd6ef71a95fb6320dc33157490a3"
+        },
+        "model-00001-of-00005.safetensors": {
+          "stat": [
+            4979902192,
+            1783925660052026213,
+            125960222
+          ],
+          "sha256": "4847447e92599833e8dbaa3067cd201c3bb5c052efa91f11ba891e43234f7832"
+        },
+        "model-00002-of-00005.safetensors": {
+          "stat": [
+            4931296592,
+            1783925540026260206,
+            125960218
+          ],
+          "sha256": "891bd54eed03cba9ee1e705533a02a8217fcc29f356e4a1f53e5fd0d178883ad"
+        },
+        "model-00003-of-00005.safetensors": {
+          "stat": [
+            4931296656,
+            1783925371277167364,
+            125960220
+          ],
+          "sha256": "7cee411d9d57324e50ce064a192cc5a858276d508611b12fc599e0c9767112e0"
+        },
+        "model-00004-of-00005.safetensors": {
+          "stat": [
+            4931296656,
+            1783925644094924825,
+            125960224
+          ],
+          "sha256": "8bc75a29a730c9e743cad013feda3b0991a913fafe787c58a1c6e20afad97723"
+        },
+        "model-00005-of-00005.safetensors": {
+          "stat": [
+            4601000928,
+            1783925545482295208,
+            125960226
+          ],
+          "sha256": "ed14bd4908c98fed9f61e8cd410167e0846de9abd78e0452ab092072e5d9252d"
+        },
+        "model.safetensors.index.json": {
+          "stat": [
+            108605,
+            1783924433664252602,
+            125960228
+          ],
+          "sha256": "788cc42a1a92835df62d9a3791f47105f63504c7c404637a73288e9b11bc7b82"
+        },
+        "preprocessor_config.json": {
+          "stat": [
+            570,
+            1783924433705252966,
+            125960230
+          ],
+          "sha256": "f688d6bb20c5017601c4011de7ca656da8485b540b05013efdaf986c0fcc918d"
+        },
+        "processor_config.json": {
+          "stat": [
+            70,
+            1783924433760253455,
+            125960232
+          ],
+          "sha256": "3ffd5f11778dc73e2b69b3c00535e4121e1badf7018136263cd17b5b34fbaa53"
+        },
+        "special_tokens_map.json": {
+          "stat": [
+            662,
+            1783924433984255446,
+            125960234
+          ],
+          "sha256": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397"
+        },
+        "tokenizer.json": {
+          "stat": [
+            33384568,
+            1783924446082362537,
+            125960236
+          ],
+          "sha256": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795"
+        },
+        "tokenizer.model": {
+          "stat": [
+            4689074,
+            1783924444467348287,
+            125960238
+          ],
+          "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+        },
+        "tokenizer_config.json": {
+          "stat": [
+            1156999,
+            1783924434363258812,
+            125960240
+          ],
+          "sha256": "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1"
+        }
+      },
+      "sha256": "8a3afcc6c04a330fc0a094d634de1c7a1ff7042d6d8a873210cb19a8ee03692b"
+    },
+    "mistral_7b_instruct_v03": {
+      "path": "/home/tahiti/TimeBound/models/mistralai__Mistral-7B-Instruct-v0.3",
+      "files": {
+        "config.json": {
+          "stat": [
+            601,
+            1783678487703297903,
+            106955349
+          ],
+          "sha256": "affafc6478ec0fd07a32f0ca57aa2fc57743f4d17d6730f86a96ac24d1507f99"
+        },
+        "consolidated.safetensors": {
+          "stat": [
+            14496078512,
+            1783679979274319938,
+            106955347
+          ],
+          "sha256": "76d5729be995fb6510c7f103c5b8825d3d82f8126ac949db6be367a638694d1f"
+        },
+        "generation_config.json": {
+          "stat": [
+            116,
+            1783678487658297966,
+            106955339
+          ],
+          "sha256": "b4669f1b8f4185324bd9b12a69e85a1ad2289bc48111ef739cfaaea3bba6b0a9"
+        },
+        "model-00001-of-00003.safetensors": {
+          "stat": [
+            4949453792,
+            1783679607841396408,
+            106955335
+          ],
+          "sha256": "ce6fb6f6f4d0183f4813cbf4ece24109da629a08d4210da46f77e1d8b0bd5c19"
+        },
+        "model-00002-of-00003.safetensors": {
+          "stat": [
+            4999819336,
+            1783679437883822739,
+            106955343
+          ],
+          "sha256": "8c0e72f148366b6a3709e002a98706a33d31aec8515090c856c95b2044f92ae0"
+        },
+        "model-00003-of-00003.safetensors": {
+          "stat": [
+            4546807800,
+            1783679432186804267,
+            106955337
+          ],
+          "sha256": "905dd405363e43d95779c1c1155a2dbfd36155914ae95dbd934e12e490cfb4ca"
+        },
+        "model.safetensors.index.json": {
+          "stat": [
+            23950,
+            1783678487863297679,
+            106955351
+          ],
+          "sha256": "e489ba553b87cde188d921b1a8283c2e0b9d33d635b88147d96ff0fcd6250016"
+        },
+        "params.json": {
+          "stat": [
+            202,
+            1783678487869297670,
+            106955353
+          ],
+          "sha256": "8a64b8657de37af1f828eef1517dc186247938d66e7fea2c78c31d5b9071efe6"
+        },
+        "special_tokens_map.json": {
+          "stat": [
+            414,
+            1783678487893297637,
+            106955355
+          ],
+          "sha256": "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0"
+        },
+        "tokenizer.json": {
+          "stat": [
+            1961548,
+            1783678487986297506,
+            106955357
+          ],
+          "sha256": "e553af6fff7d7ad76e830608b218c5c0b0822998d5a1a96099a74cd3c1cb1a49"
+        },
+        "tokenizer.model": {
+          "stat": [
+            587404,
+            1783678498138283878,
+            106955359
+          ],
+          "sha256": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89"
+        },
+        "tokenizer_config.json": {
+          "stat": [
+            140874,
+            1783678488130297306,
+            106955363
+          ],
+          "sha256": "0533dec9cfe319163801b6618d0f3ec9cfa126b6288e3df5deca6e32acb09cd2"
+        }
+      },
+      "sha256": "5d141a13ea9f5fce9c142bc26bdef64ea905fd9d27c64aff472f6875dd4296e9"
+    },
+    "mpnet": {
+      "path": "/home/tahiti/.cache/huggingface/hub/models--sentence-transformers--all-mpnet-base-v2/snapshots/e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "files": {
+        "config.json": {
+          "stat": [
+            571,
+            1790406184039725836,
+            350238474
+          ],
+          "sha256": "d46a3e04ded82bba22528424480697d394eeda6a27484e08c5bb2bdf5906cfa0"
+        },
+        "config_sentence_transformers.json": {
+          "stat": [
+            116,
+            1790406184084726085,
+            350235441
+          ],
+          "sha256": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3"
+        },
+        "data_config.json": {
+          "stat": [
+            39265,
+            1790406184090726118,
+            350239564
+          ],
+          "sha256": "32edcb108fc2516b920734a862ae0692bcae1c5d45d5f8d972cb0d53434a4c54"
+        },
+        "model.safetensors": {
+          "stat": [
+            437971872,
+            1790406213934893341,
+            350235411
+          ],
+          "sha256": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658"
+        },
+        "modules.json": {
+          "stat": [
+            349,
+            1790406184144726417,
+            350239566
+          ],
+          "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+        },
+        "pytorch_model.bin": {
+          "stat": [
+            438011953,
+            1790406237359027252,
+            350239594
+          ],
+          "sha256": "a8fd120b1a0032e70ff3d4b8ab8e46a6d01c2cb08ffe7c007a021c1788928146"
+        },
+        "sentence_bert_config.json": {
+          "stat": [
+            53,
+            1790406227230969072,
+            350239596
+          ],
+          "sha256": "cabfacded9272091a06ff595a46ef027a76ddf4ac9e77d0fcf11c605748f1667"
+        },
+        "special_tokens_map.json": {
+          "stat": [
+            239,
+            1790406227733971952,
+            350239598
+          ],
+          "sha256": "9ef40e9c160511bf3f46ceb71f1471dafa1e9473d5120bb816c36b2efa75f8ba"
+        },
+        "tokenizer.json": {
+          "stat": [
+            466021,
+            1790406228305975228,
+            350239600
+          ],
+          "sha256": "b8be2c30ba5dd723a6d5ee26d013da103d5408d92ddcb23747622f9e48f1d842"
+        },
+        "tokenizer_config.json": {
+          "stat": [
+            363,
+            1790406228759977828,
+            350239602
+          ],
+          "sha256": "67f2ff7e223518e729869bb3a70f0caf8368fe549383fc11cfe2dfb42fffc268"
+        },
+        "vocab.txt": {
+          "stat": [
+            231536,
+            1790406229701983228,
+            350239606
+          ],
+          "sha256": "dbd90cb94e2247bd4d4ccaecbf616d2290e66691d7d5e5bb81f063c2d0649ada"
+        }
+      },
+      "sha256": "c741c0086ed909dc0fcbc02ccfb41990b09ede6db2af8e1386581c4ec0d44454"
+    },
+    "specter": {
+      "path": "/home/tahiti/.cache/huggingface/hub/models--allenai--specter/snapshots/81cbfb43d4fc2e728d5b4201ce14987db8d0854c",
+      "files": {
+        "config.json": {
+          "stat": [
+            612,
+            1790406264949187836,
+            350239625
+          ],
+          "sha256": "6bbfb71747935be052561b95cfeb1450ace786225f0a5379bb0e2b79604c33e2"
+        },
+        "pytorch_model.bin": {
+          "stat": [
+            439803023,
+            1790406282134289353,
+            350239617
+          ],
+          "sha256": "a260abd90ae4bbb5aae9e040b5910ab68f27bac0cc13b1d1c9b83e42e880972c"
+        },
+        "special_tokens_map.json": {
+          "stat": [
+            112,
+            1790406264947187824,
+            350239627
+          ],
+          "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+        },
+        "tokenizer_config.json": {
+          "stat": [
+            321,
+            1790406265042188382,
+            350239629
+          ],
+          "sha256": "2e15575ac9455be4a3672e5ebe1c7760281e8239a0f0e43eb6992563cbdfd071"
+        },
+        "vocab.txt": {
+          "stat": [
+            222296,
+            1790406265455190809,
+            350239628
+          ],
+          "sha256": "f99aae27d5a572628760968078207b9d79ff241cc75de4b9e4323feabc61fd6b"
+        }
+      },
+      "sha256": "157dea13a893e7b9ea3eadd19407221cac1c74df5b83c36fb54d6fdca4d7d780"
+    },
+    "clip": {
+      "path": "/home/tahiti/Forensics/models/clip_vit_base_patch32",
+      "files": {
+        "config.json": {
+          "stat": [
+            4186,
+            1781433562248731992,
+            84672736
+          ],
+          "sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770"
+        },
+        "merges.txt": {
+          "stat": [
+            524657,
+            1781433562236731884,
+            84672726
+          ],
+          "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85"
+        },
+        "preprocessor_config.json": {
+          "stat": [
+            316,
+            1781433562264732135,
+            84672741
+          ],
+          "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd"
+        },
+        "pytorch_model.bin": {
+          "stat": [
+            605247071,
+            1781433583221919645,
+            84672732
+          ],
+          "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f"
+        },
+        "special_tokens_map.json": {
+          "stat": [
+            389,
+            1781433562251732019,
+            84672738
+          ],
+          "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf"
+        },
+        "tokenizer.json": {
+          "stat": [
+            2224041,
+            1781433562505734301,
+            84672749
+          ],
+          "sha256": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842"
+        },
+        "tokenizer_config.json": {
+          "stat": [
+            592,
+            1781433562464733933,
+            84672751
+          ],
+          "sha256": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad"
+        },
+        "vocab.json": {
+          "stat": [
+            862328,
+            1781433562575734931,
+            84672753
+          ],
+          "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+        }
+      },
+      "sha256": "1d4d7979767c631678a97a6117dce125efcd249add4913614bc3b74f87e1e1fc"
+    }
+  },
+  "contexts": {
+    "qwen3_8b": 32768,
+    "gemma_3_12b_it": 32768,
+    "mistral_7b_instruct_v03": 32768
+  },
+  "reuse": "verified",
+  "runtime": {
+    "torch": "2.6.0+cu124",
+    "transformers": "5.12.0",
+    "python": "3.10.20"
+  },
+  "legacy_renderer_sha256": "ceab36845771c691cbf37eb86f4d23fc91c55dcea73f6375455868c098a8c590",
+  "generated_at": "2026-12-16T13:43:26Z",
+  "logical": {
+    "evaluation": 19926,
+    "calibration": 5580,
+    "ablation": 2400
+  },
+  "generation_calls": 29076,
+  "reused": 0,
+  "remaining": 29076,
+  "ll_model": 46732,
+  "manifest_sha256": "b7ac8ab0adabe3340903b3e0574eec7fa13d80e85752558a18cb5cffeb6597fc",
+  "schemas_sha256": "5d9f91c5f70210a7e916b8dd4ede1d0b9cc6c13ba5f356bed08ff95ed4277521",
+  "sample_sha256": "627f21b1a36dab41e962d2cb57b64f097890ce04d1f1980304e4886ce4b089de",
+  "ablation_alias_rows": 996
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "setting": "SciERC",
+    "train_available": 350,
+    "calibration_available": 50,
+    "evaluation_available": 100,
+    "evaluation_selected": 100,
+    "calibration_selected": 30,
+    "demos": 3,
+    "provenance": "official train/dev/test"
+  },
+  {
+    "setting": "EBM-NLP",
+    "train_available": 4554,
+    "calibration_available": 240,
+    "evaluation_available": 191,
+    "evaluation_selected": 191,
+    "calibration_selected": 30,
+    "demos": 3,
+    "provenance": "official test; calibration held out from training"
+  },
+  {
+    "setting": "SciER",
+    "train_available": 80,
+    "calibration_available": 10,
+    "evaluation_available": 16,
+    "evaluation_selected": 16,
+    "calibration_selected": 10,
+    "demos": 3,
+    "provenance": "official document test and test_ood; descriptive stress set"
+  },
+  {
+    "setting": "CrossNER-ai",
+    "train_available": 100,
+    "calibration_available": 351,
+    "evaluation_available": 433,
+    "evaluation_selected": 100,
+    "calibration_selected": 30,
+    "demos": 3,
+    "provenance": "official domain-specific splits"
+  },
+  {
+    "setting": "CrossNER-literature",
+    "train_available": 100,
+    "calibration_available": 401,
+    "evaluation_available": 416,
+    "evaluation_selected": 100,
+    "calibration_selected": 30,
+    "demos": 3,
+    "provenance": "official domain-specific splits"
+  },
+  {
+    "setting": "CrossNER-music",
+    "train_available": 100,
+    "calibration_available": 381,
+    "evaluation_available": 468,
+    "evaluation_selected": 100,
+    "calibration_selected": 30,
+    "demos": 3,
+    "provenance": "official domain-specific splits"
+  },
+  {
+    "setting": "CrossNER-politics",
+    "train_available": 200,
+    "calibration_available": 542,
+    "evaluation_available": 651,
+    "evaluation_selected": 100,
+    "calibration_selected": 30,
+    "demos": 3,
+    "provenance": "official domain-specific splits"
+  },
+  {
+    "setting": "CrossNER-science",
+    "train_available": 200,
+    "calibration_available": 450,
+    "evaluation_available": 543,
+    "evaluation_selected": 100,
+    "calibration_selected": 30,
+    "demos": 3,
+    "provenance": "official domain-specific splits"
+  },
+  {
+    "setting": "FiNER-139",
+    "train_available": 3000,
+    "calibration_available": 112494,
+    "evaluation_available": 108378,
+    "evaluation_selected": 100,
+    "calibration_selected": 30,
+    "demos": 3,
+    "provenance": "official train/validation/test; bounded training demo pool"
+  },
+  {
+    "setting": "CUAD",
+    "train_available": 20179,
+    "calibration_available": 2271,
+    "evaluation_available": 4182,
+    "evaluation_selected": 100,
+    "calibration_selected": 30,
+    "demos": 3,
+    "provenance": "official test; calibration held out by contract from train"
+  },
+  {
+    "setting": "DocRED",
+    "train_available": 3053,
+    "calibration_available": 299,
+    "evaluation_available": 699,
+    "evaluation_selected": 100,
+    "calibration_selected": 30,
+    "demos": 3,
+    "provenance": "labelled dev partitioned by document; official test excluded"
+  }
+]

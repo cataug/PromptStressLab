@@ -1,0 +1,94 @@
+{
+  "original_predictions": 29076,
+  "new_generations": 0,
+  "changed_response_tokens": 9431,
+  "old_valid_windows": 12481,
+  "new_valid_windows": 20890,
+  "strict_valid_first_turn_windows": 12481,
+  "original_likelihood": 140196,
+  "invalidated_likelihood": 45518,
+  "exact_reused_or_empty": 0,
+  "retained_likelihood": 94678,
+  "missing_likelihood": 45518,
+  "changed_main_targets": 8629,
+  "likelihood_remaining_by_model": [
+    {
+      "model": "gemma_3_12b_it",
+      "missing_cells": 45518,
+      "target_tokens": 7402546
+    }
+  ],
+  "policy": "checkpoint EOS and explicit assistant turn terminator; literal or unambiguous complete JSON; only prompt-declared legacy key aliases; no gold used",
+  "logical_outputs": 27906,
+  "evaluation_outputs": 19926,
+  "old_valid_eval": 8454,
+  "new_valid_eval": 14265,
+  "strict_first_turn_valid_eval": 8454,
+  "old_mean_quality": 0.07113416336245891,
+  "new_mean_quality": 0.13322772587871523,
+  "all6_old": 571,
+  "all6_new": 1226,
+  "source": "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1",
+  "source_db_sha256": "f7a2999abeba1dbb9da2b57db26e150a32963bd79b451dd57050925d239984fd",
+  "source_engine": "/home/tahiti/PromptStressLab/EXTENDED_V2/engine_fast_5883c18ac453",
+  "recovery_script_sha256": "0474577b496e891ff02a57d2a213d0c9f67776fde1dee087e23ff39230d9685a",
+  "stop_evidence": {
+    "qwen3_8b": {
+      "tokenizer_eos": 151645,
+      "checkpoint_eos": [
+        151643,
+        151645
+      ],
+      "template_end": [
+        {
+          "token": "<|im_end|>",
+          "id": 151645
+        }
+      ],
+      "effective_eos": [
+        151643,
+        151645
+      ],
+      "tokens": {
+        "151643": "<|endoftext|>",
+        "151645": "<|im_end|>"
+      }
+    },
+    "gemma_3_12b_it": {
+      "tokenizer_eos": 1,
+      "checkpoint_eos": [
+        1,
+        106
+      ],
+      "template_end": [],
+      "effective_eos": [
+        1,
+        106
+      ],
+      "tokens": {
+        "1": "<eos>",
+        "106": "<end_of_turn>"
+      }
+    },
+    "mistral_7b_instruct_v03": {
+      "tokenizer_eos": 2,
+      "checkpoint_eos": [
+        2
+      ],
+      "template_end": [
+        {
+          "token": "</s>",
+          "id": 2
+        }
+      ],
+      "effective_eos": [
+        2
+      ],
+      "tokens": {
+        "2": "</s>"
+      }
+    }
+  },
+  "timing": "Historical wall time includes post-terminator tokens. Cannot estimate corrected generation latency.",
+  "interpretation": "Post-hoc extraction recovery; literal JSON compliance and recovered content quality are distinct."
+}

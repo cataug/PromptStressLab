@@ -1,0 +1,861 @@
+[
+  {
+    "dataset": "SciERC",
+    "path": "data/normalized/scierc/all.jsonl",
+    "bytes": 6944375,
+    "sha256": "c0423adf007fe6b7a6e055f6d5c80a941270b093050a45b5ce5f33d36929728d",
+    "inspection": {
+      "records": 500,
+      "keys": [
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "sentence_ranges",
+        "source",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256",
+        "token_offsets",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "SciERC",
+    "path": "data/normalized/scierc/dev.jsonl",
+    "bytes": 692090,
+    "sha256": "554c6d13441a119de5ca2c8f2c05f23742a1ec98146e4700388ee23f97826d9f",
+    "inspection": {
+      "records": 50,
+      "keys": [
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "sentence_ranges",
+        "source",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256",
+        "token_offsets",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "SciERC",
+    "path": "data/normalized/scierc/test.jsonl",
+    "bytes": 1429616,
+    "sha256": "f11b722248a4a16430c426ba6140d5032ad1e4a2c7ce5f1a4c8441828ef6abcc",
+    "inspection": {
+      "records": 100,
+      "keys": [
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "sentence_ranges",
+        "source",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256",
+        "token_offsets",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "SciERC",
+    "path": "data/normalized/scierc/train.jsonl",
+    "bytes": 4822669,
+    "sha256": "5a13d5ea03ffd6069c80806c936ca9a3c1f5aafa16b3126c7950ae6baea05f0f",
+    "inspection": {
+      "records": 350,
+      "keys": [
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "sentence_ranges",
+        "source",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256",
+        "token_offsets",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "EBM-NLP",
+    "path": "data/normalized/ebm_nlp/all.jsonl",
+    "bytes": 92427334,
+    "sha256": "a4cb99351f02b8d1b0463cf9b26ba55164f94691211f56090de9b5267eac092a",
+    "inspection": {
+      "records": 4993,
+      "keys": [
+        "annotation_status",
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "source",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256",
+        "token_offsets",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "EBM-NLP",
+    "path": "data/normalized/ebm_nlp/test.jsonl",
+    "bytes": 3644196,
+    "sha256": "2444c6fef6d523eb5b9496f188c7a22a33e74c0cc796b7bec90863f0b6d30b34",
+    "inspection": {
+      "records": 191,
+      "keys": [
+        "annotation_status",
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "source",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256",
+        "token_offsets",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "EBM-NLP",
+    "path": "data/normalized/ebm_nlp/train.jsonl",
+    "bytes": 88772537,
+    "sha256": "821fd6cf0202b92339d3a493ff28d6d9734f5f77e3e74a02cc2a0d41128ad04e",
+    "inspection": {
+      "records": 4794,
+      "keys": [
+        "annotation_status",
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "source",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256",
+        "token_offsets",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "EBM-NLP",
+    "path": "data/normalized/ebm_nlp/unspecified.jsonl",
+    "bytes": 10601,
+    "sha256": "f7f2aac1772da7a15f1a46eca0523ab15aa2a51f39a778cdeb068cd8d98dd7f8",
+    "inspection": {
+      "records": 8,
+      "keys": [
+        "annotation_status",
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "source",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256",
+        "token_offsets",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "SciER",
+    "path": "data/normalized/scier/document/all.jsonl",
+    "bytes": 8753052,
+    "sha256": "02737c5eec839287620ac18ac529da743a27413cf9473bf1adbdb341a039f85f",
+    "inspection": {
+      "records": 106,
+      "keys": [
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "sentences",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256"
+      ]
+    }
+  },
+  {
+    "dataset": "SciER",
+    "path": "data/normalized/scier/document/dev.jsonl",
+    "bytes": 800665,
+    "sha256": "2f40980ba356ff370f988132f2c25d5456955c9f277ae8f3845793eaf0388c27",
+    "inspection": {
+      "records": 10,
+      "keys": [
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "sentences",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256"
+      ]
+    }
+  },
+  {
+    "dataset": "SciER",
+    "path": "data/normalized/scier/document/test.jsonl",
+    "bytes": 1096536,
+    "sha256": "7f8b55354dcd8fa27dd202c361887498f8a8fe6b14c06e3098e430564a7c4f0e",
+    "inspection": {
+      "records": 10,
+      "keys": [
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "sentences",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256"
+      ]
+    }
+  },
+  {
+    "dataset": "SciER",
+    "path": "data/normalized/scier/document/test_ood.jsonl",
+    "bytes": 493642,
+    "sha256": "c31eac444a3410513f35fa71e70a0636b758ed189ebbc436ff755b54e2a4c651",
+    "inspection": {
+      "records": 6,
+      "keys": [
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "sentences",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256"
+      ]
+    }
+  },
+  {
+    "dataset": "SciER",
+    "path": "data/normalized/scier/document/train.jsonl",
+    "bytes": 6362209,
+    "sha256": "efeb753e0eecf44ba1b921f76c052e444c7650452f068b6eaa87f57fcac67f23",
+    "inspection": {
+      "records": 80,
+      "keys": [
+        "dataset",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "sentences",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256"
+      ]
+    }
+  },
+  {
+    "dataset": "SciER",
+    "path": "data/normalized/scier/sentence/all.jsonl",
+    "bytes": 7976661,
+    "sha256": "5b9ff281e9b2140a7b3ab9b7d34f534b4f5612f6e65f54f831ee49b61213ee63",
+    "inspection": {
+      "records": 7722,
+      "keys": [
+        "dataset",
+        "document_id",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256"
+      ]
+    }
+  },
+  {
+    "dataset": "SciER",
+    "path": "data/normalized/scier/sentence/dev.jsonl",
+    "bytes": 731666,
+    "sha256": "62b68391fcf2ee5f8c6c299f2b30cbe088393ce7fd76850be473fbce881349d3",
+    "inspection": {
+      "records": 713,
+      "keys": [
+        "dataset",
+        "document_id",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256"
+      ]
+    }
+  },
+  {
+    "dataset": "SciER",
+    "path": "data/normalized/scier/sentence/test.jsonl",
+    "bytes": 958299,
+    "sha256": "1ee8224d6353b7d1a3750c596c8120e796af0a446c055ff91ce1e62da50003e0",
+    "inspection": {
+      "records": 854,
+      "keys": [
+        "dataset",
+        "document_id",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256"
+      ]
+    }
+  },
+  {
+    "dataset": "SciER",
+    "path": "data/normalized/scier/sentence/test_ood.jsonl",
+    "bytes": 509363,
+    "sha256": "13b4f2a72cfbd3f5f15400bd0c9d49afb521b44d898707764d121d39939d8bed",
+    "inspection": {
+      "records": 580,
+      "keys": [
+        "dataset",
+        "document_id",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256"
+      ]
+    }
+  },
+  {
+    "dataset": "SciER",
+    "path": "data/normalized/scier/sentence/train.jsonl",
+    "bytes": 5777333,
+    "sha256": "b00274dac63c02ac3b41f15215778c9ba44407f0623a5e5a53369f466ec3e8f1",
+    "inspection": {
+      "records": 5575,
+      "keys": [
+        "dataset",
+        "document_id",
+        "gold",
+        "input_text",
+        "input_unit",
+        "record_id",
+        "split",
+        "statistics",
+        "task_schema",
+        "text_sha256"
+      ]
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/SOURCE.txt",
+    "bytes": 237,
+    "sha256": "6ce487500f277690eadf63c6270a6a31a4d020888ca20f73459f36fb26264848",
+    "inspection": {
+      "lines": 5
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/SOURCE_COMMIT.txt",
+    "bytes": 41,
+    "sha256": "9791b54e39c535d00e1e0d36b7df8fe7f871f2fa1e77da7f321edf3105a76402",
+    "inspection": {
+      "lines": 1
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/ai/dev.txt",
+    "bytes": 114516,
+    "sha256": "b47ffda6de5901a454a873feac1bebe782e54ce7edf9deb729cab3d769212eee",
+    "inspection": {
+      "lines": 11269
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/ai/test.txt",
+    "bytes": 134455,
+    "sha256": "7595ad386e0a98067100fe47f86811b38867a236011fee97cfaa90f778c37bcf",
+    "inspection": {
+      "lines": 13422
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/ai/train.txt",
+    "bytes": 40202,
+    "sha256": "484217a660f52927bd5157507c22fc103b36306364329f62f80fc8acb897b187",
+    "inspection": {
+      "lines": 3882
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/conll2003/dev.txt",
+    "bytes": 456172,
+    "sha256": "c8869cec4f419e7b635843aae285990581bf4685b7193c81696d87e1939f0c63",
+    "inspection": {
+      "lines": 54826
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/conll2003/test.txt",
+    "bytes": 416873,
+    "sha256": "18d9d738defc506ebc5d6748cb580245327ef5c4357b026d7d9ba7c6e55fe841",
+    "inspection": {
+      "lines": 50117
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/conll2003/train.txt",
+    "bytes": 1821749,
+    "sha256": "098791b165293cac55aa60ea5395b48ed441bc962c00278aa4789dce68624bf8",
+    "inspection": {
+      "lines": 218606
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/literature/dev.txt",
+    "bytes": 142501,
+    "sha256": "99281a51943cf7e3c2a58b3dc45c0e5ab6d329624ebf2ba6b4801c428396162f",
+    "inspection": {
+      "lines": 14903
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/literature/test.txt",
+    "bytes": 155256,
+    "sha256": "77267f8b3e8afe993865c64cfc605f65671f6a0ac9cba65de970f12180fed20e",
+    "inspection": {
+      "lines": 16573
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/literature/train.txt",
+    "bytes": 36623,
+    "sha256": "0647e403a85040742c2f4041cf002146a81aa2e13adda19d0e82a8bcd493c18b",
+    "inspection": {
+      "lines": 3882
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/music/dev.txt",
+    "bytes": 164737,
+    "sha256": "e256f1949df52a61a3bb60095a0f41c1060843f1014b0f3d22d8371611b72e78",
+    "inspection": {
+      "lines": 15971
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/music/test.txt",
+    "bytes": 208331,
+    "sha256": "c66e345f959ac65593f76c6b1bd8c6d75f2a6f0bc197389b2e6700d101fd094c",
+    "inspection": {
+      "lines": 20070
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/music/train.txt",
+    "bytes": 40997,
+    "sha256": "3774c38e0ebbeb4b98dbfae137071e4911e8764cdb7f247599009841f68d9fb5",
+    "inspection": {
+      "lines": 4009
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/politics/dev.txt",
+    "bytes": 300968,
+    "sha256": "4f1f30eb832f4c5fe474f67ca45e875d863bddf0bbe432262d272ef13639fa8f",
+    "inspection": {
+      "lines": 25165
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/politics/test.txt",
+    "bytes": 325917,
+    "sha256": "05cadc5e129d394f7f92b4a052cf4b6ea4c60878d32a833e500cf046c297455f",
+    "inspection": {
+      "lines": 28236
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/politics/train.txt",
+    "bytes": 97283,
+    "sha256": "1d8be31abb58463349496fe21b13d70114cf015294a9ff9cce77af9b83e8aa84",
+    "inspection": {
+      "lines": 8584
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/science/dev.txt",
+    "bytes": 186031,
+    "sha256": "87ec141c7b41b3b52ec861737c4030d65c6e53954ed3d8106baca8603bbf8f24",
+    "inspection": {
+      "lines": 16589
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/science/test.txt",
+    "bytes": 220459,
+    "sha256": "3616d59d4d2b9dbf4c1126f8d8ba47ff97886223c95f93649bfd527343e64ced",
+    "inspection": {
+      "lines": 20030
+    }
+  },
+  {
+    "dataset": "CrossNER",
+    "path": "datasets_ext/crossner/ner_data/science/train.txt",
+    "bytes": 78701,
+    "sha256": "8f6a26096cc7be6790b5790bf5f5b5c8928d8b73d4632e7d45dc8bffad0504ac",
+    "inspection": {
+      "lines": 7300
+    }
+  },
+  {
+    "dataset": "FiNER-139",
+    "path": "datasets_ext/finer139/SOURCE.txt",
+    "bytes": 260,
+    "sha256": "6d19618bc837690496ec1c9d716fa11f894d6e469e1913da1c0b203abc042780",
+    "inspection": {
+      "lines": 7
+    }
+  },
+  {
+    "dataset": "FiNER-139",
+    "path": "datasets_ext/finer139/dataset_infos.json",
+    "bytes": 15860,
+    "sha256": "ade94cfd12b4273e4fdb0a955957f6702dd2c49a68f8508bc18e0962b05c4b53",
+    "inspection": {
+      "keys": [
+        "finer-139"
+      ],
+      "list_lengths": {}
+    }
+  },
+  {
+    "dataset": "FiNER-139",
+    "path": "datasets_ext/finer139/test.jsonl",
+    "bytes": 75977884,
+    "sha256": "9278b3d7ea2f2031acfc1fc177d2eef7afd1c2becfa9852439234da6c1c17b2d",
+    "inspection": {
+      "records": 108378,
+      "keys": [
+        "id",
+        "ner_tags",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "FiNER-139",
+    "path": "datasets_ext/finer139/train.jsonl",
+    "bytes": 608357605,
+    "sha256": "47f7ff002819db26c9c70435bb67b52773ed89cf6693eeda877e22dadde77cc9",
+    "inspection": {
+      "records": 900384,
+      "keys": [
+        "id",
+        "ner_tags",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "FiNER-139",
+    "path": "datasets_ext/finer139/validation.jsonl",
+    "bytes": 77259715,
+    "sha256": "9d1946c2827db9e84a3033dc2c8e001ac6f743e49adc7fef33d4c702f7145308",
+    "inspection": {
+      "records": 112494,
+      "keys": [
+        "id",
+        "ner_tags",
+        "tokens"
+      ]
+    }
+  },
+  {
+    "dataset": "CUAD",
+    "path": "datasets_ext/cuad/CUADv1.json",
+    "bytes": 40128638,
+    "sha256": "ed0b77d85bdf4014d7495800e8e4a70565b48ee6f8a2e5dca9cf8655dbf10eae",
+    "inspection": {
+      "keys": [
+        "data",
+        "version"
+      ],
+      "list_lengths": {
+        "data": 510
+      }
+    }
+  },
+  {
+    "dataset": "CUAD",
+    "path": "datasets_ext/cuad/SOURCE.txt",
+    "bytes": 280,
+    "sha256": "94e03469757044085a29a55587e2a44bf9ae2f5b9aa729130bdb10654055561a",
+    "inspection": {
+      "lines": 8
+    }
+  },
+  {
+    "dataset": "CUAD",
+    "path": "datasets_ext/cuad/test.json",
+    "bytes": 7378232,
+    "sha256": "007b6a40b0c65247f881627375c3d2e9b6aeeb5dfa89957494feed0765a1a073",
+    "inspection": {
+      "keys": [
+        "data",
+        "version"
+      ],
+      "list_lengths": {
+        "data": 102
+      }
+    }
+  },
+  {
+    "dataset": "CUAD",
+    "path": "datasets_ext/cuad/train_separate_questions.json",
+    "bytes": 35065844,
+    "sha256": "7de21d2bb741ac939e2a839ef9640634a5e0f9f40ea2b82c6833baf7db33dab4",
+    "inspection": {
+      "keys": [
+        "data",
+        "version"
+      ],
+      "list_lengths": {
+        "data": 408
+      }
+    }
+  },
+  {
+    "dataset": "DocRED",
+    "path": "datasets_ext/docred/SOURCE.txt",
+    "bytes": 385,
+    "sha256": "cdf03a54d3d84e1c58b5e3a3386d6c60da4176e6c78a43a39d8f5eac453fc2cd",
+    "inspection": {
+      "lines": 7
+    }
+  },
+  {
+    "dataset": "DocRED",
+    "path": "datasets_ext/docred/dev.json",
+    "bytes": 4287303,
+    "sha256": "4554f7487a6fda3bab4d4e59432e065b7485dfb885bd7f05fd60fc7e93ee7e3e",
+    "inspection": {
+      "items": 998,
+      "keys": [
+        "labels",
+        "sents",
+        "title",
+        "vertexSet"
+      ]
+    }
+  },
+  {
+    "dataset": "DocRED",
+    "path": "datasets_ext/docred/rel_info.json",
+    "bytes": 2452,
+    "sha256": "5ecf4e5e55c179fc83a3a3d19baa01efffecb26ba5edc0b4ac5a54ddf61fe3de",
+    "inspection": {
+      "keys": [
+        "P1001",
+        "P102",
+        "P1056",
+        "P108",
+        "P112",
+        "P118",
+        "P1198",
+        "P123",
+        "P127",
+        "P131",
+        "P1336",
+        "P1344",
+        "P136",
+        "P1365",
+        "P1366",
+        "P137",
+        "P1376",
+        "P140",
+        "P1412",
+        "P1441",
+        "P150",
+        "P155",
+        "P156",
+        "P159",
+        "P161",
+        "P162",
+        "P166",
+        "P17",
+        "P170",
+        "P171",
+        "P172",
+        "P175",
+        "P176",
+        "P178",
+        "P179",
+        "P19",
+        "P190",
+        "P194",
+        "P20",
+        "P205",
+        "P206",
+        "P22",
+        "P241",
+        "P25",
+        "P26",
+        "P264",
+        "P27",
+        "P272",
+        "P276",
+        "P279",
+        "P30",
+        "P31",
+        "P3373",
+        "P35",
+        "P355",
+        "P36",
+        "P361",
+        "P364",
+        "P37",
+        "P39",
+        "P40",
+        "P400",
+        "P403",
+        "P449",
+        "P463",
+        "P488",
+        "P495",
+        "P50",
+        "P527",
+        "P54",
+        "P551",
+        "P569",
+        "P57",
+        "P570",
+        "P571",
+        "P576",
+        "P577",
+        "P58",
+        "P580",
+        "P582",
+        "P585",
+        "P6",
+        "P607",
+        "P674",
+        "P676",
+        "P69",
+        "P706",
+        "P710",
+        "P737",
+        "P740",
+        "P749",
+        "P800",
+        "P807",
+        "P840",
+        "P86",
+        "P937"
+      ],
+      "list_lengths": {}
+    }
+  },
+  {
+    "dataset": "DocRED",
+    "path": "datasets_ext/docred/test.json",
+    "bytes": 3674242,
+    "sha256": "09386b5cb58249d8e087863c379ebd64557169c52ee502193d2f4f215e704ae8",
+    "inspection": {
+      "items": 1000,
+      "keys": [
+        "sents",
+        "title",
+        "vertexSet"
+      ]
+    }
+  },
+  {
+    "dataset": "DocRED",
+    "path": "datasets_ext/docred/train_annotated.json",
+    "bytes": 13029595,
+    "sha256": "7e706348a02cf91f38bd8c379f934ab61aedadc901fca10d962c1d82ab78e95b",
+    "inspection": {
+      "items": 3053,
+      "keys": [
+        "labels",
+        "sents",
+        "title",
+        "vertexSet"
+      ]
+    }
+  }
+]

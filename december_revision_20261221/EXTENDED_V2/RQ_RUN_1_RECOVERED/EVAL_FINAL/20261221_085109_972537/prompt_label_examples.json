@@ -1,0 +1,718 @@
+[
+  {
+    "setting": "CrossNER-music",
+    "condition": "P1",
+    "job_id": "8e572be46e5fbc3c078bf71572fa40ad",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-music",
+    "condition": "P2",
+    "job_id": "96efb6acd2b3eef58b3fae4eee4db7ef",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-music",
+    "condition": "P3",
+    "job_id": "304cd198837fee03c7c210400560b0fc",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-music",
+    "condition": "P4",
+    "job_id": "d7aed1419fefb11836e37fbb0f59c384",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-music",
+    "condition": "P5",
+    "job_id": "914ba65917799d0b9ddf019357a51cda",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-music",
+    "condition": "P6",
+    "job_id": "b874f29d0572fe0be36a5eb964b29e47",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "EBM-NLP",
+    "condition": "P1",
+    "job_id": "c62848338b78c3051e9237cf2b4b43b2",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "EBM-NLP",
+    "condition": "P2",
+    "job_id": "d4d11ad6bb2431fa8d4bc2913fffaa7f",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "EBM-NLP",
+    "condition": "P3",
+    "job_id": "f016cd6646bd7bbc493cb09f5ca5f44c",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "EBM-NLP",
+    "condition": "P4",
+    "job_id": "0587494185500f7788b2728aa689dbc8",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "EBM-NLP",
+    "condition": "P5",
+    "job_id": "ff907614e335d9b90b242d09f841e545",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "EBM-NLP",
+    "condition": "P6",
+    "job_id": "f5b6e85a315cd80448226553ec918c70",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-music",
+    "condition": "A2",
+    "job_id": "5f50865bfa9a626930e264955998fa4a",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-music",
+    "condition": "A3",
+    "job_id": "c447a9c7cba6fa4bc3958f5dfb14a07f",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-music",
+    "condition": "A4",
+    "job_id": "a67aab5fd35a88759b007cd4369794b0",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-music",
+    "condition": "A5",
+    "job_id": "c13662bf59da664b9b0101d7f6ee4110",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-music",
+    "condition": "A6",
+    "job_id": "bbea45a749977ad6e8e9b5616760841a",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "A2",
+    "job_id": "e6b6ababdc3f5a8dc60a38b280fb8adc",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "A3",
+    "job_id": "96178bab25e73ba5323bac01ba2ba3b1",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "A4",
+    "job_id": "8d69d37c21c33ea0000f1d08e4b29e05",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "A5",
+    "job_id": "082ad52482578d97e41b3ef476399fcc",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "A6",
+    "job_id": "d0de41c8b3adb0883bf7bb01b7287a03",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "P1",
+    "job_id": "d49bb211d6d0a4169c9b9512d226f89f",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "P2",
+    "job_id": "b7d50078cef3991b3874bca60156446b",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "P3",
+    "job_id": "9a22c31fef82457ba3720cf1ced292ca",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "P4",
+    "job_id": "e7943dc5518582162de1dbe360af9e02",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "P5",
+    "job_id": "83383e4d203dc35f1c51f98418499214",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-literature",
+    "condition": "P6",
+    "job_id": "a6cebb14eca391dd7f67fc2f21430bda",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "P1",
+    "job_id": "ed630c6929558ced81c6c29a8d5fad63",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "P2",
+    "job_id": "5588e4bb0de42baf035ed947423aa3c9",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "P3",
+    "job_id": "ae61453d8f4a3df43fe16ed69ec6b207",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "P4",
+    "job_id": "6708525720dbdc39de507f92b7fd1a2a",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "P5",
+    "job_id": "bacfe6fbeeeb8fb3215f962682370621",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "P6",
+    "job_id": "041a13d5d70462059e80f740c3c9e7ab",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "P1",
+    "job_id": "e8a1d6ded594949f16d428be757632ca",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "P2",
+    "job_id": "d9d67f8c674e6d9f7ddb1fb33994d963",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "P3",
+    "job_id": "016893b075e2aed83da01089fc4bdc5a",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "P4",
+    "job_id": "53cd5e3bd3de8c8d5dabeaca59ba5f90",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "P5",
+    "job_id": "f34a950888ce1296b904170bbcf1ef61",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "P6",
+    "job_id": "9d2667eac933764bb256b49d522d0d1c",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "P1",
+    "job_id": "15c742d065a7c7a2efc1b4f83d099125",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "P2",
+    "job_id": "1f3bcfa490d580a528f9fa183288012f",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "P3",
+    "job_id": "9de2d96894ca5d6a7cff71fab9d4977f",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "P4",
+    "job_id": "a7ea1e6c5d13738a5d12c3319de3ed0e",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "P5",
+    "job_id": "10275a591c23b1bdf0884e00600a8da5",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "P6",
+    "job_id": "c6e1d682c6f3086090339a199baa0341",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "DocRED",
+    "condition": "P1",
+    "job_id": "5d5ef76c870f402abb9ab137c0fa85cb",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "DocRED",
+    "condition": "P2",
+    "job_id": "6204b347cf84d7024fb24295233d92b8",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "DocRED",
+    "condition": "P3",
+    "job_id": "b118feaaae92bd4f2ad3676c17f9bfe6",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "DocRED",
+    "condition": "P4",
+    "job_id": "5b3dc7df9df63863c485892aab27b896",
+    "relation_label_spellings": {
+      "P361": 2,
+      "P179": 1,
+      "P57": 1,
+      "P577": 2,
+      "P175": 3
+    }
+  },
+  {
+    "setting": "DocRED",
+    "condition": "P5",
+    "job_id": "552fadf3ab489bba1ec2e2b90a67893f",
+    "relation_label_spellings": {
+      "P361": 2,
+      "P179": 1,
+      "P57": 2,
+      "P577": 7,
+      "P175": 3,
+      "P19": 2,
+      "P20": 2,
+      "P569": 2,
+      "P570": 3,
+      "P27": 1,
+      "P86": 1
+    }
+  },
+  {
+    "setting": "DocRED",
+    "condition": "P6",
+    "job_id": "016a552c6863f34209e08feaed6fd136",
+    "relation_label_spellings": {
+      "P361": 2,
+      "P179": 1,
+      "P57": 2,
+      "P577": 7,
+      "P175": 3,
+      "P19": 2,
+      "P20": 2,
+      "P569": 2,
+      "P570": 3,
+      "P27": 1,
+      "P86": 1
+    }
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "P1",
+    "job_id": "c353e68ce63eca96d0aa699ef110c0ad",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "P2",
+    "job_id": "12cc3e6584998c5dbac0fa1484779456",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "P3",
+    "job_id": "6facf6e6fbcd2f26d84622805155bf28",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "P4",
+    "job_id": "c40f79f6f4208263455ce3e37173a7e4",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "P5",
+    "job_id": "7c9c6a4c59e102063ef947f3302a7f9a",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "P6",
+    "job_id": "cfd36de5770b36fd854d7b023c882067",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "SciERC",
+    "condition": "P1",
+    "job_id": "960bde5d1934960321fd7fd830058a95",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "SciERC",
+    "condition": "P2",
+    "job_id": "23ade5d3aa66c5e64ea5341d16536cca",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "SciERC",
+    "condition": "P3",
+    "job_id": "e623df639dd432b0853d96a5a497af8f",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "SciERC",
+    "condition": "P4",
+    "job_id": "f911843c12f97239d3155e89bbb64ad5",
+    "relation_label_spellings": {
+      "USED-FOR": 2,
+      "COMPARE": 1,
+      "FEATURE-OF": 1
+    }
+  },
+  {
+    "setting": "SciERC",
+    "condition": "P5",
+    "job_id": "2cb50e458413213f10e065054691b47f",
+    "relation_label_spellings": {
+      "USED-FOR": 4,
+      "COMPARE": 2,
+      "FEATURE-OF": 2,
+      "PART-OF": 1,
+      "EVALUATE-FOR": 1
+    }
+  },
+  {
+    "setting": "SciERC",
+    "condition": "P6",
+    "job_id": "fd32ee3c435dfc8a90e6546200d8d2c6",
+    "relation_label_spellings": {
+      "USED-FOR": 4,
+      "COMPARE": 2,
+      "FEATURE-OF": 2,
+      "PART-OF": 1,
+      "EVALUATE-FOR": 1
+    }
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "A2",
+    "job_id": "536171049f50ed9806f981a826536dd7",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "A3",
+    "job_id": "fe05455ca7257830fd340b9ef859f637",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "A4",
+    "job_id": "b3a5c84ecc7d20f6c1f214064bc28abd",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "A5",
+    "job_id": "ed3a2a0d90f4c7b8f9a1a2b0b8755b01",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-politics",
+    "condition": "A6",
+    "job_id": "bfe9ece6564b13f8f4bb6c7f935fbdd0",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "P1",
+    "job_id": "d8cdf67936b5bd4ccb8e1068437b686f",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "P2",
+    "job_id": "da08c274c9fec633d838853cdbe36f19",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "P3",
+    "job_id": "71a83a1a9d2f0943b4f88f0f231bec8a",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "P4",
+    "job_id": "7c644fbd041e3643b316a060067a2c95",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "P5",
+    "job_id": "e0923f4e2c08c14e5efbb15c1231930f",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "P6",
+    "job_id": "178e4506619e509a6be1d361233f1aa4",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "A2",
+    "job_id": "16892a4c4111f7a04409756d16e780fc",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "A3",
+    "job_id": "6dcc4ae4e910fe9d07a8d55945434b28",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "A4",
+    "job_id": "1eb733bd31e700ba4f3fef01eb769964",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "A5",
+    "job_id": "be754003a618a282287d34a147647a95",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CUAD",
+    "condition": "A6",
+    "job_id": "0e1823ed32081e31ecaa68e24c248f80",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "SciER",
+    "condition": "P1",
+    "job_id": "b587ba309ebd41de5cd5873fcab28275",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "SciER",
+    "condition": "P2",
+    "job_id": "9078cd6daf5626d6d569bdafd359ec1a",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "SciER",
+    "condition": "P3",
+    "job_id": "0004238ae4681e7f7c84c8710b038dd6",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "SciER",
+    "condition": "P4",
+    "job_id": "43fe365935ff2f3abd147989e59e4cf2",
+    "relation_label_spellings": {
+      "Synonym-Of": 1
+    }
+  },
+  {
+    "setting": "SciER",
+    "condition": "P5",
+    "job_id": "71ec50d9c77174100841cb751091afce",
+    "relation_label_spellings": {
+      "Synonym-Of": 1,
+      "Used-For": 1,
+      "Compare-With": 1
+    }
+  },
+  {
+    "setting": "SciER",
+    "condition": "P6",
+    "job_id": "a6d693c2c24cbbe800659a4f56c58a5e",
+    "relation_label_spellings": {
+      "Synonym-Of": 1,
+      "Used-For": 1,
+      "Compare-With": 1
+    }
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "A2",
+    "job_id": "8a50308f224cfaeaa2b641f4c64d65ae",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "A3",
+    "job_id": "6f091f73e5b775729e5c544593373721",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "A4",
+    "job_id": "e20b3bc30fc1463e917b6a4e3fc4a3f7",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "A5",
+    "job_id": "6a5bcb8e909114f3f4973fae90ba5126",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-science",
+    "condition": "A6",
+    "job_id": "c4f5fb8812b868cdffeb0ebc547abc53",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "A2",
+    "job_id": "22fbc94af9bbd526600e6a4737b17d4b",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "A3",
+    "job_id": "1fe8a523ed6077fb4daa434ac6bac1f3",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "A4",
+    "job_id": "886c284ce3a8ec50ee7951fa13488a20",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "A5",
+    "job_id": "3edf9812f16a9f8c40e7252f4c5d2cc8",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "FiNER-139",
+    "condition": "A6",
+    "job_id": "842fb6950d1dbf111218d79990949dab",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "A2",
+    "job_id": "59906c5a322b3fef89cf82814f76af41",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "A3",
+    "job_id": "d6ac21dacd5c33e0bb1b4f37a3b3619b",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "A4",
+    "job_id": "7afae7d3d3d9ddbefddabfec4391a598",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "A5",
+    "job_id": "9b07567cf0bef07b81742b421308b994",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "CrossNER-ai",
+    "condition": "A6",
+    "job_id": "ee21872a181ccb464c40d6fff9775701",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "DocRED",
+    "condition": "A2",
+    "job_id": "ba3568a826e1459520af50d6ff4a8c5a",
+    "relation_label_spellings": {
+      "P361": 2,
+      "P179": 1,
+      "P57": 2,
+      "P577": 7,
+      "P175": 3,
+      "P19": 2,
+      "P20": 2,
+      "P569": 2,
+      "P570": 3,
+      "P27": 1,
+      "P86": 1
+    }
+  },
+  {
+    "setting": "DocRED",
+    "condition": "A3",
+    "job_id": "e615926198f1f9e08876d526d45141c5",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "DocRED",
+    "condition": "A4",
+    "job_id": "fabe73061815477cabea749c879c181a",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "DocRED",
+    "condition": "A5",
+    "job_id": "e8172760386dfe086d2c6a124fa7d163",
+    "relation_label_spellings": {}
+  },
+  {
+    "setting": "DocRED",
+    "condition": "A6",
+    "job_id": "154840e9fad8e0d6afe4d79af33cf615",
+    "relation_label_spellings": {
+      "P361": 2,
+      "P179": 1,
+      "P57": 2,
+      "P577": 7,
+      "P175": 3,
+      "P19": 2,
+      "P20": 2,
+      "P569": 2,
+      "P570": 3,
+      "P27": 1,
+      "P86": 1
+    }
+  }
+]

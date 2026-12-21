@@ -1,0 +1,1639 @@
+
+========================================================================================================================
+1. RECOVERY SUMMARY
+========================================================================================================================
+{
+  "original_predictions": 29076,
+  "new_generations": 0,
+  "changed_response_tokens": 9431,
+  "old_valid_windows": 12481,
+  "new_valid_windows": 20890,
+  "strict_valid_first_turn_windows": 12481,
+  "original_likelihood": 140196,
+  "invalidated_likelihood": 45518,
+  "exact_reused_or_empty": 0,
+  "retained_likelihood": 94678,
+  "missing_likelihood": 45518,
+  "changed_main_targets": 8629,
+  "likelihood_remaining_by_model": [
+    {
+      "model": "gemma_3_12b_it",
+      "missing_cells": 45518,
+      "target_tokens": 7402546
+    }
+  ],
+  "policy": "checkpoint EOS and explicit assistant turn terminator; literal or unambiguous complete JSON; only prompt-declared legacy key aliases; no gold used",
+  "logical_outputs": 27906,
+  "evaluation_outputs": 19926,
+  "old_valid_eval": 8454,
+  "new_valid_eval": 14265,
+  "strict_first_turn_valid_eval": 8454,
+  "old_mean_quality": 0.07113416336245891,
+  "new_mean_quality": 0.13322772587871523,
+  "all6_old": 571,
+  "all6_new": 1226,
+  "source": "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1",
+  "source_db_sha256": "f7a2999abeba1dbb9da2b57db26e150a32963bd79b451dd57050925d239984fd",
+  "source_engine": "/home/tahiti/PromptStressLab/EXTENDED_V2/engine_fast_5883c18ac453",
+  "recovery_script_sha256": "0474577b496e891ff02a57d2a213d0c9f67776fde1dee087e23ff39230d9685a",
+  "stop_evidence": {
+    "qwen3_8b": {
+      "tokenizer_eos": 151645,
+      "checkpoint_eos": [
+        151643,
+        151645
+      ],
+      "template_end": [
+        {
+          "token": "<|im_end|>",
+          "id": 151645
+        }
+      ],
+      "effective_eos": [
+        151643,
+        151645
+      ],
+      "tokens": {
+        "151643": "<|endoftext|>",
+        "151645": "<|im_end|>"
+      }
+    },
+    "gemma_3_12b_it": {
+      "tokenizer_eos": 1,
+      "checkpoint_eos": [
+        1,
+        106
+      ],
+      "template_end": [],
+      "effective_eos": [
+        1,
+        106
+      ],
+      "tokens": {
+        "1": "<eos>",
+        "106": "<end_of_turn>"
+      }
+    },
+    "mistral_7b_instruct_v03": {
+      "tokenizer_eos": 2,
+      "checkpoint_eos": [
+        2
+      ],
+      "template_end": [
+        {
+          "token": "</s>",
+          "id": 2
+        }
+      ],
+      "effective_eos": [
+        2
+      ],
+      "tokens": {
+        "2": "</s>"
+      }
+    }
+  },
+  "timing": "Historical wall time includes post-terminator tokens. Cannot estimate corrected generation latency.",
+  "interpretation": "Post-hoc extraction recovery; literal JSON compliance and recovered content quality are distinct."
+}
+
+========================================================================================================================
+2. PHYSICAL RESPONSE CHANGES
+========================================================================================================================
+                         responses  eos_trimmed  removed_tokens  old_valid  strict_first_turn  new_valid  recovered_valid  lost_valid  old_truncated  new_truncated  wrappers_or_adapters
+model                                                                                                                                                                                    
+gemma_3_12b_it                9692         9431         7535730         15                 15       6834             6819           0           9692            261                  6819
+mistral_7b_instruct_v03       9692            0               0       5013               5013       6197             1184           0            669            669                  1184
+qwen3_8b                      9692            0               0       7453               7453       7859              406           0            568            568                   406
+
+========================================================================================================================
+3. EXACT RECOVERY RULES
+========================================================================================================================
+                  model                                             rule  responses  newly_valid  valid_after  trimmed
+         gemma_3_12b_it                                          literal         15            0           15       15
+         gemma_3_12b_it                                         markdown       6818         6818         6818     6818
+         gemma_3_12b_it              single_object_with_surrounding_text          1            1            1        0
+         gemma_3_12b_it                                       unresolved       2858            0            0     2598
+mistral_7b_instruct_v03                                     answer_label        503          503          503        0
+mistral_7b_instruct_v03 answer_label+single_object_with_surrounding_text         25           25           25        0
+mistral_7b_instruct_v03                                          literal       5013            0         5013        0
+mistral_7b_instruct_v03              single_object_with_surrounding_text        656          656          656        0
+mistral_7b_instruct_v03                                       unresolved       3495            0            0        0
+               qwen3_8b                                          literal       7453            0         7453        0
+               qwen3_8b                                         markdown        406          406          406        0
+               qwen3_8b                                       unresolved       1833            0            0        0
+
+========================================================================================================================
+4. OVERALL MODEL QUALITY
+========================================================================================================================
+                         valid_old  strict_first_turn  valid_new  json_valid_old  json_valid_new  quality_old  quality_new  partial_old  partial_new  relation_f1_old  relation_f1_new  truncated_old  truncated_new
+model                                                                                                                                                                                                               
+gemma_3_12b_it              0.0014             0.0014     0.7019          0.0015          0.7020       0.0009       0.1585       0.0010       0.2608           0.0000           0.0185         1.0000         0.0268
+mistral_7b_instruct_v03     0.5137             0.5137     0.6417          0.6981          0.8263       0.0428       0.0562       0.1122       0.1432           0.0059           0.0098         0.0671         0.0671
+qwen3_8b                    0.7578             0.7578     0.8041          0.8743          0.9207       0.1697       0.1849       0.2888       0.3116           0.0158           0.0158         0.0583         0.0583
+
+========================================================================================================================
+5. ALL DATASETS x MODELS
+========================================================================================================================
+                                             valid_old  strict_first_turn  valid_new  json_valid_old  json_valid_new  quality_old  quality_new  partial_old  partial_new  relation_f1_old  relation_f1_new  truncated_old  truncated_new
+setting             model                                                                                                                                                                                                               
+CUAD                gemma_3_12b_it              0.0133             0.0133     0.9817          0.0133          0.9817       0.0100       0.4148       0.0100       0.4261              NaN              NaN         1.0000         0.0150
+                    mistral_7b_instruct_v03     0.6533             0.6533     0.6850          0.6917          0.7250       0.0827       0.0961       0.1076       0.1242              NaN              NaN         0.0400         0.0400
+                    qwen3_8b                    0.7717             0.7717     0.8283          0.7800          0.8367       0.2628       0.2957       0.3322       0.3731              NaN              NaN         0.1017         0.1017
+CrossNER-ai         gemma_3_12b_it              0.0017             0.0017     0.6617          0.0017          0.6617       0.0000       0.0473       0.0000       0.1295              NaN              NaN         1.0000         0.0000
+                    mistral_7b_instruct_v03     0.5417             0.5417     0.7117          0.7150          0.8850       0.0399       0.0507       0.1191       0.1485              NaN              NaN         0.0133         0.0133
+                    qwen3_8b                    0.9317             0.9317     0.9683          0.9583          0.9950       0.1749       0.1791       0.3076       0.3162              NaN              NaN         0.0000         0.0000
+CrossNER-literature gemma_3_12b_it              0.0000             0.0000     0.6083          0.0000          0.6083       0.0000       0.0545       0.0000       0.1895              NaN              NaN         1.0000         0.0000
+                    mistral_7b_instruct_v03     0.4183             0.4183     0.6683          0.6000          0.8500       0.0176       0.0295       0.0753       0.1165              NaN              NaN         0.0300         0.0300
+                    qwen3_8b                    0.7967             0.7967     0.8933          0.8650          0.9617       0.1124       0.1254       0.2267       0.2515              NaN              NaN         0.0000         0.0000
+CrossNER-music      gemma_3_12b_it              0.0000             0.0000     0.5867          0.0000          0.5867       0.0000       0.0333       0.0000       0.1534              NaN              NaN         1.0000         0.0000
+                    mistral_7b_instruct_v03     0.4400             0.4400     0.6700          0.6000          0.8300       0.0306       0.0500       0.1064       0.1610              NaN              NaN         0.0367         0.0367
+                    qwen3_8b                    0.7400             0.7400     0.8033          0.9067          0.9700       0.0933       0.1041       0.2668       0.2889              NaN              NaN         0.0067         0.0067
+CrossNER-politics   gemma_3_12b_it              0.0000             0.0000     0.6150          0.0000          0.6150       0.0000       0.0556       0.0000       0.1541              NaN              NaN         1.0000         0.0000
+                    mistral_7b_instruct_v03     0.5633             0.5633     0.7750          0.6783          0.8900       0.0556       0.0827       0.1836       0.2485              NaN              NaN         0.0083         0.0083
+                    qwen3_8b                    0.7300             0.7300     0.8317          0.8533          0.9550       0.1124       0.1331       0.2315       0.2664              NaN              NaN         0.0000         0.0000
+CrossNER-science    gemma_3_12b_it              0.0000             0.0000     0.6350          0.0017          0.6367       0.0000       0.0731       0.0000       0.1609              NaN              NaN         1.0000         0.0000
+                    mistral_7b_instruct_v03     0.3383             0.3383     0.6350          0.4883          0.7850       0.0383       0.0772       0.0957       0.1817              NaN              NaN         0.0683         0.0683
+                    qwen3_8b                    0.8383             0.8383     0.8933          0.9117          0.9667       0.1503       0.1622       0.3147       0.3383              NaN              NaN         0.0050         0.0050
+DocRED              gemma_3_12b_it              0.0000             0.0000     0.7700          0.0000          0.7700       0.0000       0.0385          NaN          NaN           0.0000           0.0385         1.0000         0.0500
+                    mistral_7b_instruct_v03     0.5717             0.5717     0.7567          0.6133          0.7983       0.0123       0.0207          NaN          NaN           0.0123           0.0207         0.0717         0.0717
+                    qwen3_8b                    0.7217             0.7217     0.7217          0.7317          0.7317       0.0336       0.0336          NaN          NaN           0.0336           0.0336         0.2683         0.2683
+EBM-NLP             gemma_3_12b_it              0.0000             0.0000     0.9895          0.0000          0.9895       0.0000       0.2222       0.0000       0.4119              NaN              NaN         1.0000         0.0113
+                    mistral_7b_instruct_v03     0.9634             0.9634     0.9660          0.9921          0.9948       0.1016       0.1018       0.2298       0.2302              NaN              NaN         0.0000         0.0000
+                    qwen3_8b                    0.9965             0.9965     0.9965          0.9991          0.9991       0.1613       0.1613       0.3058       0.3058              NaN              NaN         0.0009         0.0009
+FiNER-139           gemma_3_12b_it              0.0000             0.0000     0.7833          0.0000          0.7833       0.0000       0.5461       0.0000       0.5461              NaN              NaN         1.0000         0.0150
+                    mistral_7b_instruct_v03     0.2917             0.2917     0.3283          0.6317          0.6683       0.0006       0.0189       0.0009       0.0192              NaN              NaN         0.2300         0.2300
+                    qwen3_8b                    0.7983             0.7983     0.9017          0.8667          0.9700       0.5885       0.6635       0.5930       0.6680              NaN              NaN         0.0000         0.0000
+SciER               gemma_3_12b_it              0.0000             0.0000     0.1979          0.0000          0.1979       0.0000       0.0264       0.0000       0.0292           0.0000           0.0090         1.0000         0.0833
+                    mistral_7b_instruct_v03     0.1250             0.1250     0.1250          0.7396          0.7396       0.0045       0.0045       0.0072       0.0072           0.0025           0.0025         0.1250         0.1250
+                    qwen3_8b                    0.0938             0.0938     0.0938          0.2708          0.2708       0.0086       0.0086       0.0120       0.0120           0.0026           0.0026         0.7292         0.7292
+SciERC              gemma_3_12b_it              0.0000             0.0000     0.2067          0.0000          0.2067       0.0000       0.0632       0.0000       0.0752           0.0000           0.0000         1.0000         0.1817
+                    mistral_7b_instruct_v03     0.0083             0.0083     0.0083          0.6967          0.6967       0.0014       0.0014       0.0016       0.0016           0.0000           0.0000         0.2250         0.2250
+                    qwen3_8b                    0.1417             0.1417     0.1417          0.8533          0.8533       0.0411       0.0411       0.0499       0.0499           0.0000           0.0000         0.1450         0.1450
+
+========================================================================================================================
+6. P1-P6 QUALITY
+========================================================================================================================
+                                   valid_old  strict_first_turn  valid_new  json_valid_old  json_valid_new  quality_old  quality_new  partial_old  partial_new  relation_f1_old  relation_f1_new  truncated_old  truncated_new
+model                   condition                                                                                                                                                                                             
+gemma_3_12b_it          P1            0.0000             0.0000     0.3866          0.0000          0.3866       0.0000       0.1021       0.0000       0.1612           0.0000           0.0000         1.0000         0.0560
+                        P2            0.0027             0.0027     0.7136          0.0027          0.7136       0.0018       0.1667       0.0020       0.2539           0.0000           0.0026         1.0000         0.0461
+                        P3            0.0045             0.0045     0.7453          0.0045          0.7453       0.0036       0.1745       0.0040       0.2754           0.0000           0.0018         1.0000         0.0361
+                        P4            0.0000             0.0000     0.7453          0.0000          0.7453       0.0000       0.1628       0.0000       0.2761           0.0000           0.0078         1.0000         0.0090
+                        P5            0.0000             0.0000     0.7995          0.0000          0.7995       0.0000       0.1714       0.0000       0.2929           0.0000           0.0490         1.0000         0.0063
+                        P6            0.0009             0.0009     0.8211          0.0018          0.8220       0.0000       0.1737       0.0000       0.3052           0.0000           0.0499         1.0000         0.0072
+mistral_7b_instruct_v03 P1            0.2385             0.2385     0.5565          0.3180          0.6369       0.0380       0.0723       0.0761       0.1606           0.0000           0.0004         0.0768         0.0768
+                        P2            0.7109             0.7109     0.7136          0.9350          0.9377       0.0525       0.0530       0.1535       0.1540           0.0017           0.0017         0.0524         0.0524
+                        P3            0.6739             0.6739     0.6748          0.9205          0.9214       0.0532       0.0532       0.1530       0.1533           0.0006           0.0006         0.0659         0.0659
+                        P4            0.5519             0.5519     0.5763          0.8220          0.8464       0.0365       0.0397       0.1077       0.1133           0.0064           0.0064         0.0199         0.0199
+                        P5            0.5032             0.5032     0.7046          0.6612          0.8627       0.0408       0.0609       0.1056       0.1531           0.0116           0.0259         0.0515         0.0515
+                        P6            0.4038             0.4038     0.6242          0.5321          0.7525       0.0357       0.0581       0.0775       0.1249           0.0148           0.0235         0.1364         0.1364
+qwen3_8b                P1            0.4914             0.4914     0.7696          0.5772          0.8555       0.0872       0.1785       0.1768       0.3138           0.0005           0.0005         0.0759         0.0759
+                        P2            0.8058             0.8058     0.8058          0.8898          0.8898       0.1907       0.1907       0.3258       0.3258           0.0004           0.0004         0.0867         0.0867
+                        P3            0.8013             0.8013     0.8013          0.8997          0.8997       0.1659       0.1659       0.2971       0.2971           0.0007           0.0007         0.0813         0.0813
+                        P4            0.8103             0.8103     0.8103          0.9621          0.9621       0.1957       0.1957       0.3144       0.3144           0.0066           0.0066         0.0316         0.0316
+                        P5            0.8112             0.8112     0.8112          0.9557          0.9557       0.1818       0.1818       0.2974       0.2974           0.0439           0.0439         0.0388         0.0388
+                        P6            0.8266             0.8266     0.8266          0.9612          0.9612       0.1971       0.1971       0.3214       0.3214           0.0425           0.0425         0.0352         0.0352
+
+========================================================================================================================
+7. ABLATION QUALITY
+========================================================================================================================
+                                   valid_old  strict_first_turn  valid_new  json_valid_old  json_valid_new  quality_old  quality_new  partial_old  partial_new  relation_f1_old  relation_f1_new  truncated_old  truncated_new
+model                   condition                                                                                                                                                                                             
+gemma_3_12b_it          A2            0.0000             0.0000     0.8313          0.0000          0.8313       0.0000       0.2012       0.0000       0.3351           0.0000           0.0957         1.0000         0.0063
+                        A3            0.0375             0.0375     0.4938          0.0375          0.4938       0.0187       0.1010       0.0214       0.1522           0.0000           0.0071         1.0000         0.0312
+                        A4            0.0000             0.0000     0.7250          0.0000          0.7250       0.0000       0.1759       0.0000       0.2686           0.0000           0.0147         1.0000         0.0000
+                        A5            0.0000             0.0000     0.4938          0.0000          0.4938       0.0000       0.0812       0.0000       0.1429           0.0000           0.0000         1.0000         0.1250
+                        A6            0.0000             0.0000     0.8688          0.0000          0.8688       0.0000       0.1961       0.0000       0.3162           0.0000           0.1314         1.0000         0.0125
+mistral_7b_instruct_v03 A2            0.5250             0.5250     0.6000          0.7063          0.7812       0.0376       0.0625       0.0944       0.1324           0.0521           0.0521         0.1250         0.1250
+                        A3            0.6188             0.6188     0.6188          0.8750          0.8750       0.0679       0.0679       0.1510       0.1510           0.0029           0.0029         0.1062         0.1062
+                        A4            0.6312             0.6312     0.7250          0.8125          0.9062       0.0462       0.0536       0.1209       0.1357           0.0000           0.0000         0.0312         0.0312
+                        A5            0.5188             0.5188     0.5813          0.8375          0.9000       0.0449       0.0493       0.1096       0.1268           0.0000           0.0000         0.0688         0.0688
+                        A6            0.1000             0.1000     0.4375          0.1000          0.4375       0.0064       0.0470       0.0092       0.0896           0.0000           0.0427         0.3125         0.3125
+qwen3_8b                A2            0.8500             0.8500     0.8500          0.9688          0.9688       0.1953       0.1953       0.3436       0.3436           0.0884           0.0884         0.0312         0.0312
+                        A3            0.8750             0.8750     0.8750          0.9250          0.9250       0.2381       0.2381       0.4240       0.4240           0.0108           0.0108         0.0563         0.0563
+                        A4            0.9062             0.9062     0.9062          0.9313          0.9313       0.2721       0.2721       0.4524       0.4524           0.0000           0.0000         0.0563         0.0563
+                        A5            0.8812             0.8812     0.8812          0.9250          0.9250       0.2139       0.2139       0.3742       0.3742           0.0000           0.0000         0.0375         0.0375
+                        A6            0.8750             0.8750     0.8750          0.9875          0.9875       0.2625       0.2625       0.4192       0.4192           0.1071           0.1071         0.0125         0.0125
+
+========================================================================================================================
+8. PSI SUPPORT BEFORE AND AFTER
+========================================================================================================================
+            setting                   model  documents  all6_old  adjacent_valid_old  adjacent_total  all6_new  adjacent_valid_new  coverage_old  coverage_new
+               CUAD          gemma_3_12b_it        100         0                   3             500        92                 484        0.0060        0.9680
+               CUAD mistral_7b_instruct_v03        100         0                 206             500         0                 218        0.4120        0.4360
+               CUAD                qwen3_8b        100        36                 335             500        60                 364        0.6700        0.7280
+        CrossNER-ai          gemma_3_12b_it        100         0                   0             500        30                 280        0.0000        0.5600
+        CrossNER-ai mistral_7b_instruct_v03        100         0                 196             500        19                 276        0.3920        0.5520
+        CrossNER-ai                qwen3_8b        100        69                 453             500        89                 475        0.9060        0.9500
+CrossNER-literature          gemma_3_12b_it        100         0                   0             500         9                 241        0.0000        0.4820
+CrossNER-literature mistral_7b_instruct_v03        100         0                 135             500        18                 254        0.2700        0.5080
+CrossNER-literature                qwen3_8b        100        18                 358             500        58                 415        0.7160        0.8300
+     CrossNER-music          gemma_3_12b_it        100         0                   0             500         2                 214        0.0000        0.4280
+     CrossNER-music mistral_7b_instruct_v03        100         0                 139             500        13                 238        0.2780        0.4760
+     CrossNER-music                qwen3_8b        100        22                 316             500        40                 349        0.6320        0.6980
+  CrossNER-politics          gemma_3_12b_it        100         0                   0             500        12                 241        0.0000        0.4820
+  CrossNER-politics mistral_7b_instruct_v03        100         0                 204             500        31                 328        0.4080        0.6560
+  CrossNER-politics                qwen3_8b        100        17                 309             500        48                 365        0.6180        0.7300
+   CrossNER-science          gemma_3_12b_it        100         0                   0             500         7                 262        0.0000        0.5240
+   CrossNER-science mistral_7b_instruct_v03        100         0                 102             500        15                 244        0.2040        0.4880
+   CrossNER-science                qwen3_8b        100        42                 389             500        64                 415        0.7780        0.8300
+             DocRED          gemma_3_12b_it        100         0                   0             500         0                 347        0.0000        0.6940
+             DocRED mistral_7b_instruct_v03        100         0                 211             500        14                 320        0.4220        0.6400
+             DocRED                qwen3_8b        100        24                 292             500        24                 292        0.5840        0.5840
+            EBM-NLP          gemma_3_12b_it        191         0                   0             955       183                 941        0.0000        0.9853
+            EBM-NLP mistral_7b_instruct_v03        191       156                 885             955       157                 888        0.9267        0.9298
+            EBM-NLP                qwen3_8b        191       187                 947             955       187                 947        0.9916        0.9916
+          FiNER-139          gemma_3_12b_it        100         0                   0             500         0                 360        0.0000        0.7200
+          FiNER-139 mistral_7b_instruct_v03        100         0                  61             500         1                  78        0.1220        0.1560
+          FiNER-139                qwen3_8b        100         0                 362             500        53                 423        0.7240        0.8460
+              SciER          gemma_3_12b_it         16         0                   0              80         0                   6        0.0000        0.0750
+              SciER mistral_7b_instruct_v03         16         0                   2              80         0                   2        0.0250        0.0250
+              SciER                qwen3_8b         16         0                   3              80         0                   3        0.0375        0.0375
+             SciERC          gemma_3_12b_it        100         0                   0             500         0                  58        0.0000        0.1160
+             SciERC mistral_7b_instruct_v03        100         0                   0             500         0                   0        0.0000        0.0000
+             SciERC                qwen3_8b        100         0                  35             500         0                  35        0.0700        0.0700
+
+========================================================================================================================
+9. REMAINING FAILURE REASONS
+========================================================================================================================
+
+MODEL: gemma_3_12b_it
+failure
+json                 2857
+schema token span       1
+
+MODEL: mistral_7b_instruct_v03
+failure
+json                        1726
+schema entity type           671
+schema relation type         420
+schema token span            321
+schema relation endpoint     295
+schema object required        55
+schema answers                 4
+schema keys or array           3
+
+MODEL: qwen3_8b
+failure
+json                        762
+schema relation type        394
+schema token span           327
+schema relation endpoint    190
+schema entity type           97
+schema object required       53
+schema answers               10
+
+========================================================================================================================
+10. REAL RESPONSE EXAMPLES
+========================================================================================================================
+
+----------------------------------------------------------------------------------------------------
+gemma_3_12b_it EBM-NLP P1
+JOB: c62848338b78c3051e9237cf2b4b43b2
+RULE: markdown
+EOS: 106
+TOKENS: 768 -> 248
+VALID: 0 -> 1
+
+INPUT:
+Effect of the essential oils of garlic and onion on alimentary hyperlipemia . SUMMARY The effect of garlic and onion on alimentary hyperlipemia , induced by feeding 100 g butter , has been studied in 10 healthy subjects . The freshly extracted juice of 50 g of garlic or onion , as well as an equivalent amount of their ether-extracted essential oils , was administered randomly on four different days during a one-week period . Garlic and onion have a significant protective action against fat-induced increases in serum cholesterol and plasma fibrinogen and decreases in coagulation time and fibrinolytic activity . The essential oil fraction , which contains all the taste and odour , exactly duplicated the beneficial effects of whole garlic and onion . It is , therefore , concluded that the active principle of garlic and onion is the essential oil , which chemically is a combination of sulphur-containing compounds , mainly allyl propyl disulphide and diallyl disulphide .
+
+GOLD:
+{"entities": [{"text": "10 healthy subjects .", "type": "Participant"}, {"text": "essential oils of garlic and onion", "type": "Intervention"}, {"text": "garlic and onion", "type": "Intervention"}, {"text": "garlic or onion", "type": "Intervention"}, {"text": "essential oils", "type": "Intervention"}, {"text": "Garlic and onion", "type": "Intervention"}, {"text": "essential oil", "type": "Intervention"}, {"text": "garlic", "type": "Intervention"}, {"text": "onion .", "type": "Intervention"}, {"text": "garlic and onion", "type": "Intervention"}, {"text": "essential oil", "type": "Intervention"}, {"text": "serum cholesterol and plasma fibrinogen", "type": "Outcome"}, {"text": "coagulation time", "type": "Outcome"}, {"text": "fibrinolytic activity .", "type": "Outcome"}, {"text": "effects", "type": "Outcome"}], "relations": []}
+
+ORIGINAL RAW:
+```json
+{
+  "entities": [
+    {
+      "text": "garlic and onion",
+      "type": "Intervention"
+    },
+    {
+      "text": "alimentary hyperlipemia",
+      "type": "Outcome"
+    },
+    {
+      "text": "10 healthy subjects",
+      "type": "Participant"
+    },
+    {
+      "text": "serum cholesterol",
+      "type": "Outcome"
+    },
+    {
+      "text": "plasma fibrinogen",
+      "type": "Outcome"
+    },
+    {
+      "text": "coagulation time",
+      "type": "Outcome"
+    },
+    {
+      "text": "fibrinolytic activity",
+      "type": "Outcome"
+    },
+    {
+      "text": "essential oil",
+      "type": "Intervention"
+    },
+    {
+      "text": "garlic and onion",
+      "type": "Intervention"
+    }
+  ],
+  "relations": []
+}
+```
+
+ACTUAL FIRST TURN:
+```json
+{
+  "entities": [
+    {
+      "text": "garlic and onion",
+      "type": "Intervention"
+    },
+    {
+      "text": "alimentary hyperlipemia",
+      "type": "Outcome"
+    },
+    {
+      "text": "10 healthy subjects",
+      "type": "Participant"
+    },
+    {
+      "text": "serum cholesterol",
+      "type": "Outcome"
+    },
+    {
+      "text": "plasma fibrinogen",
+      "type": "Outcome"
+    },
+    {
+      "text": "coagulation time",
+      "type": "Outcome"
+    },
+    {
+      "text": "fibrinolytic activity",
+      "type": "Outcome"
+    },
+    {
+      "text": "essential oil",
+      "type": "Intervention"
+    },
+    {
+      "text": "garlic and onion",
+      "type": "Intervention"
+    }
+  ],
+  "relations": []
+}
+```
+
+RECOVERED PARSED VIEW:
+{"entities":[{"text":"garlic and onion","type":"Intervention"},{"text":"alimentary hyperlipemia","type":"Outcome"},{"text":"10 healthy subjects","type":"Participant"},{"text":"serum cholesterol","type":"Outcome"},{"text":"plasma fibrinogen","type":"Outcome"},{"text":"coagulation time","type":"Outcome"},{"text":"fibrinolytic activity","type":"Outcome"},{"text":"essential oil","type":"Intervention"},{"text":"garlic and onion","type":"Intervention"}],"relations":[]}
+
+FAILURE BEFORE: json
+FAILURE AFTER: nan
+
+----------------------------------------------------------------------------------------------------
+gemma_3_12b_it SciERC P3
+JOB: 85ae1b3e37a222cc07b2b3445d3c600c
+RULE: markdown
+EOS: 106
+TOKENS: 768 -> 544
+VALID: 0 -> 1
+
+INPUT:
+This paper deals with the problem of generating the fundamental frequency -LRB- F0 -RRB- contour of speech from a text input for text-to-speech synthesis . We have previously introduced a statistical model describing the generating process of speech F0 contours , based on the discrete-time version of the Fujisaki model . One remarkable feature of this model is that it has allowed us to derive an efficient algorithm based on powerful statistical methods for estimating the Fujisaki-model parameters from raw F0 contours . To associate a sequence of the Fujisaki-model parameters with a text input based on statistical learning , this paper proposes extending this model to a context-dependent one . We further propose a parameter training algorithm for the present model based on a decision tree-based context clustering .
+
+GOLD:
+{"entities": [{"text": "fundamental frequency -LRB- F0 -RRB- contour of speech", "type": "OtherScientificTerm"}, {"text": "text input", "type": "Material"}, {"text": "text-to-speech synthesis", "type": "Task"}, {"text": "statistical model", "type": "Method"}, {"text": "speech F0 contours", "type": "OtherScientificTerm"}, {"text": "Fujisaki model", "type": "Method"}, {"text": "remarkable feature", "type": "OtherScientificTerm"}, {"text": "model", "type": "Generic"}, {"text": "it", "type": "Generic"}, {"text": "algorithm", "type": "Generic"}, {"text": "statistical methods", "type": "Method"}, {"text": "Fujisaki-model parameters", "type": "OtherScientificTerm"}, {"text": "raw F0 contours", "type": "OtherScientificTerm"}, {"text": "Fujisaki-model parameters", "type": "OtherScientificTerm"}, {"text": "text input", "type": "Material"}, {"text": "statistical learning", "type": "Method"}, {"text": "model", "type": "Generic"}, {"text": "parameter training algorithm", "type": "Method"}, {"text": "model", "type": "Generic"}, {"text": "decision tree-based context clustering", "type": "Method"}], "relations": [{"head": "fundamental frequency -LRB- F0 -RRB- contour of speech", "type": "USED-FOR", "tail": "text-to-speech synthesis"}, {"head": "text input", "type": "USED-FOR", "tail": "fundamental frequency -LRB- F0 -RRB- contour of speech"}, {"head": "statistical model", "type": "USED-FOR", "tail": "speech F0 contours"}, {"head": "Fujisaki model", "type": "USED-FOR", "tail": "statistical model"}, {"head": "remarkable feature", "type": "FEATURE-OF", "tail": "model"}, {"head": "algorithm", "type": "USED-FOR", "tail": "Fujisaki-model parameters"}, {"head": "statistical methods", "type": "USED-FOR", "tail": "algorithm"}, {"head": "raw F0 contours", "type": "USED-FOR", "tail": "Fujisaki-mo
+
+ORIGINAL RAW:
+```json
+{
+  "entities": [
+    {
+      "text": "fundamental frequency",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "F0",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "text-to-speech synthesis",
+      "type": "Task"
+    },
+    {
+      "text": "statistical model",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "speech F0 contours",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "discrete-time version",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "Fujisaki model",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "algorithm",
+      "type": "Method"
+    },
+    {
+      "text": "statistical methods",
+      "type": "Method"
+    },
+    {
+      "text": "Fujisaki-model parameters",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "raw F0 contours",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "statistical learning",
+      "type": "Method"
+    },
+    {
+      "text": "context-dependent one",
+      "type": "Generic"
+    },
+    {
+      "text": "parameter training algorithm",
+      "type": "Method"
+    },
+    {
+      "text": "decision tree-based context clustering",
+      "type": "Method"
+    },
+    {
+      "text": "model",
+      "type": "OtherScientificTerm"
+    }
+  ],
+  "relations": [
+    {
+      "head": "algorithm",
+      "type": "Used-for",
+      "tail": "Fujisaki-model parameters"
+    },
+    {
+      "head": "Fujisaki-model parameters",
+      "type": "Feature-of",
+      "tail": "Fujisaki model"
+    },
+    {
+      "head": "parameter training algorithm",
+      "type": "Used-for",
+      "tail": "model"
+    }
+  ]
+}
+```
+
+ACTUAL FIRST TURN:
+```json
+{
+  "entities": [
+    {
+      "text": "fundamental frequency",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "F0",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "text-to-speech synthesis",
+      "type": "Task"
+    },
+    {
+      "text": "statistical model",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "speech F0 contours",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "discrete-time version",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "Fujisaki model",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "algorithm",
+      "type": "Method"
+    },
+    {
+      "text": "statistical methods",
+      "type": "Method"
+    },
+    {
+      "text": "Fujisaki-model parameters",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "raw F0 contours",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "statistical learning",
+      "type": "Method"
+    },
+    {
+      "text": "context-dependent one",
+      "type": "Generic"
+    },
+    {
+      "text": "parameter training algorithm",
+      "type": "Method"
+    },
+    {
+      "text": "decision tree-based context clustering",
+      "type": "Method"
+    },
+    {
+      "text": "model",
+      "type": "OtherScientificTerm"
+    }
+  ],
+  "relations": [
+    {
+      "head": "algorithm",
+      "type": "Used-for",
+      "tail": "Fujisaki-model parameters"
+    },
+    {
+      "head": "Fujisaki-model parameters",
+      "type": "Feature-of",
+      "tail": "Fujisaki model"
+    },
+    {
+      "head": "parameter training algorithm",
+      "type": "Used-for",
+      "tail": "model"
+    }
+  ]
+}
+```
+
+RECOVERED PARSED VIEW:
+{"entities":[{"text":"fundamental frequency","type":"OtherScientificTerm"},{"text":"F0","type":"OtherScientificTerm"},{"text":"text-to-speech synthesis","type":"Task"},{"text":"statistical model","type":"OtherScientificTerm"},{"text":"speech F0 contours","type":"OtherScientificTerm"},{"text":"discrete-time version","type":"OtherScientificTerm"},{"text":"Fujisaki model","type":"OtherScientificTerm"},{"text":"algorithm","type":"Method"},{"text":"statistical methods","type":"Method"},{"text":"Fujisaki-model parameters","type":"OtherScientificTerm"},{"text":"raw F0 contours","type":"OtherScientificTerm"},{"text":"statistical learning","type":"Method"},{"text":"context-dependent one","type":"Generic"},{"text":"parameter training algorithm","type":"Method"},{"text":"decision tree-based context clustering","type":"Method"},{"text":"model","type":"OtherScientificTerm"}],"relations":[{"head":"algorithm","type":"Used-for","tail":"Fujisaki-model parameters"},{"head":"Fujisaki-model parameters","type":"Feature-of","tail":"Fujisaki model"},{"head":"parameter training algorithm","type":"Used-for","tail":"model"}]}
+
+FAILURE BEFORE: json
+FAILURE AFTER: nan
+
+----------------------------------------------------------------------------------------------------
+gemma_3_12b_it CrossNER-ai P4
+JOB: 6708525720dbdc39de507f92b7fd1a2a
+RULE: markdown
+EOS: 106
+TOKENS: 768 -> 36
+VALID: 0 -> 1
+
+INPUT:
+As of late 2006 , Red Envelope Entertainment also expanded into producing original content with filmmakers such as John Waters .
+
+GOLD:
+{"entities": [{"start": 5, "end": 8, "type": "organisation", "text": "Red Envelope Entertainment"}, {"start": 18, "end": 20, "type": "person", "text": "John Waters"}], "relations": []}
+
+ORIGINAL RAW:
+```json
+{"entities":[{"start":5,"end":11,"type":"product"},{"start":18,"end":20,"type":"person"}]}
+```
+
+ACTUAL FIRST TURN:
+```json
+{"entities":[{"start":5,"end":11,"type":"product"},{"start":18,"end":20,"type":"person"}]}
+```
+
+RECOVERED PARSED VIEW:
+{"entities":[{"start":5,"end":11,"type":"product"},{"start":18,"end":20,"type":"person"}]}
+
+FAILURE BEFORE: json
+FAILURE AFTER: nan
+
+----------------------------------------------------------------------------------------------------
+gemma_3_12b_it SciERC P1
+JOB: b438fe4b7b59a63e1e8ce52a9f19610e
+RULE: unresolved
+EOS: None
+TOKENS: 768 -> 768
+VALID: 0 -> 0
+
+INPUT:
+This paper describes a novel system for acquiring adjectival subcategorization frames -LRB- scfs -RRB- and associated frequency information from English corpus data . The system incorporates a decision-tree classifier for 30 scf types which tests for the presence of grammatical relations -LRB- grs -RRB- in the output of a robust statistical parser . It uses a powerful pattern-matching language to classify grs into frames hierarchically in a way that mirrors inheritance-based lexica . The experiments show that the system is able to detect scf types with 70 % precision and 66 % recall rate . A new tool for linguistic annotation of scfs in corpus data is also introduced which can considerably alleviate the process of obtaining training and test data for subcategorization acquisition .
+
+GOLD:
+{"entities": [{"text": "system", "type": "Generic"}, {"text": "acquiring adjectival subcategorization frames -LRB- scfs -RRB-", "type": "Task"}, {"text": "subcategorization frames -LRB- scfs -RRB-", "type": "OtherScientificTerm"}, {"text": "English corpus data", "type": "Material"}, {"text": "system", "type": "Generic"}, {"text": "decision-tree classifier", "type": "Method"}, {"text": "grammatical relations -LRB- grs -RRB-", "type": "OtherScientificTerm"}, {"text": "robust statistical parser", "type": "Method"}, {"text": "It", "type": "Generic"}, {"text": "pattern-matching language", "type": "OtherScientificTerm"}, {"text": "grs", "type": "OtherScientificTerm"}, {"text": "inheritance-based lexica", "type": "OtherScientificTerm"}, {"text": "system", "type": "Generic"}, {"text": "precision", "type": "Metric"}, {"text": "recall", "type": "Metric"}, {"text": "tool", "type": "Generic"}, {"text": "linguistic annotation of scfs", "type": "Task"}, {"text": "scfs", "type": "OtherScientificTerm"}, {"text": "training and test data", "type": "Material"}, {"text": "subcategorization acquisition", "type": "Task"}], "relations": [{"head": "system", "type": "USED-FOR", "tail": "acquiring adjectival subcategorization frames -LRB- scfs -RRB-"}, {"head": "decision-tree classifier", "type": "PART-OF", "tail": "system"}, {"head": "decision-tree classifier", "type": "USED-FOR", "tail": "grammatical relations -LRB- grs -RRB-"}, {"head": "pattern-matching language", "type": "USED-FOR", "tail": "It"}, {"head": "pattern-matching language", "type": "USED-FOR", "tail": "grs"}, {"head": "precision", "type": "EVALUATE-FOR", "tail": "system"}, {"head": "precision", "type": "CONJUNCTION", "tail": "recall"}, {"head": "recall", "type": "EVALUATE-FOR", "tail": "system"}, {"head": "tool", "type": "USED-FO
+
+ORIGINAL RAW:
+```json
+{
+  "entities": [
+    {
+      "text": "system",
+      "type": "Generic"
+    },
+    {
+      "text": "adjectival subcategorization frames",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "scfs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "English corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "decision-tree classifier",
+      "type": "Method"
+    },
+    {
+      "text": "30 scf types",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "grammatical relations",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "grs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "statistical parser",
+      "type": "Method"
+    },
+    {
+      "text": "pattern-matching language",
+      "type": "Method"
+    },
+    {
+      "text": "frames",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "lexica",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "70 % precision",
+      "type": "Metric"
+    },
+    {
+      "text": "66 % recall rate",
+      "type": "Metric"
+    },
+    {
+      "text": "tool",
+      "type": "Generic"
+    },
+    {
+      "text": "linguistic annotation",
+      "type": "Task"
+    },
+    {
+      "text": "scfs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "training and test data",
+      "type": "Material"
+    },
+    {
+      "text": "subcategorization acquisition",
+      "type": "Task"
+    }
+  ],
+  "relations": [
+    {
+      "head": "system",
+      "type": "Used-for",
+      "tail": "acquiring adjectival subcategorization frames"
+    },
+    {
+      "head": "system",
+      "type": "Used-for",
+      "tail": "frequency information"
+    },
+    {
+      "head": "decision-tree clas
+
+ACTUAL FIRST TURN:
+```json
+{
+  "entities": [
+    {
+      "text": "system",
+      "type": "Generic"
+    },
+    {
+      "text": "adjectival subcategorization frames",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "scfs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "English corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "decision-tree classifier",
+      "type": "Method"
+    },
+    {
+      "text": "30 scf types",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "grammatical relations",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "grs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "statistical parser",
+      "type": "Method"
+    },
+    {
+      "text": "pattern-matching language",
+      "type": "Method"
+    },
+    {
+      "text": "frames",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "lexica",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "70 % precision",
+      "type": "Metric"
+    },
+    {
+      "text": "66 % recall rate",
+      "type": "Metric"
+    },
+    {
+      "text": "tool",
+      "type": "Generic"
+    },
+    {
+      "text": "linguistic annotation",
+      "type": "Task"
+    },
+    {
+      "text": "scfs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "training and test data",
+      "type": "Material"
+    },
+    {
+      "text": "subcategorization acquisition",
+      "type": "Task"
+    }
+  ],
+  "relations": [
+    {
+      "head": "system",
+      "type": "Used-for",
+      "tail": "acquiring adjectival subcategorization frames"
+    },
+    {
+      "head": "system",
+      "type": "Used-for",
+      "tail": "frequency information"
+    },
+    {
+      "head": "decision-tree clas
+
+RECOVERED PARSED VIEW:
+```json
+{
+  "entities": [
+    {
+      "text": "system",
+      "type": "Generic"
+    },
+    {
+      "text": "adjectival subcategorization frames",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "scfs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "English corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "decision-tree classifier",
+      "type": "Method"
+    },
+    {
+      "text": "30 scf types",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "grammatical relations",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "grs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "statistical parser",
+      "type": "Method"
+    },
+    {
+      "text": "pattern-matching language",
+      "type": "Method"
+    },
+    {
+      "text": "frames",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "lexica",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "70 % precision",
+      "type": "Metric"
+    },
+    {
+      "text": "66 % recall rate",
+      "type": "Metric"
+    },
+    {
+      "text": "tool",
+      "type": "Generic"
+    },
+    {
+      "text": "linguistic annotation",
+      "type": "Task"
+    },
+    {
+      "text": "scfs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "training and test data",
+      "type": "Material"
+    },
+    {
+      "text": "subcategorization acquisition",
+      "type": "Task"
+    }
+  ],
+  "relations": [
+    {
+      "head": "system",
+      "type": "Used-for",
+      "tail": "acquiring adjectival subcategorization frames"
+    },
+    {
+      "head": "system",
+      "type": "Used-for",
+      "tail": "frequency information"
+    },
+    {
+      "head": "decision-tree clas
+
+FAILURE BEFORE: json
+FAILURE AFTER: json
+
+----------------------------------------------------------------------------------------------------
+mistral_7b_instruct_v03 EBM-NLP P6
+JOB: 1c2a2cc7d562cf75d4196067b7f6bfcf
+RULE: single_object_with_surrounding_text
+EOS: None
+TOKENS: 75 -> 75
+VALID: 0 -> 1
+
+INPUT:
+Sleep-anticipating effects of melatonin in the human brain . Melatonin , the hormone produced nocturnally by the pineal gland , is an endogenous regulator of the sleep-wake cycle . The effects of melatonin on brain activities and their relation to induction of sleepiness were studied in a randomized , double-blind , placebo controlled functional magnetic resonance imaging ( fMRI ) study . Melatonin , but not placebo , reduced task-related activity in the rostro-medial aspect of the occipital cortex during a visual-search task and in the auditory cortex during a music task . These effects correlated with subjective measurements of fatigue . In addition , melatonin enhanced the activation in the left parahippocampus in an autobiographic memory task . Results demonstrate that melatonin modulates brain activity in a manner resembling actual sleep although subjects are fully awake . Furthermore , the fatigue inducing effect of melatonin on brain activity is essentially different from that o
+
+GOLD:
+{"entities": [{"text": "human", "type": "Participant"}, {"text": "melatonin", "type": "Intervention"}, {"text": "melatonin", "type": "Intervention"}, {"text": "Melatonin", "type": "Intervention"}, {"text": "placebo", "type": "Intervention"}, {"text": "melatonin", "type": "Intervention"}, {"text": "melatonin", "type": "Intervention"}, {"text": "melatonin", "type": "Intervention"}, {"text": "melatonin", "type": "Intervention"}, {"text": "effects", "type": "Outcome"}, {"text": "brain activities", "type": "Outcome"}, {"text": "induction of sleepiness", "type": "Outcome"}, {"text": "task-related activity", "type": "Outcome"}, {"text": "subjective measurements of fatigue .", "type": "Outcome"}, {"text": "activation in the left parahippocampus", "type": "Outcome"}, {"text": "brain activity", "type": "Outcome"}, {"text": "fatigue", "type": "Outcome"}, {"text": "effect", "type": "Outcome"}, {"text": "brain activity", "type": "Outcome"}, {"text": "sleep-associated brain activation", "type": "Outcome"}], "relations": []}
+
+ORIGINAL RAW:
+INPUT:
+Sleep-anticipating effects of melatonin in the human brain.
+
+OUTPUT:
+{"entities":[{"text":"human brain","type":"Participant"},{"text":"melatonin","type":"Intervention"},{"text":"sleep-anticipating effects","type":"Outcome"}],"relations":[]}
+
+ACTUAL FIRST TURN:
+INPUT:
+Sleep-anticipating effects of melatonin in the human brain.
+
+OUTPUT:
+{"entities":[{"text":"human brain","type":"Participant"},{"text":"melatonin","type":"Intervention"},{"text":"sleep-anticipating effects","type":"Outcome"}],"relations":[]}
+
+RECOVERED PARSED VIEW:
+{"entities":[{"text":"human brain","type":"Participant"},{"text":"melatonin","type":"Intervention"},{"text":"sleep-anticipating effects","type":"Outcome"}],"relations":[]}
+
+FAILURE BEFORE: json
+FAILURE AFTER: nan
+
+----------------------------------------------------------------------------------------------------
+mistral_7b_instruct_v03 CrossNER-ai P1
+JOB: 776928e99d30ec8627fc2f3f02c6979b
+RULE: single_object_with_surrounding_text
+EOS: None
+TOKENS: 183 -> 183
+VALID: 0 -> 1
+
+INPUT:
+As of late 2006 , Red Envelope Entertainment also expanded into producing original content with filmmakers such as John Waters .
+
+GOLD:
+{"entities": [{"start": 5, "end": 8, "type": "organisation", "text": "Red Envelope Entertainment"}, {"start": 18, "end": 20, "type": "person", "text": "John Waters"}], "relations": []}
+
+ORIGINAL RAW:
+Based on the provided input, the named entities that match the allowed types are:
+
+1. John (person)
+2. Red Envelope Entertainment (organisation)
+
+The start and end indices for these entities are as follows:
+
+1. John: (start: 18, end: 19)
+2. Red Envelope Entertainment: (start: 6, end: 11)
+
+The JSON output would look like this:
+
+```JSON
+{
+  "entities": [
+    {
+      "start": 18,
+      "end": 19,
+      "type": "person"
+    },
+    {
+      "start": 6,
+      "end": 11,
+      "type": "organisation"
+    }
+  ]
+}
+```
+
+ACTUAL FIRST TURN:
+Based on the provided input, the named entities that match the allowed types are:
+
+1. John (person)
+2. Red Envelope Entertainment (organisation)
+
+The start and end indices for these entities are as follows:
+
+1. John: (start: 18, end: 19)
+2. Red Envelope Entertainment: (start: 6, end: 11)
+
+The JSON output would look like this:
+
+```JSON
+{
+  "entities": [
+    {
+      "start": 18,
+      "end": 19,
+      "type": "person"
+    },
+    {
+      "start": 6,
+      "end": 11,
+      "type": "organisation"
+    }
+  ]
+}
+```
+
+RECOVERED PARSED VIEW:
+{"entities":[{"start":18,"end":19,"type":"person"},{"start":6,"end":11,"type":"organisation"}]}
+
+FAILURE BEFORE: json
+FAILURE AFTER: nan
+
+----------------------------------------------------------------------------------------------------
+mistral_7b_instruct_v03 SciERC P1
+JOB: 2f13e62cb48963443a7663d8678704a8
+RULE: unresolved
+EOS: None
+TOKENS: 614 -> 614
+VALID: 0 -> 0
+
+INPUT:
+This paper describes a novel system for acquiring adjectival subcategorization frames -LRB- scfs -RRB- and associated frequency information from English corpus data . The system incorporates a decision-tree classifier for 30 scf types which tests for the presence of grammatical relations -LRB- grs -RRB- in the output of a robust statistical parser . It uses a powerful pattern-matching language to classify grs into frames hierarchically in a way that mirrors inheritance-based lexica . The experiments show that the system is able to detect scf types with 70 % precision and 66 % recall rate . A new tool for linguistic annotation of scfs in corpus data is also introduced which can considerably alleviate the process of obtaining training and test data for subcategorization acquisition .
+
+GOLD:
+{"entities": [{"text": "system", "type": "Generic"}, {"text": "acquiring adjectival subcategorization frames -LRB- scfs -RRB-", "type": "Task"}, {"text": "subcategorization frames -LRB- scfs -RRB-", "type": "OtherScientificTerm"}, {"text": "English corpus data", "type": "Material"}, {"text": "system", "type": "Generic"}, {"text": "decision-tree classifier", "type": "Method"}, {"text": "grammatical relations -LRB- grs -RRB-", "type": "OtherScientificTerm"}, {"text": "robust statistical parser", "type": "Method"}, {"text": "It", "type": "Generic"}, {"text": "pattern-matching language", "type": "OtherScientificTerm"}, {"text": "grs", "type": "OtherScientificTerm"}, {"text": "inheritance-based lexica", "type": "OtherScientificTerm"}, {"text": "system", "type": "Generic"}, {"text": "precision", "type": "Metric"}, {"text": "recall", "type": "Metric"}, {"text": "tool", "type": "Generic"}, {"text": "linguistic annotation of scfs", "type": "Task"}, {"text": "scfs", "type": "OtherScientificTerm"}, {"text": "training and test data", "type": "Material"}, {"text": "subcategorization acquisition", "type": "Task"}], "relations": [{"head": "system", "type": "USED-FOR", "tail": "acquiring adjectival subcategorization frames -LRB- scfs -RRB-"}, {"head": "decision-tree classifier", "type": "PART-OF", "tail": "system"}, {"head": "decision-tree classifier", "type": "USED-FOR", "tail": "grammatical relations -LRB- grs -RRB-"}, {"head": "pattern-matching language", "type": "USED-FOR", "tail": "It"}, {"head": "pattern-matching language", "type": "USED-FOR", "tail": "grs"}, {"head": "precision", "type": "EVALUATE-FOR", "tail": "system"}, {"head": "precision", "type": "CONJUNCTION", "tail": "recall"}, {"head": "recall", "type": "EVALUATE-FOR", "tail": "system"}, {"head": "tool", "type": "USED-FO
+
+ORIGINAL RAW:
+{
+  "entities": [
+    {
+      "text": "novel system",
+      "type": "Task"
+    },
+    {
+      "text": "adjectival subcategorization frames - LRB - scfs - RRB -",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "English corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "decision-tree classifier",
+      "type": "Method"
+    },
+    {
+      "text": "30 scf types",
+      "type": "Generic"
+    },
+    {
+      "text": "grammatical relations - LRB - grs - RRB -",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "robust statistical parser",
+      "type": "Method"
+    },
+    {
+      "text": "pattern-matching language",
+      "type": "Method"
+    },
+    {
+      "text": "scfs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "linguistic annotation tool",
+      "type": "OtherScientificTerm"
+    }
+  ],
+  "relations": [
+    {
+      "head": "novel system",
+      "type": "Used-for",
+      "tail": "acquiring adjectival subcategorization frames -LRB- scfs -RRB- and associated frequency information"
+    },
+    {
+      "head": "decision-tree classifier",
+      "type": "Used-for",
+      "tail": "testing for the presence of grammatical relations -LRB- grs -RRB-"
+    },
+    {
+      "head": "pattern-matching language",
+      "type": "Used-for",
+      "tail": "classifying grs into frames hierarchically"
+    },
+    {
+      "head": "system",
+      "type": "Evaluate-for",
+      "tail": "detecting scf types with 70 % precision and 66 % recall rate"
+    },
+    {
+      "head": "new tool",
+      "type": "Feature-of",
+      "tail": "linguistic annotation of scfs in corpus data"
+    },
+    {
+      "head": "tool",
+      "type": "Compare",
+      "tail": "can considerably alleviate the process of obtaining training and test data for subcategorizatio
+
+ACTUAL FIRST TURN:
+{
+  "entities": [
+    {
+      "text": "novel system",
+      "type": "Task"
+    },
+    {
+      "text": "adjectival subcategorization frames - LRB - scfs - RRB -",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "English corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "decision-tree classifier",
+      "type": "Method"
+    },
+    {
+      "text": "30 scf types",
+      "type": "Generic"
+    },
+    {
+      "text": "grammatical relations - LRB - grs - RRB -",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "robust statistical parser",
+      "type": "Method"
+    },
+    {
+      "text": "pattern-matching language",
+      "type": "Method"
+    },
+    {
+      "text": "scfs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "linguistic annotation tool",
+      "type": "OtherScientificTerm"
+    }
+  ],
+  "relations": [
+    {
+      "head": "novel system",
+      "type": "Used-for",
+      "tail": "acquiring adjectival subcategorization frames -LRB- scfs -RRB- and associated frequency information"
+    },
+    {
+      "head": "decision-tree classifier",
+      "type": "Used-for",
+      "tail": "testing for the presence of grammatical relations -LRB- grs -RRB-"
+    },
+    {
+      "head": "pattern-matching language",
+      "type": "Used-for",
+      "tail": "classifying grs into frames hierarchically"
+    },
+    {
+      "head": "system",
+      "type": "Evaluate-for",
+      "tail": "detecting scf types with 70 % precision and 66 % recall rate"
+    },
+    {
+      "head": "new tool",
+      "type": "Feature-of",
+      "tail": "linguistic annotation of scfs in corpus data"
+    },
+    {
+      "head": "tool",
+      "type": "Compare",
+      "tail": "can considerably alleviate the process of obtaining training and test data for subcategorizatio
+
+RECOVERED PARSED VIEW:
+{
+  "entities": [
+    {
+      "text": "novel system",
+      "type": "Task"
+    },
+    {
+      "text": "adjectival subcategorization frames - LRB - scfs - RRB -",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "English corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "decision-tree classifier",
+      "type": "Method"
+    },
+    {
+      "text": "30 scf types",
+      "type": "Generic"
+    },
+    {
+      "text": "grammatical relations - LRB - grs - RRB -",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "robust statistical parser",
+      "type": "Method"
+    },
+    {
+      "text": "pattern-matching language",
+      "type": "Method"
+    },
+    {
+      "text": "scfs",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "linguistic annotation tool",
+      "type": "OtherScientificTerm"
+    }
+  ],
+  "relations": [
+    {
+      "head": "novel system",
+      "type": "Used-for",
+      "tail": "acquiring adjectival subcategorization frames -LRB- scfs -RRB- and associated frequency information"
+    },
+    {
+      "head": "decision-tree classifier",
+      "type": "Used-for",
+      "tail": "testing for the presence of grammatical relations -LRB- grs -RRB-"
+    },
+    {
+      "head": "pattern-matching language",
+      "type": "Used-for",
+      "tail": "classifying grs into frames hierarchically"
+    },
+    {
+      "head": "system",
+      "type": "Evaluate-for",
+      "tail": "detecting scf types with 70 % precision and 66 % recall rate"
+    },
+    {
+      "head": "new tool",
+      "type": "Feature-of",
+      "tail": "linguistic annotation of scfs in corpus data"
+    },
+    {
+      "head": "tool",
+      "type": "Compare",
+      "tail": "can considerably alleviate the process of obtaining training and test data for subcategorizatio
+
+FAILURE BEFORE: schema relation endpoint
+FAILURE AFTER: schema relation endpoint
+
+----------------------------------------------------------------------------------------------------
+qwen3_8b CrossNER-ai P1
+JOB: 5233d59dc3116a66c07722ac09bd390c
+RULE: markdown
+EOS: None
+TOKENS: 11 -> 11
+VALID: 0 -> 1
+
+INPUT:
+Semi-supervised learning falls between unsupervised learning ( without any labeled training data ) and supervised learning ( with completely labeled training data ) .
+
+GOLD:
+{"entities": [{"start": 0, "end": 2, "type": "field", "text": "Semi-supervised learning"}, {"start": 4, "end": 6, "type": "field", "text": "unsupervised learning"}, {"start": 14, "end": 16, "type": "field", "text": "supervised learning"}], "relations": []}
+
+ORIGINAL RAW:
+```json
+{
+  "entities": []
+}
+```
+
+ACTUAL FIRST TURN:
+```json
+{
+  "entities": []
+}
+```
+
+RECOVERED PARSED VIEW:
+{"entities":[]}
+
+FAILURE BEFORE: json
+FAILURE AFTER: nan
+
+----------------------------------------------------------------------------------------------------
+qwen3_8b SciERC P1
+JOB: a0bc9a2b3da2294ad30bdc5dfe539aeb
+RULE: unresolved
+EOS: None
+TOKENS: 711 -> 711
+VALID: 0 -> 0
+
+INPUT:
+This paper describes a novel system for acquiring adjectival subcategorization frames -LRB- scfs -RRB- and associated frequency information from English corpus data . The system incorporates a decision-tree classifier for 30 scf types which tests for the presence of grammatical relations -LRB- grs -RRB- in the output of a robust statistical parser . It uses a powerful pattern-matching language to classify grs into frames hierarchically in a way that mirrors inheritance-based lexica . The experiments show that the system is able to detect scf types with 70 % precision and 66 % recall rate . A new tool for linguistic annotation of scfs in corpus data is also introduced which can considerably alleviate the process of obtaining training and test data for subcategorization acquisition .
+
+GOLD:
+{"entities": [{"text": "system", "type": "Generic"}, {"text": "acquiring adjectival subcategorization frames -LRB- scfs -RRB-", "type": "Task"}, {"text": "subcategorization frames -LRB- scfs -RRB-", "type": "OtherScientificTerm"}, {"text": "English corpus data", "type": "Material"}, {"text": "system", "type": "Generic"}, {"text": "decision-tree classifier", "type": "Method"}, {"text": "grammatical relations -LRB- grs -RRB-", "type": "OtherScientificTerm"}, {"text": "robust statistical parser", "type": "Method"}, {"text": "It", "type": "Generic"}, {"text": "pattern-matching language", "type": "OtherScientificTerm"}, {"text": "grs", "type": "OtherScientificTerm"}, {"text": "inheritance-based lexica", "type": "OtherScientificTerm"}, {"text": "system", "type": "Generic"}, {"text": "precision", "type": "Metric"}, {"text": "recall", "type": "Metric"}, {"text": "tool", "type": "Generic"}, {"text": "linguistic annotation of scfs", "type": "Task"}, {"text": "scfs", "type": "OtherScientificTerm"}, {"text": "training and test data", "type": "Material"}, {"text": "subcategorization acquisition", "type": "Task"}], "relations": [{"head": "system", "type": "USED-FOR", "tail": "acquiring adjectival subcategorization frames -LRB- scfs -RRB-"}, {"head": "decision-tree classifier", "type": "PART-OF", "tail": "system"}, {"head": "decision-tree classifier", "type": "USED-FOR", "tail": "grammatical relations -LRB- grs -RRB-"}, {"head": "pattern-matching language", "type": "USED-FOR", "tail": "It"}, {"head": "pattern-matching language", "type": "USED-FOR", "tail": "grs"}, {"head": "precision", "type": "EVALUATE-FOR", "tail": "system"}, {"head": "precision", "type": "CONJUNCTION", "tail": "recall"}, {"head": "recall", "type": "EVALUATE-FOR", "tail": "system"}, {"head": "tool", "type": "USED-FO
+
+ORIGINAL RAW:
+{
+  "entities": [
+    {
+      "text": "acquiring adjectival subcategorization frames",
+      "type": "Task"
+    },
+    {
+      "text": "system",
+      "type": "Method"
+    },
+    {
+      "text": "decision-tree classifier",
+      "type": "Method"
+    },
+    {
+      "text": "30 scf types",
+      "type": "Metric"
+    },
+    {
+      "text": "grammatical relations",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "robust statistical parser",
+      "type": "Material"
+    },
+    {
+      "text": "pattern-matching language",
+      "type": "Method"
+    },
+    {
+      "text": "frames",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "inheritance-based lexica",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "70%",
+      "type": "Metric"
+    },
+    {
+      "text": "66%",
+      "type": "Metric"
+    },
+    {
+      "text": "linguistic annotation",
+      "type": "Task"
+    },
+    {
+      "text": "corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "training and test data",
+      "type": "Material"
+    },
+    {
+      "text": "subcategorization acquisition",
+      "type": "Task"
+    }
+  ],
+  "relations": [
+    {
+      "head": "acquiring adjectival subcategorization frames",
+      "type": "Used-for",
+      "tail": "system"
+    },
+    {
+      "head": "system",
+      "type": "Used-for",
+      "tail": "decision-tree classifier"
+    },
+    {
+      "head": "decision-tree classifier",
+      "type": "Evaluate-for",
+      "tail": "30 scf types"
+    },
+    {
+      "head": "decision-tree classifier",
+      "type": "Feature-of",
+      "tail": "grammatical relations"
+    },
+    {
+      "head": "grammatical relations",
+      "type": "Part-of",
+      "tail": "robust statistical parser"
+    },
+    {
+      "head": "pattern-matching language",
+   
+
+ACTUAL FIRST TURN:
+{
+  "entities": [
+    {
+      "text": "acquiring adjectival subcategorization frames",
+      "type": "Task"
+    },
+    {
+      "text": "system",
+      "type": "Method"
+    },
+    {
+      "text": "decision-tree classifier",
+      "type": "Method"
+    },
+    {
+      "text": "30 scf types",
+      "type": "Metric"
+    },
+    {
+      "text": "grammatical relations",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "robust statistical parser",
+      "type": "Material"
+    },
+    {
+      "text": "pattern-matching language",
+      "type": "Method"
+    },
+    {
+      "text": "frames",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "inheritance-based lexica",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "70%",
+      "type": "Metric"
+    },
+    {
+      "text": "66%",
+      "type": "Metric"
+    },
+    {
+      "text": "linguistic annotation",
+      "type": "Task"
+    },
+    {
+      "text": "corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "training and test data",
+      "type": "Material"
+    },
+    {
+      "text": "subcategorization acquisition",
+      "type": "Task"
+    }
+  ],
+  "relations": [
+    {
+      "head": "acquiring adjectival subcategorization frames",
+      "type": "Used-for",
+      "tail": "system"
+    },
+    {
+      "head": "system",
+      "type": "Used-for",
+      "tail": "decision-tree classifier"
+    },
+    {
+      "head": "decision-tree classifier",
+      "type": "Evaluate-for",
+      "tail": "30 scf types"
+    },
+    {
+      "head": "decision-tree classifier",
+      "type": "Feature-of",
+      "tail": "grammatical relations"
+    },
+    {
+      "head": "grammatical relations",
+      "type": "Part-of",
+      "tail": "robust statistical parser"
+    },
+    {
+      "head": "pattern-matching language",
+   
+
+RECOVERED PARSED VIEW:
+{
+  "entities": [
+    {
+      "text": "acquiring adjectival subcategorization frames",
+      "type": "Task"
+    },
+    {
+      "text": "system",
+      "type": "Method"
+    },
+    {
+      "text": "decision-tree classifier",
+      "type": "Method"
+    },
+    {
+      "text": "30 scf types",
+      "type": "Metric"
+    },
+    {
+      "text": "grammatical relations",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "robust statistical parser",
+      "type": "Material"
+    },
+    {
+      "text": "pattern-matching language",
+      "type": "Method"
+    },
+    {
+      "text": "frames",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "inheritance-based lexica",
+      "type": "OtherScientificTerm"
+    },
+    {
+      "text": "70%",
+      "type": "Metric"
+    },
+    {
+      "text": "66%",
+      "type": "Metric"
+    },
+    {
+      "text": "linguistic annotation",
+      "type": "Task"
+    },
+    {
+      "text": "corpus data",
+      "type": "Material"
+    },
+    {
+      "text": "training and test data",
+      "type": "Material"
+    },
+    {
+      "text": "subcategorization acquisition",
+      "type": "Task"
+    }
+  ],
+  "relations": [
+    {
+      "head": "acquiring adjectival subcategorization frames",
+      "type": "Used-for",
+      "tail": "system"
+    },
+    {
+      "head": "system",
+      "type": "Used-for",
+      "tail": "decision-tree classifier"
+    },
+    {
+      "head": "decision-tree classifier",
+      "type": "Evaluate-for",
+      "tail": "30 scf types"
+    },
+    {
+      "head": "decision-tree classifier",
+      "type": "Feature-of",
+      "tail": "grammatical relations"
+    },
+    {
+      "head": "grammatical relations",
+      "type": "Part-of",
+      "tail": "robust statistical parser"
+    },
+    {
+      "head": "pattern-matching language",
+   
+
+FAILURE BEFORE: schema relation endpoint
+FAILURE AFTER: schema relation endpoint
+
+========================================================================================================================
+11. CURRENT LIKELIHOOD PROGRESS
+========================================================================================================================
+gemma_3_12b_it                 1214/46732    2.60% remaining=45518
+mistral_7b_instruct_v03       46732/46732  100.00% remaining=0
+qwen3_8b                      46732/46732  100.00% remaining=0
+
+INSPECTION COMPLETE

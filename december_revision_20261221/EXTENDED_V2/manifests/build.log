@@ -1,0 +1,86 @@
+
+============================================================================
+DATASET SciERC | /home/tahiti/PromptStressLab/data/normalized/scierc
+  data/normalized/scierc/all.jsonl | 6944375 | {'records': 500, 'keys': ['dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'sentence_ranges', 'source', 'split', 'statistics', 'task_schema', 'text_sha256', 'token_offsets', 'tokens']}
+  data/normalized/scierc/dev.jsonl | 692090 | {'records': 50, 'keys': ['dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'sentence_ranges', 'source', 'split', 'statistics', 'task_schema', 'text_sha256', 'token_offsets', 'tokens']}
+  data/normalized/scierc/test.jsonl | 1429616 | {'records': 100, 'keys': ['dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'sentence_ranges', 'source', 'split', 'statistics', 'task_schema', 'text_sha256', 'token_offsets', 'tokens']}
+  data/normalized/scierc/train.jsonl | 4822669 | {'records': 350, 'keys': ['dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'sentence_ranges', 'source', 'split', 'statistics', 'task_schema', 'text_sha256', 'token_offsets', 'tokens']}
+
+============================================================================
+DATASET EBM-NLP | /home/tahiti/PromptStressLab/data/normalized/ebm_nlp
+  data/normalized/ebm_nlp/all.jsonl | 92427334 | {'records': 4993, 'keys': ['annotation_status', 'dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'source', 'split', 'statistics', 'task_schema', 'text_sha256', 'token_offsets', 'tokens']}
+  data/normalized/ebm_nlp/test.jsonl | 3644196 | {'records': 191, 'keys': ['annotation_status', 'dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'source', 'split', 'statistics', 'task_schema', 'text_sha256', 'token_offsets', 'tokens']}
+  data/normalized/ebm_nlp/train.jsonl | 88772537 | {'records': 4794, 'keys': ['annotation_status', 'dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'source', 'split', 'statistics', 'task_schema', 'text_sha256', 'token_offsets', 'tokens']}
+  data/normalized/ebm_nlp/unspecified.jsonl | 10601 | {'records': 8, 'keys': ['annotation_status', 'dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'source', 'split', 'statistics', 'task_schema', 'text_sha256', 'token_offsets', 'tokens']}
+
+============================================================================
+DATASET SciER | /home/tahiti/PromptStressLab/data/normalized/scier
+  data/normalized/scier/document/all.jsonl | 8753052 | {'records': 106, 'keys': ['dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'sentences', 'split', 'statistics', 'task_schema', 'text_sha256']}
+  data/normalized/scier/document/dev.jsonl | 800665 | {'records': 10, 'keys': ['dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'sentences', 'split', 'statistics', 'task_schema', 'text_sha256']}
+  data/normalized/scier/document/test.jsonl | 1096536 | {'records': 10, 'keys': ['dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'sentences', 'split', 'statistics', 'task_schema', 'text_sha256']}
+  data/normalized/scier/document/test_ood.jsonl | 493642 | {'records': 6, 'keys': ['dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'sentences', 'split', 'statistics', 'task_schema', 'text_sha256']}
+  data/normalized/scier/document/train.jsonl | 6362209 | {'records': 80, 'keys': ['dataset', 'gold', 'input_text', 'input_unit', 'record_id', 'sentences', 'split', 'statistics', 'task_schema', 'text_sha256']}
+  data/normalized/scier/sentence/all.jsonl | 7976661 | {'records': 7722, 'keys': ['dataset', 'document_id', 'gold', 'input_text', 'input_unit', 'record_id', 'split', 'statistics', 'task_schema', 'text_sha256']}
+  data/normalized/scier/sentence/dev.jsonl | 731666 | {'records': 713, 'keys': ['dataset', 'document_id', 'gold', 'input_text', 'input_unit', 'record_id', 'split', 'statistics', 'task_schema', 'text_sha256']}
+  data/normalized/scier/sentence/test.jsonl | 958299 | {'records': 854, 'keys': ['dataset', 'document_id', 'gold', 'input_text', 'input_unit', 'record_id', 'split', 'statistics', 'task_schema', 'text_sha256']}
+  data/normalized/scier/sentence/test_ood.jsonl | 509363 | {'records': 580, 'keys': ['dataset', 'document_id', 'gold', 'input_text', 'input_unit', 'record_id', 'split', 'statistics', 'task_schema', 'text_sha256']}
+  data/normalized/scier/sentence/train.jsonl | 5777333 | {'records': 5575, 'keys': ['dataset', 'document_id', 'gold', 'input_text', 'input_unit', 'record_id', 'split', 'statistics', 'task_schema', 'text_sha256']}
+
+============================================================================
+DATASET CrossNER | /home/tahiti/PromptStressLab/datasets_ext/crossner
+  datasets_ext/crossner/SOURCE.txt | 237 | {'lines': 5}
+  datasets_ext/crossner/SOURCE_COMMIT.txt | 41 | {'lines': 1}
+  datasets_ext/crossner/ner_data/ai/dev.txt | 114516 | {'lines': 11269}
+  datasets_ext/crossner/ner_data/ai/test.txt | 134455 | {'lines': 13422}
+  datasets_ext/crossner/ner_data/ai/train.txt | 40202 | {'lines': 3882}
+  datasets_ext/crossner/ner_data/conll2003/dev.txt | 456172 | {'lines': 54826}
+  datasets_ext/crossner/ner_data/conll2003/test.txt | 416873 | {'lines': 50117}
+  datasets_ext/crossner/ner_data/conll2003/train.txt | 1821749 | {'lines': 218606}
+  datasets_ext/crossner/ner_data/literature/dev.txt | 142501 | {'lines': 14903}
+  datasets_ext/crossner/ner_data/literature/test.txt | 155256 | {'lines': 16573}
+  datasets_ext/crossner/ner_data/literature/train.txt | 36623 | {'lines': 3882}
+  datasets_ext/crossner/ner_data/music/dev.txt | 164737 | {'lines': 15971}
+  datasets_ext/crossner/ner_data/music/test.txt | 208331 | {'lines': 20070}
+  datasets_ext/crossner/ner_data/music/train.txt | 40997 | {'lines': 4009}
+  datasets_ext/crossner/ner_data/politics/dev.txt | 300968 | {'lines': 25165}
+  datasets_ext/crossner/ner_data/politics/test.txt | 325917 | {'lines': 28236}
+  datasets_ext/crossner/ner_data/politics/train.txt | 97283 | {'lines': 8584}
+  datasets_ext/crossner/ner_data/science/dev.txt | 186031 | {'lines': 16589}
+  datasets_ext/crossner/ner_data/science/test.txt | 220459 | {'lines': 20030}
+  datasets_ext/crossner/ner_data/science/train.txt | 78701 | {'lines': 7300}
+
+============================================================================
+DATASET FiNER-139 | /home/tahiti/PromptStressLab/datasets_ext/finer139
+  datasets_ext/finer139/SOURCE.txt | 260 | {'lines': 7}
+  datasets_ext/finer139/dataset_infos.json | 15860 | {'keys': ['finer-139'], 'list_lengths': {}}
+  datasets_ext/finer139/test.jsonl | 75977884 | {'records': 108378, 'keys': ['id', 'ner_tags', 'tokens']}
+  datasets_ext/finer139/train.jsonl | 608357605 | {'records': 900384, 'keys': ['id', 'ner_tags', 'tokens']}
+  datasets_ext/finer139/validation.jsonl | 77259715 | {'records': 112494, 'keys': ['id', 'ner_tags', 'tokens']}
+
+============================================================================
+DATASET CUAD | /home/tahiti/PromptStressLab/datasets_ext/cuad
+  datasets_ext/cuad/CUADv1.json | 40128638 | {'keys': ['data', 'version'], 'list_lengths': {'data': 510}}
+  datasets_ext/cuad/SOURCE.txt | 280 | {'lines': 8}
+  datasets_ext/cuad/test.json | 7378232 | {'keys': ['data', 'version'], 'list_lengths': {'data': 102}}
+  datasets_ext/cuad/train_separate_questions.json | 35065844 | {'keys': ['data', 'version'], 'list_lengths': {'data': 408}}
+
+============================================================================
+DATASET DocRED | /home/tahiti/PromptStressLab/datasets_ext/docred
+  datasets_ext/docred/SOURCE.txt | 385 | {'lines': 7}
+  datasets_ext/docred/dev.json | 4287303 | {'items': 998, 'keys': ['labels', 'sents', 'title', 'vertexSet']}
+  datasets_ext/docred/rel_info.json | 2452 | {'keys': ['P1001', 'P102', 'P1056', 'P108', 'P112', 'P118', 'P1198', 'P123', 'P127', 'P131', 'P1336', 'P1344', 'P136', 'P1365', 'P1366', 'P137', 'P1376', 'P140', 'P1412', 'P1441', 'P150', 'P155', 'P156', 'P159', 'P161', 'P162', 'P166', 'P17', 'P170', 'P171', 'P172', 'P175', 'P176', 'P178', 'P179', 'P19', 'P190', 'P194', 'P20', 'P205', 'P206', 'P22', 'P241', 'P25', 'P26', 'P264', 'P27', 'P272', 'P276', 'P279', 'P30', 'P31', 'P3373', 'P35', 'P355', 'P36', 'P361', 'P364', 'P37', 'P39', 'P40', 'P400', 'P403', 'P449', 'P463', 'P488', 'P495', 'P50', 'P527', 'P54', 'P551', 'P569', 'P57', 'P570', 'P571', 'P576', 'P577', 'P58', 'P580', 'P582', 'P585', 'P6', 'P607', 'P674', 'P676', 'P69', 'P706', 'P710', 'P737', 'P740', 'P749', 'P800', 'P807', 'P840', 'P86', 'P937'], 'list_lengths': {}}
+  datasets_ext/docred/test.json | 3674242 | {'items': 1000, 'keys': ['sents', 'title', 'vertexSet']}
+  datasets_ext/docred/train_annotated.json | 13029595 | {'items': 3053, 'keys': ['labels', 'sents', 'title', 'vertexSet']}
+
+============================================================================
+EXTENDED V2 SUMMARY
+SciERC       files=   4 exists=True role=legacy_anchor
+EBM-NLP      files=   4 exists=True role=legacy_anchor
+SciER        files=  10 exists=True role=legacy_anchor
+CrossNER     files=  20 exists=True role=new_domain
+FiNER-139    files=   5 exists=True role=new_domain
+CUAD         files=   4 exists=True role=new_domain
+DocRED       files=   5 exists=True role=new_domain
+TOTAL FILES: 52
+OUTPUT: /home/tahiti/PromptStressLab/EXTENDED_V2/manifests
+DONE — source inventory and protocol manifest saved.
