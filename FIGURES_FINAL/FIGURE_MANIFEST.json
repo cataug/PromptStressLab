@@ -1,0 +1,116 @@
+{
+  "version": "final-figures-1.0",
+  "source": "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS",
+  "figures": [
+    {
+      "name": "01_prompt_trajectories",
+      "description": "Strict primary-field macro F1; six prompt conditions are retained separately. DocRED: relation F1. SciER: 16 documents."
+    },
+    {
+      "name": "02_strict_quality_matrix",
+      "description": "Primary-field macro F1. Rows remain dataset-specific; missing values are not imputed."
+    },
+    {
+      "name": "03_strict_vs_content_dumbbells",
+      "description": "Strict schema-gated F1 versus V4 content-only F1 at P1 and P6. Connectors compare the same dataset/model/prompt; no parser pooling."
+    },
+    {
+      "name": "04_finer_empty_gold_gradient_bars",
+      "description": "FiNER-139, V4 content scores. Empty-gold records can raise record-level macro F1 without implying successful entity extraction."
+    },
+    {
+      "name": "05_schema_validity",
+      "description": "Fraction of schema-valid logical outputs."
+    },
+    {
+      "name": "06_precision_recall_trajectories",
+      "description": "V4 content pooled-item precision and recall at each prompt (P1–P6). Grey curves: harmonic-F1 isolines; no averaging across prompts."
+    },
+    {
+      "name": "07_adjacent_transition_confidence_forest",
+      "description": "Strict macro-F1 difference (target minus source), matched records, 95% document-cluster bootstrap intervals where estimable. Boxes: point estimate."
+    },
+    {
+      "name": "08_ablation_effect_matrix",
+      "description": "Matched ablation subset, strict F1 change (A − paired P). White cells with dash: unavailable."
+    },
+    {
+      "name": "09_parser_sensitivity",
+      "description": "Content-scoring sensitivity, not a change to strict schema decisions. Prefix results are diagnostic only."
+    },
+    {
+      "name": "10_drift_correlations",
+      "description": "Spearman ρ on jointly schema-valid, comparable adjacent pairs. “act.” = normalization over active fields."
+    },
+    {
+      "name": "11_active_normalization_dumbbell",
+      "description": "Spearman ρ with |ΔF1| on the same valid-pair support. Left/right endpoint markers: all-field and active-field normalization."
+    },
+    {
+      "name": "12_detector_drop_matrix",
+      "description": "Common valid-pair support; class-degenerate combinations are undefined. AP is not interchangeable with AUROC."
+    },
+    {
+      "name": "13_detector_change_matrix",
+      "description": "Common valid-pair support; class-degenerate combinations are undefined. AP is not interchangeable with AUROC."
+    },
+    {
+      "name": "14_detection_threshold_robustness",
+      "description": "Each line uses the same dataset settings across all plotted detectors and thresholds within that model/event. Setting-macro AUROC; descriptive, not pooled pairs."
+    },
+    {
+      "name": "15_active_psi_vs_active_token_drop",
+      "description": "Paired difference (active MPNet − active token-Jaccard); 95% cluster-bootstrap intervals. Diamond = Holm-adjusted p < 0.05; circle = other/undefined."
+    },
+    {
+      "name": "16_active_psi_vs_active_token_change",
+      "description": "Paired difference (active MPNet − active token-Jaccard); 95% cluster-bootstrap intervals. Diamond = Holm-adjusted p < 0.05; circle = other/undefined."
+    },
+    {
+      "name": "17_heldout_review_frontiers",
+      "description": "Held-out-family calibration. Horizontal axis is observed review share, not the nominal budget. Each point: target 10%, 20%, or 30%. Equal-family means."
+    },
+    {
+      "name": "18_calibration_transfer_trajectories",
+      "description": "Valid-pair-only review, fixed 10/20/30% target. The same detector is shown under two calibration procedures and exact test rank-budget; no test labels select items."
+    },
+    {
+      "name": "19_budget_drift_bullet_chart",
+      "description": "Held-out 20% calibration target, all transitions. Horizontal connectors from target to observed schema + PSI workload. Other markers: separate policies."
+    },
+    {
+      "name": "20_loss_recovery_composition",
+      "description": "Held-out 20% target, schema + active MPNet, all adjacent transitions. Bars divide actual quality-loss events, not all reviews; right box is total loss recall."
+    },
+    {
+      "name": "21_incremental_semantic_value_lollipops",
+      "description": "Schema + active PSI minus schema + active token-Jaccard under the same held-out 20% target. Differences in actual workload are retained."
+    },
+    {
+      "name": "22_transition_specific_loss_recall",
+      "description": "Same held-out 20% schema + active PSI decisions, stratified by adjacent prompt step. No transition-specific threshold is fitted."
+    },
+    {
+      "name": "23_encoder_agreement_dotplot",
+      "description": "Spearman rank correlations for encoder pairs on the original audited support. Missing/constant rankings are undefined."
+    },
+    {
+      "name": "24_content_quality_matrix",
+      "description": "V4 content only, distinct from strict quality. All six prompt levels reported separately."
+    }
+  ],
+  "source_sha256": {
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS/RQ1_primary_evaluation.csv": "a448a87f330f7e0e4d8d08a72b0a854ca8695b173cfd10f7b5cd2f0c964375e1",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS/RQ1_paired_prompt_effects_by_gold_support.csv": "b13437fbd7b5e335f016ba7174062d6f5e56bc04c15ca307be7573bfc707462f",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS/RQ2_correlations_by_transition_and_support.csv": "c8d25ac055c93a428c493dd70a11a6755f917786fb968bb22067d6bb2fb52e44",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS/RQ3_detectors_by_transition_and_support.csv": "16697c414414a2651dcc54077e6d8d209bd8d476d1d02b1f1019b2a3fefa29cf",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS/RQ3_paired_cluster_bootstrap_Holm.csv": "a4cea11f1b687f74a7d3a710c17c2fca3086da6a0a70d519eccb75684f9c1c9a",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS/RQ4_review_policies.csv": "68f8545c52c5d718ea8af034626bd00c4e2b4e66c07702cde2769e875650d084",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS/RQ4_family_macro.csv": "5a1e6d5f7dd08f1d5d53173c71169c3d286ea614f71f68f1e92cb085208fbe0a",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS/RQ4_review_by_transition.csv": "39e1b7d71ff9c293c9e0c3d706498914f34cd5b96b87f84950f74e823ac06efe",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/STATS/RQ2_encoder_agreement.csv": "8dabd282adf37955c73c9d08ca95d3d427984a4f9e8686c28ff1fa2c8f5fade2"
+  },
+  "new_generations": 0,
+  "new_likelihoods": 0,
+  "new_bootstraps": 0
+}

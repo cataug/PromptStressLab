@@ -1,0 +1,129 @@
+[READ] quality.csv: 27,906 rows
+[READ] per_output_field.csv: 30,714 rows
+[READ] adjacent.csv: 21,255 rows
+[AUDIT] logical=27,906, eval=19,926, adjacent=21,255, test_adjacent=16,605; V4 strict + counts matched
+[PLAN] CPU only | bootstrap=6000 | source=/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED
+[OUTPUT] /home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC
+[WORKING] /home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC.working-20261222_083445_178703
+[CSV] RQ1_quality_empty_stratified.csv: 5,328
+[CSV] RQ1_parser_deltas.csv: 1,176
+[CSV] RQ1_primary_evaluation.csv: 1,800
+[CSV] RQ1_FiNER_139_detailed.csv: 216
+[CSV] RQ1_paired_prompt_effects_by_gold_support.csv: 1,710
+[RQ2/RQ3] CUAD / gemma_3_12b_it
+[RQ2/RQ3] CUAD / mistral_7b_instruct_v03
+[RQ2/RQ3] CUAD / qwen3_8b
+[RQ2/RQ3] CrossNER-ai / gemma_3_12b_it
+[RQ2/RQ3] CrossNER-ai / mistral_7b_instruct_v03
+[RQ2/RQ3] CrossNER-ai / qwen3_8b
+[RQ2/RQ3] CrossNER-literature / gemma_3_12b_it
+[RQ2/RQ3] CrossNER-literature / mistral_7b_instruct_v03
+[RQ2/RQ3] CrossNER-literature / qwen3_8b
+[RQ2/RQ3] CrossNER-music / gemma_3_12b_it
+[RQ2/RQ3] CrossNER-music / mistral_7b_instruct_v03
+[RQ2/RQ3] CrossNER-music / qwen3_8b
+[RQ2/RQ3] CrossNER-politics / gemma_3_12b_it
+[RQ2/RQ3] CrossNER-politics / mistral_7b_instruct_v03
+[RQ2/RQ3] CrossNER-politics / qwen3_8b
+[RQ2/RQ3] CrossNER-science / gemma_3_12b_it
+[RQ2/RQ3] CrossNER-science / mistral_7b_instruct_v03
+[RQ2/RQ3] CrossNER-science / qwen3_8b
+[RQ2/RQ3] DocRED / gemma_3_12b_it
+[RQ2/RQ3] DocRED / mistral_7b_instruct_v03
+[RQ2/RQ3] DocRED / qwen3_8b
+[RQ2/RQ3] EBM-NLP / gemma_3_12b_it
+[RQ2/RQ3] EBM-NLP / mistral_7b_instruct_v03
+[RQ2/RQ3] EBM-NLP / qwen3_8b
+[RQ2/RQ3] FiNER-139 / gemma_3_12b_it
+[RQ2/RQ3] FiNER-139 / mistral_7b_instruct_v03
+[RQ2/RQ3] FiNER-139 / qwen3_8b
+[RQ2/RQ3] SciER / gemma_3_12b_it
+[RQ2/RQ3] SciER / mistral_7b_instruct_v03
+[RQ2/RQ3] SciER / qwen3_8b
+[RQ2/RQ3] SciERC / gemma_3_12b_it
+[RQ2/RQ3] SciERC / mistral_7b_instruct_v03
+[RQ2/RQ3] SciERC / qwen3_8b
+[CSV] RQ2_correlations_by_transition_and_support.csv: 14,256
+[CSV] RQ3_detectors_by_transition_and_support.csv: 19,008
+[CSV] RQ3_paired_cluster_bootstrap_Holm.csv: 14,256
+[CSV] RQ3_fusion_calibration.csv: 33
+[CSV] RQ3_fusion_scores.csv: 16,605
+[CSV] RQ3_group_macro_all.csv: 24
+[CSV] RQ3_group_macro_without_SciER.csv: 24
+[RQ4] CUAD / gemma_3_12b_it
+[RQ4] CUAD / mistral_7b_instruct_v03
+[RQ4] CUAD / qwen3_8b
+[RQ4] CrossNER-ai / gemma_3_12b_it
+[RQ4] CrossNER-ai / mistral_7b_instruct_v03
+[RQ4] CrossNER-ai / qwen3_8b
+[RQ4] CrossNER-literature / gemma_3_12b_it
+[RQ4] CrossNER-literature / mistral_7b_instruct_v03
+[RQ4] CrossNER-literature / qwen3_8b
+[RQ4] CrossNER-music / gemma_3_12b_it
+[RQ4] CrossNER-music / mistral_7b_instruct_v03
+[RQ4] CrossNER-music / qwen3_8b
+[RQ4] CrossNER-politics / gemma_3_12b_it
+[RQ4] CrossNER-politics / mistral_7b_instruct_v03
+[RQ4] CrossNER-politics / qwen3_8b
+[RQ4] CrossNER-science / gemma_3_12b_it
+[RQ4] CrossNER-science / mistral_7b_instruct_v03
+[RQ4] CrossNER-science / qwen3_8b
+[RQ4] DocRED / gemma_3_12b_it
+[RQ4] DocRED / mistral_7b_instruct_v03
+[RQ4] DocRED / qwen3_8b
+[RQ4] EBM-NLP / gemma_3_12b_it
+[RQ4] EBM-NLP / mistral_7b_instruct_v03
+[RQ4] EBM-NLP / qwen3_8b
+[RQ4] FiNER-139 / gemma_3_12b_it
+[RQ4] FiNER-139 / mistral_7b_instruct_v03
+[RQ4] FiNER-139 / qwen3_8b
+[RQ4] SciER / gemma_3_12b_it
+[RQ4] SciER / mistral_7b_instruct_v03
+[RQ4] SciER / qwen3_8b
+[RQ4] SciERC / gemma_3_12b_it
+[RQ4] SciERC / mistral_7b_instruct_v03
+[RQ4] SciERC / qwen3_8b
+[CSV] RQ4_review_policies.csv: 47,442
+[CSV] RQ4_fusion_calibration.csv: 99
+[CSV] RQ4_review_by_transition.csv: 35,340
+[CSV] RQ4_family_macro.csv: 4,332
+[CSV] RQ4_heldout_20pct_by_setting_model.csv: 1,650
+[CSV] RQ4_schema_gate_unbudgeted.csv: 66
+[CSV] RQ4_incremental_vs_schema.csv: 14,196
+[CSV] RQ4_active_PSI_vs_active_Jaccard.csv: 3,762
+[FIG] 01_quality_strict_all_macro_f1
+[FIG] 02_quality_strict_gold_nonempty_macro_f1
+[FIG] 03_quality_strict_all_micro_f1
+[FIG] 04_quality_v4_all_micro_f1
+[FIG] 05_quality_v4_gold_nonempty_macro_f1
+[FIG] 06_finer_empty_gold_diagnostic
+[FIG] 07_v4_adapter_delta
+[FIG] 08_truncated_prefix_delta
+[FIG] 09_schema_validity
+[FIG] 10_adjacent_quality_change
+[FIG] 11_ablation_contrasts
+[FIG] 12_magnitude_correlations
+[FIG] 13_drop_auroc
+[FIG] 14_drop_ap
+[FIG] 15_change_auroc
+[FIG] 16_change_ap
+[FIG] 17_paired_active_vs_active_drop
+[FIG] 18_paired_active_vs_active_change
+[FIG] 19_heldout_review_all
+[FIG] 20_heldout_review_valid_only
+[FIG] 21_local_review_valid_only
+[FIG] 22_rank_budget_review_all
+[FIG] 23_review_budget_transfer
+[FIG] 24_review_schema_component
+[FIG] 25_review_semantic_component
+[FIG] 26_encoder_agreement_transition
+[FIG] 27_encoder_agreement_document
+[FIG] 28_encoder_agreement_field_rank_ever_active
+[TEXT] /home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC.working-20261222_083445_178703/STATS/FINAL_POSTHOC_RESULTS.txt
+
+[DONE] /home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC 
+[STATS] /home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS 
+[FIGURES] /home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/FIGURES 
+[REPORT] /home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/FINAL_POSTHOC/STATS/FINAL_POSTHOC_RESULTS.txt 
+[NEW LLM GENERATIONS] 0
+[NEW POSIX SCORES] 0

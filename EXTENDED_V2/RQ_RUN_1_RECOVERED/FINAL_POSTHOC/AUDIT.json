@@ -1,0 +1,62 @@
+{
+  "status": "complete",
+  "source_run": "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED",
+  "source_sha256": {
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/STATS/quality.csv": "bfb965a4ed2844210bca5e564d615cf3770f289d47199bb3f57adb86cabdf202",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/PARSER_V4/LATEST/per_output_field.csv": "b1bea638207c9dbee784263e4379d5a0fb86ed758f040c1bd949832a21c8a881",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/STATS/adjacent.csv": "99ef677125c1e4a7dc7a4faefcc4163bb8a2d2edbc288545fb998236c08fe358",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/PARSER_V4/LATEST/audit.json": "a0747f105cf992c8ff40129cfee8ee551724ea003913b6b31f6eaa79a531e9fb",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/STATS/RQ1_effects.csv": "106a4897d38447148eea0dd5399facf650a08a0a3fa513f125e39817ee553e10",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/STATS/RQ1_ablation_quality.csv": "3036e1f89bb4d2684e26ff96efe16db5aae0bad6c42bbc5a63a7162255959f8a",
+    "/home/tahiti/PromptStressLab/EXTENDED_V2/RQ_RUN_1_RECOVERED/STATS/RQ2_encoder_agreement.csv": "8dabd282adf37955c73c9d08ca95d3d427984a4f9e8686c28ff1fa2c8f5fade2"
+  },
+  "script_sha256": "185eb4638789c57d013f3def0775bf2ac207bbdfbf089e09abf6edbbdeb0f522",
+  "bootstrap": 6000,
+  "transition_bootstrap": true,
+  "primary_utility": "strict schema-gated quality",
+  "parser_v4": "content-only diagnostic",
+  "prefix": "incomplete prefix diagnostic only",
+  "event": "drop: delta <= -0.10; change: abs(delta) >= 0.10",
+  "detector_support": "matched finite scores on jointly schema-valid endpoints, optional nonempty gold/prediction support",
+  "comparison_p": "two-sided centered cluster bootstrap approximation; Holm across settings/models/comparisons within event, measure, support, transition and cutoff, separate primary active vs active token comparison and secondary comparisons; >=5 clusters and >=3 clusters per class; exploratory after December results",
+  "review_modes": [
+    "heldout_family",
+    "local_cal",
+    "rank_budget"
+  ],
+  "policy_confidence": "conditional on fitted score and threshold, clusters resampled in test only",
+  "new_generations": 0,
+  "new_likelihoods": 0,
+  "gpu": false,
+  "source_audit": {
+    "version": "parser-v4-content-sensitivity",
+    "counts_at_start": {
+      "jobs": 29076,
+      "pred": 29076,
+      "recovery_pred": 29076,
+      "ll": 140196
+    },
+    "logical_outputs": 27906,
+    "field_rows": 30714,
+    "baseline_check": {
+      "status": "exact_baseline_reproduced",
+      "comparisons": 209550,
+      "logical_outputs": 27906,
+      "saved_v3_sha256": "59b8df79b90f5f1eedf3616df3d6c0d8eb754bfc50341bb2ddd857d65408d1ef"
+    },
+    "strict_schema_policy": "unchanged V3",
+    "content_policy": "complete task-shaped root arrays, single surplus brace, exact labelled prompt-schema echo; no label/offset invention",
+    "prefix_policy": "separate diagnostic only, complete emitted values while stop=limit; no synthetic closure",
+    "new_generations": 0,
+    "new_likelihoods": 0,
+    "database_open_mode": "read-only",
+    "schema_sha256": "5d9f91c5f70210a7e916b8dd4ede1d0b9cc6c13ba5f356bed08ff95ed4277521",
+    "script_sha256": "9b8cc7e9d2e81807e836220d0721f9ac0524efd5b619903974a8dbbefba518e4"
+  },
+  "logical_outputs": 27906,
+  "pair_rows": 21255,
+  "figures": 28,
+  "statistics": 20,
+  "elapsed_minutes": 5.62782072906848,
+  "fixture": false
+}

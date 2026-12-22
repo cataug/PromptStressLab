@@ -1,0 +1,608 @@
+setting,model,condition,failure,n
+CUAD,gemma_3_12b_it,A3,json_or_object,1
+CUAD,gemma_3_12b_it,P1,json_or_object,1
+CUAD,gemma_3_12b_it,P2,json_or_object,2
+CUAD,gemma_3_12b_it,P3,json_or_object,4
+CUAD,gemma_3_12b_it,P4,json_or_object,2
+CUAD,gemma_3_12b_it,P5,json_or_object,2
+CUAD,gemma_3_12b_it,P6,json_or_object,4
+CUAD,mistral_7b_instruct_v03,A2,json_or_object,6
+CUAD,mistral_7b_instruct_v03,A3,json_or_object,4
+CUAD,mistral_7b_instruct_v03,A4,json_or_object,4
+CUAD,mistral_7b_instruct_v03,A5,json_or_object,4
+CUAD,mistral_7b_instruct_v03,A6,json_or_object,4
+CUAD,mistral_7b_instruct_v03,P1,json_or_object,31
+CUAD,mistral_7b_instruct_v03,P1,schema answers,1
+CUAD,mistral_7b_instruct_v03,P2,json_or_object,8
+CUAD,mistral_7b_instruct_v03,P2,schema answers,1
+CUAD,mistral_7b_instruct_v03,P3,json_or_object,17
+CUAD,mistral_7b_instruct_v03,P3,schema answers,2
+CUAD,mistral_7b_instruct_v03,P4,json_or_object,130
+CUAD,mistral_7b_instruct_v03,P5,json_or_object,23
+CUAD,mistral_7b_instruct_v03,P6,json_or_object,26
+CUAD,mistral_7b_instruct_v03,P6,schema answers,1
+CUAD,qwen3_8b,A2,json_or_object,3
+CUAD,qwen3_8b,A3,json_or_object,3
+CUAD,qwen3_8b,A4,json_or_object,3
+CUAD,qwen3_8b,A5,json_or_object,4
+CUAD,qwen3_8b,A5,schema answers,2
+CUAD,qwen3_8b,A6,json_or_object,1
+CUAD,qwen3_8b,P1,json_or_object,5
+CUAD,qwen3_8b,P2,json_or_object,33
+CUAD,qwen3_8b,P2,schema answers,1
+CUAD,qwen3_8b,P3,json_or_object,39
+CUAD,qwen3_8b,P3,json_or_object | schema answers,2
+CUAD,qwen3_8b,P3,schema answers,4
+CUAD,qwen3_8b,P4,json_or_object,24
+CUAD,qwen3_8b,P5,json_or_object,19
+CUAD,qwen3_8b,P6,json_or_object,14
+CrossNER-ai,gemma_3_12b_it,A2,schema token span,7
+CrossNER-ai,gemma_3_12b_it,A3,schema token span,11
+CrossNER-ai,gemma_3_12b_it,A4,schema token span,9
+CrossNER-ai,gemma_3_12b_it,A5,schema token span,10
+CrossNER-ai,gemma_3_12b_it,A6,schema token span,4
+CrossNER-ai,gemma_3_12b_it,P1,json_or_object,58
+CrossNER-ai,gemma_3_12b_it,P1,schema entity type,1
+CrossNER-ai,gemma_3_12b_it,P1,schema token span,13
+CrossNER-ai,gemma_3_12b_it,P2,json_or_object,1
+CrossNER-ai,gemma_3_12b_it,P2,schema entity type,5
+CrossNER-ai,gemma_3_12b_it,P2,schema token span,46
+CrossNER-ai,gemma_3_12b_it,P3,schema entity type,6
+CrossNER-ai,gemma_3_12b_it,P3,schema keys or array,1
+CrossNER-ai,gemma_3_12b_it,P3,schema token span,44
+CrossNER-ai,gemma_3_12b_it,P4,schema entity type,1
+CrossNER-ai,gemma_3_12b_it,P4,schema token span,29
+CrossNER-ai,gemma_3_12b_it,P5,schema entity type,1
+CrossNER-ai,gemma_3_12b_it,P5,schema token span,27
+CrossNER-ai,gemma_3_12b_it,P6,schema token span,19
+CrossNER-ai,mistral_7b_instruct_v03,A2,json_or_object,2
+CrossNER-ai,mistral_7b_instruct_v03,A2,schema entity type,5
+CrossNER-ai,mistral_7b_instruct_v03,A2,schema token span,1
+CrossNER-ai,mistral_7b_instruct_v03,A3,schema entity type,2
+CrossNER-ai,mistral_7b_instruct_v03,A3,schema token span,3
+CrossNER-ai,mistral_7b_instruct_v03,A4,schema entity type,2
+CrossNER-ai,mistral_7b_instruct_v03,A4,schema token span,3
+CrossNER-ai,mistral_7b_instruct_v03,A5,schema entity type,3
+CrossNER-ai,mistral_7b_instruct_v03,A5,schema token span,7
+CrossNER-ai,mistral_7b_instruct_v03,A6,json_or_object,3
+CrossNER-ai,mistral_7b_instruct_v03,A6,schema entity type,2
+CrossNER-ai,mistral_7b_instruct_v03,A6,schema token span,1
+CrossNER-ai,mistral_7b_instruct_v03,P1,json_or_object,13
+CrossNER-ai,mistral_7b_instruct_v03,P1,schema entity type,25
+CrossNER-ai,mistral_7b_instruct_v03,P1,schema token span,15
+CrossNER-ai,mistral_7b_instruct_v03,P2,schema entity type,19
+CrossNER-ai,mistral_7b_instruct_v03,P2,schema token span,13
+CrossNER-ai,mistral_7b_instruct_v03,P3,schema entity type,19
+CrossNER-ai,mistral_7b_instruct_v03,P3,schema token span,20
+CrossNER-ai,mistral_7b_instruct_v03,P4,json_or_object,14
+CrossNER-ai,mistral_7b_instruct_v03,P4,schema entity type,14
+CrossNER-ai,mistral_7b_instruct_v03,P4,schema token span,17
+CrossNER-ai,mistral_7b_instruct_v03,P5,json_or_object,6
+CrossNER-ai,mistral_7b_instruct_v03,P5,schema entity type,22
+CrossNER-ai,mistral_7b_instruct_v03,P5,schema token span,3
+CrossNER-ai,mistral_7b_instruct_v03,P6,json_or_object,10
+CrossNER-ai,mistral_7b_instruct_v03,P6,schema entity type,13
+CrossNER-ai,mistral_7b_instruct_v03,P6,schema token span,3
+CrossNER-ai,qwen3_8b,A2,schema entity type,1
+CrossNER-ai,qwen3_8b,A2,schema token span,2
+CrossNER-ai,qwen3_8b,A3,schema entity type,1
+CrossNER-ai,qwen3_8b,A3,schema token span,1
+CrossNER-ai,qwen3_8b,A4,schema entity type,1
+CrossNER-ai,qwen3_8b,A6,schema entity type,1
+CrossNER-ai,qwen3_8b,A6,schema token span,2
+CrossNER-ai,qwen3_8b,P1,json_or_object,1
+CrossNER-ai,qwen3_8b,P1,schema entity type,3
+CrossNER-ai,qwen3_8b,P1,schema token span,2
+CrossNER-ai,qwen3_8b,P2,json_or_object,1
+CrossNER-ai,qwen3_8b,P2,schema entity type,1
+CrossNER-ai,qwen3_8b,P2,schema token span,2
+CrossNER-ai,qwen3_8b,P3,schema entity type,1
+CrossNER-ai,qwen3_8b,P4,schema entity type,1
+CrossNER-ai,qwen3_8b,P4,schema token span,2
+CrossNER-ai,qwen3_8b,P5,json_or_object,1
+CrossNER-ai,qwen3_8b,P5,schema token span,3
+CrossNER-ai,qwen3_8b,P6,schema entity type,2
+CrossNER-ai,qwen3_8b,P6,schema token span,3
+CrossNER-literature,gemma_3_12b_it,A2,schema entity type,1
+CrossNER-literature,gemma_3_12b_it,A2,schema token span,3
+CrossNER-literature,gemma_3_12b_it,A3,schema token span,7
+CrossNER-literature,gemma_3_12b_it,A4,schema entity type,2
+CrossNER-literature,gemma_3_12b_it,A4,schema token span,5
+CrossNER-literature,gemma_3_12b_it,A5,schema token span,5
+CrossNER-literature,gemma_3_12b_it,A6,schema token span,4
+CrossNER-literature,gemma_3_12b_it,P1,json_or_object,89
+CrossNER-literature,gemma_3_12b_it,P1,schema entity type,2
+CrossNER-literature,gemma_3_12b_it,P1,schema token span,14
+CrossNER-literature,gemma_3_12b_it,P2,json_or_object,1
+CrossNER-literature,gemma_3_12b_it,P2,schema entity type,4
+CrossNER-literature,gemma_3_12b_it,P2,schema token span,58
+CrossNER-literature,gemma_3_12b_it,P3,json_or_object,3
+CrossNER-literature,gemma_3_12b_it,P3,schema entity type,2
+CrossNER-literature,gemma_3_12b_it,P3,schema token span,44
+CrossNER-literature,gemma_3_12b_it,P4,schema entity type,6
+CrossNER-literature,gemma_3_12b_it,P4,schema token span,30
+CrossNER-literature,gemma_3_12b_it,P5,schema entity type,1
+CrossNER-literature,gemma_3_12b_it,P5,schema token span,24
+CrossNER-literature,gemma_3_12b_it,P6,schema entity type,1
+CrossNER-literature,gemma_3_12b_it,P6,schema token span,12
+CrossNER-literature,mistral_7b_instruct_v03,A2,json_or_object,8
+CrossNER-literature,mistral_7b_instruct_v03,A2,schema entity type,5
+CrossNER-literature,mistral_7b_instruct_v03,A2,schema token span,1
+CrossNER-literature,mistral_7b_instruct_v03,A3,schema entity type,7
+CrossNER-literature,mistral_7b_instruct_v03,A3,schema token span,3
+CrossNER-literature,mistral_7b_instruct_v03,A4,schema entity type,7
+CrossNER-literature,mistral_7b_instruct_v03,A5,schema entity type,6
+CrossNER-literature,mistral_7b_instruct_v03,A5,schema token span,1
+CrossNER-literature,mistral_7b_instruct_v03,A6,json_or_object,10
+CrossNER-literature,mistral_7b_instruct_v03,A6,schema token span,1
+CrossNER-literature,mistral_7b_instruct_v03,P1,json_or_object,11
+CrossNER-literature,mistral_7b_instruct_v03,P1,schema entity type,18
+CrossNER-literature,mistral_7b_instruct_v03,P1,schema token span,8
+CrossNER-literature,mistral_7b_instruct_v03,P2,schema entity type,31
+CrossNER-literature,mistral_7b_instruct_v03,P2,schema token span,5
+CrossNER-literature,mistral_7b_instruct_v03,P3,schema entity type,32
+CrossNER-literature,mistral_7b_instruct_v03,P3,schema token span,12
+CrossNER-literature,mistral_7b_instruct_v03,P4,json_or_object,3
+CrossNER-literature,mistral_7b_instruct_v03,P4,schema entity type,25
+CrossNER-literature,mistral_7b_instruct_v03,P4,schema token span,13
+CrossNER-literature,mistral_7b_instruct_v03,P5,json_or_object,6
+CrossNER-literature,mistral_7b_instruct_v03,P5,schema entity type,19
+CrossNER-literature,mistral_7b_instruct_v03,P5,schema token span,6
+CrossNER-literature,mistral_7b_instruct_v03,P6,json_or_object,28
+CrossNER-literature,mistral_7b_instruct_v03,P6,schema entity type,25
+CrossNER-literature,mistral_7b_instruct_v03,P6,schema token span,5
+CrossNER-literature,qwen3_8b,A2,schema token span,3
+CrossNER-literature,qwen3_8b,A3,schema entity type,1
+CrossNER-literature,qwen3_8b,A3,schema token span,1
+CrossNER-literature,qwen3_8b,A5,json_or_object,1
+CrossNER-literature,qwen3_8b,A5,schema entity type,1
+CrossNER-literature,qwen3_8b,A6,schema token span,2
+CrossNER-literature,qwen3_8b,P1,json_or_object,15
+CrossNER-literature,qwen3_8b,P1,schema entity type,7
+CrossNER-literature,qwen3_8b,P1,schema token span,7
+CrossNER-literature,qwen3_8b,P2,schema entity type,2
+CrossNER-literature,qwen3_8b,P2,schema token span,3
+CrossNER-literature,qwen3_8b,P3,json_or_object,1
+CrossNER-literature,qwen3_8b,P3,schema entity type,2
+CrossNER-literature,qwen3_8b,P3,schema token span,7
+CrossNER-literature,qwen3_8b,P4,json_or_object,2
+CrossNER-literature,qwen3_8b,P4,schema entity type,5
+CrossNER-literature,qwen3_8b,P4,schema token span,7
+CrossNER-literature,qwen3_8b,P5,schema token span,9
+CrossNER-literature,qwen3_8b,P6,schema entity type,1
+CrossNER-literature,qwen3_8b,P6,schema token span,8
+CrossNER-music,gemma_3_12b_it,A2,schema token span,6
+CrossNER-music,gemma_3_12b_it,A3,schema token span,8
+CrossNER-music,gemma_3_12b_it,A4,schema token span,7
+CrossNER-music,gemma_3_12b_it,A5,schema token span,12
+CrossNER-music,gemma_3_12b_it,A6,schema token span,6
+CrossNER-music,gemma_3_12b_it,P1,json_or_object,119
+CrossNER-music,gemma_3_12b_it,P1,schema token span,3
+CrossNER-music,gemma_3_12b_it,P2,schema entity type,2
+CrossNER-music,gemma_3_12b_it,P2,schema token span,46
+CrossNER-music,gemma_3_12b_it,P3,schema entity type,5
+CrossNER-music,gemma_3_12b_it,P3,schema token span,48
+CrossNER-music,gemma_3_12b_it,P4,json_or_object,1
+CrossNER-music,gemma_3_12b_it,P4,schema entity type,3
+CrossNER-music,gemma_3_12b_it,P4,schema token span,49
+CrossNER-music,gemma_3_12b_it,P5,schema entity type,1
+CrossNER-music,gemma_3_12b_it,P5,schema token span,33
+CrossNER-music,gemma_3_12b_it,P6,schema entity type,1
+CrossNER-music,gemma_3_12b_it,P6,schema token span,24
+CrossNER-music,mistral_7b_instruct_v03,A2,json_or_object,8
+CrossNER-music,mistral_7b_instruct_v03,A2,schema token span,1
+CrossNER-music,mistral_7b_instruct_v03,A3,schema entity type,1
+CrossNER-music,mistral_7b_instruct_v03,A3,schema token span,4
+CrossNER-music,mistral_7b_instruct_v03,A4,schema entity type,1
+CrossNER-music,mistral_7b_instruct_v03,A4,schema token span,1
+CrossNER-music,mistral_7b_instruct_v03,A5,schema entity type,3
+CrossNER-music,mistral_7b_instruct_v03,A5,schema token span,3
+CrossNER-music,mistral_7b_instruct_v03,A6,json_or_object,18
+CrossNER-music,mistral_7b_instruct_v03,P1,json_or_object,12
+CrossNER-music,mistral_7b_instruct_v03,P1,schema entity type,14
+CrossNER-music,mistral_7b_instruct_v03,P1,schema token span,17
+CrossNER-music,mistral_7b_instruct_v03,P2,json_or_object,1
+CrossNER-music,mistral_7b_instruct_v03,P2,schema entity type,14
+CrossNER-music,mistral_7b_instruct_v03,P2,schema token span,21
+CrossNER-music,mistral_7b_instruct_v03,P3,schema entity type,15
+CrossNER-music,mistral_7b_instruct_v03,P3,schema token span,16
+CrossNER-music,mistral_7b_instruct_v03,P4,json_or_object,2
+CrossNER-music,mistral_7b_instruct_v03,P4,schema entity type,19
+CrossNER-music,mistral_7b_instruct_v03,P4,schema token span,30
+CrossNER-music,mistral_7b_instruct_v03,P5,json_or_object,22
+CrossNER-music,mistral_7b_instruct_v03,P5,schema entity type,6
+CrossNER-music,mistral_7b_instruct_v03,P5,schema token span,6
+CrossNER-music,mistral_7b_instruct_v03,P6,json_or_object,44
+CrossNER-music,mistral_7b_instruct_v03,P6,schema entity type,8
+CrossNER-music,mistral_7b_instruct_v03,P6,schema token span,10
+CrossNER-music,qwen3_8b,A2,schema entity type,1
+CrossNER-music,qwen3_8b,A2,schema token span,8
+CrossNER-music,qwen3_8b,A3,json_or_object,1
+CrossNER-music,qwen3_8b,A3,schema token span,1
+CrossNER-music,qwen3_8b,A4,schema entity type,1
+CrossNER-music,qwen3_8b,A6,schema token span,5
+CrossNER-music,qwen3_8b,P1,json_or_object,8
+CrossNER-music,qwen3_8b,P1,schema entity type,4
+CrossNER-music,qwen3_8b,P1,schema token span,8
+CrossNER-music,qwen3_8b,P2,json_or_object,3
+CrossNER-music,qwen3_8b,P2,schema entity type,3
+CrossNER-music,qwen3_8b,P2,schema token span,9
+CrossNER-music,qwen3_8b,P3,json_or_object,1
+CrossNER-music,qwen3_8b,P3,schema entity type,3
+CrossNER-music,qwen3_8b,P3,schema token span,6
+CrossNER-music,qwen3_8b,P4,json_or_object,1
+CrossNER-music,qwen3_8b,P4,schema entity type,2
+CrossNER-music,qwen3_8b,P4,schema token span,44
+CrossNER-music,qwen3_8b,P5,schema entity type,1
+CrossNER-music,qwen3_8b,P5,schema token span,33
+CrossNER-music,qwen3_8b,P6,json_or_object,1
+CrossNER-music,qwen3_8b,P6,schema entity type,1
+CrossNER-music,qwen3_8b,P6,schema token span,29
+CrossNER-politics,gemma_3_12b_it,A2,schema token span,2
+CrossNER-politics,gemma_3_12b_it,A3,schema keys or array,1
+CrossNER-politics,gemma_3_12b_it,A3,schema token span,8
+CrossNER-politics,gemma_3_12b_it,A4,schema token span,7
+CrossNER-politics,gemma_3_12b_it,A5,schema token span,7
+CrossNER-politics,gemma_3_12b_it,A6,schema token span,3
+CrossNER-politics,gemma_3_12b_it,P1,json_or_object,70
+CrossNER-politics,gemma_3_12b_it,P1,schema token span,21
+CrossNER-politics,gemma_3_12b_it,P2,schema entity type,2
+CrossNER-politics,gemma_3_12b_it,P2,schema token span,57
+CrossNER-politics,gemma_3_12b_it,P3,json_or_object,1
+CrossNER-politics,gemma_3_12b_it,P3,schema token span,55
+CrossNER-politics,gemma_3_12b_it,P4,schema token span,58
+CrossNER-politics,gemma_3_12b_it,P5,schema token span,30
+CrossNER-politics,gemma_3_12b_it,P6,schema token span,22
+CrossNER-politics,mistral_7b_instruct_v03,A2,json_or_object,2
+CrossNER-politics,mistral_7b_instruct_v03,A2,schema entity type,3
+CrossNER-politics,mistral_7b_instruct_v03,A3,schema entity type,1
+CrossNER-politics,mistral_7b_instruct_v03,A3,schema token span,1
+CrossNER-politics,mistral_7b_instruct_v03,A4,schema token span,3
+CrossNER-politics,mistral_7b_instruct_v03,A5,schema token span,4
+CrossNER-politics,mistral_7b_instruct_v03,A6,json_or_object,14
+CrossNER-politics,mistral_7b_instruct_v03,P1,json_or_object,14
+CrossNER-politics,mistral_7b_instruct_v03,P1,schema entity type,24
+CrossNER-politics,mistral_7b_instruct_v03,P1,schema token span,19
+CrossNER-politics,mistral_7b_instruct_v03,P2,schema entity type,3
+CrossNER-politics,mistral_7b_instruct_v03,P2,schema token span,23
+CrossNER-politics,mistral_7b_instruct_v03,P3,schema entity type,3
+CrossNER-politics,mistral_7b_instruct_v03,P3,schema token span,23
+CrossNER-politics,mistral_7b_instruct_v03,P4,schema entity type,6
+CrossNER-politics,mistral_7b_instruct_v03,P4,schema token span,14
+CrossNER-politics,mistral_7b_instruct_v03,P5,json_or_object,3
+CrossNER-politics,mistral_7b_instruct_v03,P5,schema entity type,6
+CrossNER-politics,mistral_7b_instruct_v03,P5,schema token span,7
+CrossNER-politics,mistral_7b_instruct_v03,P6,json_or_object,7
+CrossNER-politics,mistral_7b_instruct_v03,P6,schema entity type,6
+CrossNER-politics,mistral_7b_instruct_v03,P6,schema token span,4
+CrossNER-politics,qwen3_8b,A2,schema token span,4
+CrossNER-politics,qwen3_8b,A3,schema token span,2
+CrossNER-politics,qwen3_8b,A4,schema token span,2
+CrossNER-politics,qwen3_8b,A5,json_or_object,1
+CrossNER-politics,qwen3_8b,A6,schema token span,6
+CrossNER-politics,qwen3_8b,P1,json_or_object,11
+CrossNER-politics,qwen3_8b,P1,schema entity type,1
+CrossNER-politics,qwen3_8b,P1,schema token span,4
+CrossNER-politics,qwen3_8b,P2,json_or_object,9
+CrossNER-politics,qwen3_8b,P2,schema entity type,2
+CrossNER-politics,qwen3_8b,P2,schema token span,5
+CrossNER-politics,qwen3_8b,P3,json_or_object,6
+CrossNER-politics,qwen3_8b,P3,schema entity type,2
+CrossNER-politics,qwen3_8b,P3,schema token span,5
+CrossNER-politics,qwen3_8b,P4,schema token span,19
+CrossNER-politics,qwen3_8b,P5,schema token span,34
+CrossNER-politics,qwen3_8b,P6,schema token span,20
+CrossNER-science,gemma_3_12b_it,A2,schema token span,2
+CrossNER-science,gemma_3_12b_it,A3,schema token span,8
+CrossNER-science,gemma_3_12b_it,A4,schema token span,11
+CrossNER-science,gemma_3_12b_it,A5,schema token span,7
+CrossNER-science,gemma_3_12b_it,A6,schema token span,2
+CrossNER-science,gemma_3_12b_it,P1,json_or_object,110
+CrossNER-science,gemma_3_12b_it,P1,schema token span,4
+CrossNER-science,gemma_3_12b_it,P2,schema entity type,5
+CrossNER-science,gemma_3_12b_it,P2,schema token span,50
+CrossNER-science,gemma_3_12b_it,P3,json_or_object,1
+CrossNER-science,gemma_3_12b_it,P3,schema entity type,4
+CrossNER-science,gemma_3_12b_it,P3,schema token span,50
+CrossNER-science,gemma_3_12b_it,P4,schema entity type,2
+CrossNER-science,gemma_3_12b_it,P4,schema token span,28
+CrossNER-science,gemma_3_12b_it,P5,schema entity type,1
+CrossNER-science,gemma_3_12b_it,P5,schema token span,15
+CrossNER-science,gemma_3_12b_it,P6,schema entity type,1
+CrossNER-science,gemma_3_12b_it,P6,schema token span,17
+CrossNER-science,mistral_7b_instruct_v03,A2,json_or_object,3
+CrossNER-science,mistral_7b_instruct_v03,A2,schema entity type,4
+CrossNER-science,mistral_7b_instruct_v03,A2,schema token span,1
+CrossNER-science,mistral_7b_instruct_v03,A3,schema entity type,2
+CrossNER-science,mistral_7b_instruct_v03,A3,schema token span,4
+CrossNER-science,mistral_7b_instruct_v03,A4,schema entity type,5
+CrossNER-science,mistral_7b_instruct_v03,A4,schema token span,1
+CrossNER-science,mistral_7b_instruct_v03,A5,schema entity type,6
+CrossNER-science,mistral_7b_instruct_v03,A5,schema token span,2
+CrossNER-science,mistral_7b_instruct_v03,A6,json_or_object,8
+CrossNER-science,mistral_7b_instruct_v03,A6,schema entity type,1
+CrossNER-science,mistral_7b_instruct_v03,A6,schema token span,1
+CrossNER-science,mistral_7b_instruct_v03,P1,json_or_object,11
+CrossNER-science,mistral_7b_instruct_v03,P1,schema entity type,37
+CrossNER-science,mistral_7b_instruct_v03,P1,schema token span,14
+CrossNER-science,mistral_7b_instruct_v03,P2,json_or_object,1
+CrossNER-science,mistral_7b_instruct_v03,P2,schema entity type,26
+CrossNER-science,mistral_7b_instruct_v03,P2,schema token span,10
+CrossNER-science,mistral_7b_instruct_v03,P3,json_or_object,1
+CrossNER-science,mistral_7b_instruct_v03,P3,schema entity type,36
+CrossNER-science,mistral_7b_instruct_v03,P3,schema token span,9
+CrossNER-science,mistral_7b_instruct_v03,P4,json_or_object,2
+CrossNER-science,mistral_7b_instruct_v03,P4,schema entity type,27
+CrossNER-science,mistral_7b_instruct_v03,P4,schema token span,13
+CrossNER-science,mistral_7b_instruct_v03,P5,schema entity type,22
+CrossNER-science,mistral_7b_instruct_v03,P5,schema token span,7
+CrossNER-science,mistral_7b_instruct_v03,P6,json_or_object,51
+CrossNER-science,mistral_7b_instruct_v03,P6,schema entity type,11
+CrossNER-science,mistral_7b_instruct_v03,P6,schema token span,2
+CrossNER-science,qwen3_8b,A5,json_or_object,2
+CrossNER-science,qwen3_8b,A5,schema entity type,1
+CrossNER-science,qwen3_8b,A5,schema token span,3
+CrossNER-science,qwen3_8b,P1,json_or_object,4
+CrossNER-science,qwen3_8b,P1,schema entity type,6
+CrossNER-science,qwen3_8b,P1,schema token span,11
+CrossNER-science,qwen3_8b,P2,json_or_object,6
+CrossNER-science,qwen3_8b,P2,schema entity type,12
+CrossNER-science,qwen3_8b,P2,schema token span,6
+CrossNER-science,qwen3_8b,P3,json_or_object,1
+CrossNER-science,qwen3_8b,P3,schema entity type,10
+CrossNER-science,qwen3_8b,P3,schema token span,7
+CrossNER-science,qwen3_8b,P4,json_or_object,1
+CrossNER-science,qwen3_8b,P4,schema entity type,5
+CrossNER-science,qwen3_8b,P4,schema token span,4
+CrossNER-science,qwen3_8b,P5,schema entity type,1
+CrossNER-science,qwen3_8b,P5,schema token span,3
+CrossNER-science,qwen3_8b,P6,schema entity type,1
+CrossNER-science,qwen3_8b,P6,schema token span,5
+DocRED,gemma_3_12b_it,A2,json_or_object,1
+DocRED,gemma_3_12b_it,A2,schema relation endpoint,1
+DocRED,gemma_3_12b_it,A2,schema relation type,1
+DocRED,gemma_3_12b_it,A3,json_or_object,19
+DocRED,gemma_3_12b_it,A4,json_or_object,2
+DocRED,gemma_3_12b_it,A4,schema relation type,1
+DocRED,gemma_3_12b_it,A5,json_or_object,3
+DocRED,gemma_3_12b_it,A5,schema relation type,17
+DocRED,gemma_3_12b_it,A6,json_or_object,2
+DocRED,gemma_3_12b_it,P1,json_or_object,130
+DocRED,gemma_3_12b_it,P2,json_or_object,9
+DocRED,gemma_3_12b_it,P2,schema relation type,3
+DocRED,gemma_3_12b_it,P3,json_or_object,8
+DocRED,gemma_3_12b_it,P3,schema relation type,1
+DocRED,gemma_3_12b_it,P4,json_or_object,7
+DocRED,gemma_3_12b_it,P4,schema relation type,3
+DocRED,gemma_3_12b_it,P5,json_or_object,6
+DocRED,gemma_3_12b_it,P5,schema relation endpoint,1
+DocRED,gemma_3_12b_it,P5,schema relation type,1
+DocRED,gemma_3_12b_it,P6,json_or_object,9
+DocRED,mistral_7b_instruct_v03,A3,json_or_object,3
+DocRED,mistral_7b_instruct_v03,A3,schema relation endpoint,1
+DocRED,mistral_7b_instruct_v03,A3,schema relation type,5
+DocRED,mistral_7b_instruct_v03,A4,json_or_object,2
+DocRED,mistral_7b_instruct_v03,A4,schema relation type,1
+DocRED,mistral_7b_instruct_v03,A5,json_or_object,6
+DocRED,mistral_7b_instruct_v03,A5,schema relation endpoint,4
+DocRED,mistral_7b_instruct_v03,A5,schema relation type,2
+DocRED,mistral_7b_instruct_v03,A6,json_or_object,5
+DocRED,mistral_7b_instruct_v03,A6,schema relation type,2
+DocRED,mistral_7b_instruct_v03,P1,json_or_object,79
+DocRED,mistral_7b_instruct_v03,P1,schema relation endpoint,6
+DocRED,mistral_7b_instruct_v03,P1,schema relation type,3
+DocRED,mistral_7b_instruct_v03,P2,json_or_object,10
+DocRED,mistral_7b_instruct_v03,P2,schema relation endpoint,2
+DocRED,mistral_7b_instruct_v03,P2,schema relation type,1
+DocRED,mistral_7b_instruct_v03,P3,json_or_object,15
+DocRED,mistral_7b_instruct_v03,P3,schema relation endpoint,3
+DocRED,mistral_7b_instruct_v03,P3,schema relation type,5
+DocRED,mistral_7b_instruct_v03,P4,json_or_object,3
+DocRED,mistral_7b_instruct_v03,P4,schema relation endpoint,4
+DocRED,mistral_7b_instruct_v03,P4,schema relation type,3
+DocRED,mistral_7b_instruct_v03,P5,json_or_object,1
+DocRED,mistral_7b_instruct_v03,P5,schema relation endpoint,2
+DocRED,mistral_7b_instruct_v03,P5,schema relation type,11
+DocRED,mistral_7b_instruct_v03,P6,json_or_object,24
+DocRED,mistral_7b_instruct_v03,P6,schema relation endpoint,4
+DocRED,mistral_7b_instruct_v03,P6,schema relation type,8
+DocRED,qwen3_8b,A2,json_or_object,2
+DocRED,qwen3_8b,A3,json_or_object,8
+DocRED,qwen3_8b,A3,schema relation endpoint,1
+DocRED,qwen3_8b,A4,json_or_object,8
+DocRED,qwen3_8b,A5,json_or_object,4
+DocRED,qwen3_8b,A6,json_or_object,1
+DocRED,qwen3_8b,A6,schema relation type,1
+DocRED,qwen3_8b,P1,json_or_object,59
+DocRED,qwen3_8b,P2,json_or_object,69
+DocRED,qwen3_8b,P3,json_or_object,53
+DocRED,qwen3_8b,P4,json_or_object,12
+DocRED,qwen3_8b,P5,json_or_object,14
+DocRED,qwen3_8b,P5,schema relation type,6
+DocRED,qwen3_8b,P6,json_or_object,12
+DocRED,qwen3_8b,P6,schema relation type,2
+EBM-NLP,gemma_3_12b_it,P1,json_or_object,5
+EBM-NLP,gemma_3_12b_it,P2,json_or_object,5
+EBM-NLP,gemma_3_12b_it,P3,json_or_object,1
+EBM-NLP,gemma_3_12b_it,P6,json_or_object,1
+EBM-NLP,mistral_7b_instruct_v03,P1,json_or_object,2
+EBM-NLP,mistral_7b_instruct_v03,P1,schema entity type,1
+EBM-NLP,mistral_7b_instruct_v03,P3,json_or_object,1
+EBM-NLP,mistral_7b_instruct_v03,P4,json_or_object,2
+EBM-NLP,mistral_7b_instruct_v03,P4,schema relation type,23
+EBM-NLP,mistral_7b_instruct_v03,P5,json_or_object,3
+EBM-NLP,mistral_7b_instruct_v03,P5,schema relation type,10
+EBM-NLP,mistral_7b_instruct_v03,P6,schema entity type,1
+EBM-NLP,mistral_7b_instruct_v03,P6,schema relation type,3
+EBM-NLP,qwen3_8b,P3,schema entity type,3
+EBM-NLP,qwen3_8b,P5,json_or_object,1
+FiNER-139,gemma_3_12b_it,A2,schema entity type,2
+FiNER-139,gemma_3_12b_it,A3,json_or_object,3
+FiNER-139,gemma_3_12b_it,A3,schema keys or array,15
+FiNER-139,gemma_3_12b_it,A5,json_or_object,20
+FiNER-139,gemma_3_12b_it,P1,json_or_object,130
+FiNER-139,gemma_3_12b_it,P2,json_or_object,3
+FiNER-139,gemma_3_12b_it,P2,schema entity type,2
+FiNER-139,gemma_3_12b_it,P2,schema token span,3
+FiNER-139,gemma_3_12b_it,P3,json_or_object,3
+FiNER-139,gemma_3_12b_it,P3,schema entity type,3
+FiNER-139,gemma_3_12b_it,P3,schema token span,4
+FiNER-139,gemma_3_12b_it,P4,schema entity type,2
+FiNER-139,gemma_3_12b_it,P4,schema token span,3
+FiNER-139,gemma_3_12b_it,P5,schema entity type,2
+FiNER-139,gemma_3_12b_it,P5,schema keys or array,5
+FiNER-139,gemma_3_12b_it,P6,schema entity type,3
+FiNER-139,gemma_3_12b_it,P6,schema keys or array,1
+FiNER-139,mistral_7b_instruct_v03,A2,json_or_object,4
+FiNER-139,mistral_7b_instruct_v03,A2,schema entity type,7
+FiNER-139,mistral_7b_instruct_v03,A2,schema token span,3
+FiNER-139,mistral_7b_instruct_v03,A3,json_or_object,13
+FiNER-139,mistral_7b_instruct_v03,A3,schema entity type,3
+FiNER-139,mistral_7b_instruct_v03,A3,schema keys or array,4
+FiNER-139,mistral_7b_instruct_v03,A4,json_or_object,4
+FiNER-139,mistral_7b_instruct_v03,A4,schema entity type,8
+FiNER-139,mistral_7b_instruct_v03,A4,schema token span,2
+FiNER-139,mistral_7b_instruct_v03,A5,json_or_object,2
+FiNER-139,mistral_7b_instruct_v03,A5,schema entity type,14
+FiNER-139,mistral_7b_instruct_v03,A6,json_or_object,20
+FiNER-139,mistral_7b_instruct_v03,P1,json_or_object,55
+FiNER-139,mistral_7b_instruct_v03,P1,schema entity type,40
+FiNER-139,mistral_7b_instruct_v03,P1,schema token span,7
+FiNER-139,mistral_7b_instruct_v03,P2,json_or_object,7
+FiNER-139,mistral_7b_instruct_v03,P2,schema entity type,57
+FiNER-139,mistral_7b_instruct_v03,P2,schema token span,6
+FiNER-139,mistral_7b_instruct_v03,P3,json_or_object,17
+FiNER-139,mistral_7b_instruct_v03,P3,schema entity type,63
+FiNER-139,mistral_7b_instruct_v03,P3,schema token span,10
+FiNER-139,mistral_7b_instruct_v03,P4,json_or_object,18
+FiNER-139,mistral_7b_instruct_v03,P4,schema entity type,58
+FiNER-139,mistral_7b_instruct_v03,P4,schema token span,7
+FiNER-139,mistral_7b_instruct_v03,P5,json_or_object,45
+FiNER-139,mistral_7b_instruct_v03,P5,schema entity type,29
+FiNER-139,mistral_7b_instruct_v03,P5,schema token span,7
+FiNER-139,mistral_7b_instruct_v03,P6,json_or_object,81
+FiNER-139,mistral_7b_instruct_v03,P6,schema entity type,16
+FiNER-139,mistral_7b_instruct_v03,P6,schema token span,1
+FiNER-139,qwen3_8b,P1,json_or_object,43
+FiNER-139,qwen3_8b,P1,schema entity type,6
+FiNER-139,qwen3_8b,P2,json_or_object,2
+FiNER-139,qwen3_8b,P3,json_or_object,20
+FiNER-139,qwen3_8b,P5,schema entity type,1
+FiNER-139,qwen3_8b,P6,schema entity type,1
+SciER,gemma_3_12b_it,P1,json_or_object,3
+SciER,gemma_3_12b_it,P1,schema entity type,2
+SciER,gemma_3_12b_it,P1,schema relation endpoint,19
+SciER,gemma_3_12b_it,P2,json_or_object,2
+SciER,gemma_3_12b_it,P2,schema entity type,4
+SciER,gemma_3_12b_it,P2,schema relation endpoint,16
+SciER,gemma_3_12b_it,P3,json_or_object,4
+SciER,gemma_3_12b_it,P3,schema entity type,10
+SciER,gemma_3_12b_it,P3,schema relation endpoint,8
+SciER,gemma_3_12b_it,P3,schema relation type,1
+SciER,gemma_3_12b_it,P4,json_or_object,4
+SciER,gemma_3_12b_it,P4,schema entity keys,1
+SciER,gemma_3_12b_it,P4,schema entity type,1
+SciER,gemma_3_12b_it,P4,schema relation endpoint,14
+SciER,gemma_3_12b_it,P5,json_or_object,4
+SciER,gemma_3_12b_it,P5,schema relation endpoint,14
+SciER,gemma_3_12b_it,P6,json_or_object,3
+SciER,gemma_3_12b_it,P6,schema relation endpoint,16
+SciER,mistral_7b_instruct_v03,P1,json_or_object,5
+SciER,mistral_7b_instruct_v03,P1,schema relation endpoint,15
+SciER,mistral_7b_instruct_v03,P1,schema relation type,4
+SciER,mistral_7b_instruct_v03,P2,json_or_object,4
+SciER,mistral_7b_instruct_v03,P2,schema relation endpoint,18
+SciER,mistral_7b_instruct_v03,P2,schema relation type,1
+SciER,mistral_7b_instruct_v03,P3,json_or_object,3
+SciER,mistral_7b_instruct_v03,P3,schema relation endpoint,16
+SciER,mistral_7b_instruct_v03,P3,schema relation type,3
+SciER,mistral_7b_instruct_v03,P4,json_or_object,7
+SciER,mistral_7b_instruct_v03,P4,schema relation endpoint,15
+SciER,mistral_7b_instruct_v03,P4,schema relation type,2
+SciER,mistral_7b_instruct_v03,P5,json_or_object,9
+SciER,mistral_7b_instruct_v03,P5,schema entity type,2
+SciER,mistral_7b_instruct_v03,P5,schema relation endpoint,11
+SciER,mistral_7b_instruct_v03,P5,schema relation type,1
+SciER,mistral_7b_instruct_v03,P6,json_or_object,4
+SciER,mistral_7b_instruct_v03,P6,schema entity type,2
+SciER,mistral_7b_instruct_v03,P6,schema relation endpoint,14
+SciER,qwen3_8b,P1,json_or_object,19
+SciER,qwen3_8b,P1,schema relation endpoint,5
+SciER,qwen3_8b,P2,json_or_object,13
+SciER,qwen3_8b,P2,schema relation endpoint,7
+SciER,qwen3_8b,P3,json_or_object,12
+SciER,qwen3_8b,P3,schema relation endpoint,11
+SciER,qwen3_8b,P4,json_or_object,21
+SciER,qwen3_8b,P4,schema relation endpoint,4
+SciER,qwen3_8b,P5,json_or_object,22
+SciER,qwen3_8b,P5,schema relation endpoint,2
+SciER,qwen3_8b,P5,schema relation type,1
+SciER,qwen3_8b,P6,json_or_object,22
+SciER,qwen3_8b,P6,schema relation endpoint,1
+SciER,qwen3_8b,P6,schema relation type,1
+SciERC,gemma_3_12b_it,P1,json_or_object,55
+SciERC,gemma_3_12b_it,P1,schema entity type,3
+SciERC,gemma_3_12b_it,P1,schema relation endpoint,28
+SciERC,gemma_3_12b_it,P1,schema relation type,4
+SciERC,gemma_3_12b_it,P2,json_or_object,43
+SciERC,gemma_3_12b_it,P2,schema entity type,3
+SciERC,gemma_3_12b_it,P2,schema relation endpoint,33
+SciERC,gemma_3_12b_it,P2,schema relation type,2
+SciERC,gemma_3_12b_it,P3,json_or_object,42
+SciERC,gemma_3_12b_it,P3,schema entity type,2
+SciERC,gemma_3_12b_it,P3,schema relation endpoint,19
+SciERC,gemma_3_12b_it,P3,schema relation type,2
+SciERC,gemma_3_12b_it,P4,schema entity type,3
+SciERC,gemma_3_12b_it,P4,schema relation endpoint,20
+SciERC,gemma_3_12b_it,P4,schema relation type,11
+SciERC,gemma_3_12b_it,P5,json_or_object,1
+SciERC,gemma_3_12b_it,P5,schema entity type,1
+SciERC,gemma_3_12b_it,P5,schema relation endpoint,18
+SciERC,gemma_3_12b_it,P5,schema relation type,2
+SciERC,gemma_3_12b_it,P6,schema entity type,1
+SciERC,gemma_3_12b_it,P6,schema relation endpoint,14
+SciERC,gemma_3_12b_it,P6,schema relation type,2
+SciERC,mistral_7b_instruct_v03,P1,json_or_object,50
+SciERC,mistral_7b_instruct_v03,P1,schema relation endpoint,69
+SciERC,mistral_7b_instruct_v03,P1,schema relation type,9
+SciERC,mistral_7b_instruct_v03,P2,json_or_object,53
+SciERC,mistral_7b_instruct_v03,P2,schema relation endpoint,67
+SciERC,mistral_7b_instruct_v03,P2,schema relation type,10
+SciERC,mistral_7b_instruct_v03,P3,json_or_object,61
+SciERC,mistral_7b_instruct_v03,P3,schema entity type,2
+SciERC,mistral_7b_instruct_v03,P3,schema relation endpoint,57
+SciERC,mistral_7b_instruct_v03,P3,schema relation type,7
+SciERC,mistral_7b_instruct_v03,P4,json_or_object,28
+SciERC,mistral_7b_instruct_v03,P4,schema entity type,2
+SciERC,mistral_7b_instruct_v03,P4,schema relation endpoint,81
+SciERC,mistral_7b_instruct_v03,P4,schema relation type,14
+SciERC,mistral_7b_instruct_v03,P5,json_or_object,13
+SciERC,mistral_7b_instruct_v03,P5,schema relation endpoint,86
+SciERC,mistral_7b_instruct_v03,P5,schema relation type,7
+SciERC,mistral_7b_instruct_v03,P6,json_or_object,10
+SciERC,mistral_7b_instruct_v03,P6,schema entity type,1
+SciERC,mistral_7b_instruct_v03,P6,schema relation endpoint,89
+SciERC,mistral_7b_instruct_v03,P6,schema relation type,6
+SciERC,qwen3_8b,P1,json_or_object,31
+SciERC,qwen3_8b,P1,schema entity type,4
+SciERC,qwen3_8b,P1,schema relation endpoint,59
+SciERC,qwen3_8b,P1,schema relation type,7
+SciERC,qwen3_8b,P2,json_or_object,24
+SciERC,qwen3_8b,P2,schema entity type,4
+SciERC,qwen3_8b,P2,schema relation endpoint,53
+SciERC,qwen3_8b,P2,schema relation type,8
+SciERC,qwen3_8b,P3,json_or_object,31
+SciERC,qwen3_8b,P3,schema entity type,5
+SciERC,qwen3_8b,P3,schema relation endpoint,47
+SciERC,qwen3_8b,P3,schema relation type,7
+SciERC,qwen3_8b,P4,json_or_object,1
+SciERC,qwen3_8b,P4,schema entity type,1
+SciERC,qwen3_8b,P4,schema relation endpoint,41
+SciERC,qwen3_8b,P4,schema relation type,1
+SciERC,qwen3_8b,P5,json_or_object,14
+SciERC,qwen3_8b,P5,schema relation endpoint,31
+SciERC,qwen3_8b,P5,schema relation type,3
+SciERC,qwen3_8b,P6,json_or_object,12
+SciERC,qwen3_8b,P6,schema entity type,1
+SciERC,qwen3_8b,P6,schema relation endpoint,28
+SciERC,qwen3_8b,P6,schema relation type,4

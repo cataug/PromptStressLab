@@ -1,0 +1,35 @@
+[READ] RQ1_primary_evaluation.csv: 1,800
+[READ] RQ1_paired_prompt_effects_by_gold_support.csv: 1,710
+[READ] RQ2_correlations_by_transition_and_support.csv: 14,256
+[READ] RQ3_detectors_by_transition_and_support.csv: 19,008
+[READ] RQ3_paired_cluster_bootstrap_Holm.csv: 14,256
+[READ] RQ4_review_policies.csv: 47,442
+[READ] RQ4_family_macro.csv: 4,332
+[READ] RQ4_review_by_transition.csv: 35,340
+[READ] RQ2_encoder_agreement.csv: 297
+[FIG 01] 01_prompt_trajectories
+[FIG 02] 02_strict_quality_matrix
+[FIG 03] 03_strict_vs_content_dumbbells
+[FIG 04] 04_finer_empty_gold_gradient_bars
+[FIG 05] 05_schema_validity
+[FIG 06] 06_precision_recall_trajectories
+[FIG 07] 07_adjacent_transition_confidence_forest
+[FIG 08] 08_ablation_effect_matrix
+[FIG 09] 09_parser_sensitivity
+[FIG 10] 10_drift_correlations
+[FIG 11] 11_active_normalization_dumbbell
+[FIG 12] 12_detector_drop_matrix
+[FIG 13] 13_detector_change_matrix
+[FIG 14] 14_detection_threshold_robustness
+[FIG 15] 15_active_psi_vs_active_token_drop
+[FIG 16] 16_active_psi_vs_active_token_change
+[FIG 17] 17_heldout_review_frontiers
+[FIG 18] 18_calibration_transfer_trajectories
+[FIG 19] 19_budget_drift_bullet_chart
+[FIG 20] 20_loss_recovery_composition
+[FIG 21] 21_incremental_semantic_value_lollipops
+[FIG 22] 22_transition_specific_loss_recall
+[FIG 23] 23_encoder_agreement_dotplot
+[FIG 24] 24_content_quality_matrix
+[PASS] 24 figures x PNG/PDF
+[DONE] /home/tahiti/PromptStressLab/FIGURES_FINAL
