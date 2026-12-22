@@ -1,0 +1,32 @@
+[READ] adjacent.csv: 21,255
+[READ] RQ2_correlations_by_transition_and_support.csv: 14,256
+[READ] RQ3_fusion_scores.csv: 16,605
+===========================================================================
+Evaluation adjacent pairs : 16,605
+Common valid RQ2 support  : 10,719
+Excluded pairs            : 5,886
+Support reconstruction    : EXACT
+===========================================================================
+[STAGE] Distribution figures
+[FIGURE] 25_POSIX_distribution
+[FIGURE] 26a_Token_Jaccard_distribution
+[FIGURE] 26b_Set_Jaccard_distribution
+[STAGE] Direct sensitivity comparison
+[FIGURE] 27a_POSIX_JACCARD_PSI_all_fields
+[FIGURE] 27b_POSIX_JACCARD_PSI_active_fields
+
+===========================================================================
+DONE — POSIX, JACCARD AND PSI FIGURES
+===========================================================================
+PNG figures       : 5
+PDF figures       : 5
+LLM generations   : 0
+Likelihood passes : 0
+Bootstrap reruns  : 0
+Source statistics : unchanged
+Output directory  : /home/tahiti/PromptStressLab/FIGURES_FINAL
+  25_POSIX_distribution.pdf
+  26a_Token_Jaccard_distribution.pdf
+  26b_Set_Jaccard_distribution.pdf
+  27a_POSIX_JACCARD_PSI_all_fields.pdf
+  27b_POSIX_JACCARD_PSI_active_fields.pdf
